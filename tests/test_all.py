@@ -88,7 +88,7 @@ def test_connector():
     async def go():
         async with Client(app) as c:
             tools = (await c.list_tools()).tools
-            assert len(tools) == 11 and all(t.annotations.read_only_hint for t in tools)
+            assert len(tools) == 20 and all(t.annotations.read_only_hint for t in tools)
             get = lambda r: json.loads(r.content[0].text)
             r = get(await c.call_tool("check_form", {"language": "tur", "word": "saat", "task": "plural", "form": "saatlar"}))
             assert r["verdict"] == "does_not_match_rules" and r["expected"] == ["saatler"]

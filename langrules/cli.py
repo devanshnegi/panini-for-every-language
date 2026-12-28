@@ -63,6 +63,10 @@ def main(argv=None):
     c = s.add_parser("find", help="find any language by name or code"); c.add_argument("query")
     c = s.add_parser("language", help="show one language record"); c.add_argument("code")
     c = s.add_parser("new", help="start a pack for any language"); [c.add_argument(x) for x in ("code", "name")]
+    c = s.add_parser("type", help="turn English letters into the real script"); [c.add_argument(x) for x in ("language", "text")]
+    c = s.add_parser("translation", help="check what survived a translation"); [c.add_argument(x) for x in ("source", "translated")]
+    c.add_argument("--from", dest="source_language", default=""); c.add_argument("--to", dest="target_language", default="")
+    c = s.add_parser("evidence", help="show the proof behind a learned rule"); [c.add_argument(x) for x in ("language", "word", "form_type")]
     c = s.add_parser("sutra", help="look up or search the Ashtadhyayi"); c.add_argument("query")
     c = s.add_parser("prompt", help="text to paste into any AI chat"); [c.add_argument(x) for x in ("language", "text")]
     c = s.add_parser("split", help="split a CSV into open and hidden sets"); c.add_argument("csv"); c.add_argument("out")
@@ -90,6 +94,15 @@ def main(argv=None):
             show(registry.get(a.code))
         elif a.cmd == "new":
             print(engine.start_pack(a.code, a.name))
+        elif a.cmd == "type":
+            from . import translit
+            show(translit.text(a.language, a.text))
+        elif a.cmd == "translation":
+            from . import checks
+            show(checks.check(a.source, a.translated, a.source_language, a.target_language))
+        elif a.cmd == "evidence":
+            from . import learned
+            show(learned.evidence(a.language, a.word, a.form_type))
         elif a.cmd == "sutra":
             show(engine.find_sutras(a.query))
         elif a.cmd == "prompt":

@@ -1,101 +1,90 @@
 # Panini for Every Language
 
-**Open, tested grammar rules for any language, usable by people and any AI assistant.**
+**Open language rules and checks that people, apps and AI systems can use, with our own test results shown, failures included.**
 
-AI proposes. Code tests. Speakers decide. Communities own their data.
+An AI can write fluent text and still get a word ending, a price or a "not" wrong. This project gives you small, free checks for that, and rules you can inspect. It is named after Panini, who described Sanskrit about 2,500 years ago with short rules, named exceptions and constant testing. We borrow his method, not Sanskrit's grammar.
 
-> **Status: early prototype.** It builds and checks word forms. An AI does the translating, and the rules have not yet been shown to improve it.
+> **Status: early.** All results are our own measurements, made by code on data held back from training. **Nobody outside the project has repeated them yet.** **No fluent speaker has reviewed the learned rules yet.** It does not translate by itself.
 
-Every language gets its own rulebook in a shared format. We borrow Panini's method (short rules, named exceptions, constant testing), not Sanskrit's categories. All 3,983 sutras are included as the [shared reference](method/README.md).
+## Try it in a minute
 
-## Language registry
+**In a browser:** open the web page (see [Publish the page](#publish-the-page)). Nothing to install, no account, and typing and word checks stay on your device.
 
-8,623 language entries and 13,773 dialects from Glottolog 5.4, including sign, extinct and constructed languages. Being listed does not mean the grammar can be checked.
+**In Python 3.10 or later:**
+
+```bash
+pip install git+https://github.com/devanshnegi/panini-for-every-language
+```
+
+```bash
+langrules type hin "kal meeting hai, mujhe office jana hai"
+```
+
+```bash
+langrules translation "Budget is 5 lakh" "Budget is 5 million" --from eng --to eng
+```
 
 ```bash
 langrules find Garhwali
-langrules language gbm
 ```
 
-Data files, credits and rebuild notes: [docs/api](docs/api/README.md) and `tools/import_registry.py`.
+**From your own code:**
 
-## Free data for apps and AI
+```python
+from langrules import checks, learned, translit
 
-Plain JSON files for 8,623 language entries, with grammar data for 124 codes. No key or server is needed. See [docs/api](docs/api/README.md), and [llms.txt](docs/llms.txt) for AI systems. After changing any language data, run:
-
-```bash
-python tools/build_api.py
+checks.check("It costs $20", "यह ₹20 का है", "eng", "hin")["needs_review"]   # True
+translit.text("hin", "aap kaise hain")["text"]                              # आप कैसे हैं
+learned.evidence("tur", "kitap", "N;ACC;PL")["words_that_break_it"]         # the exceptions, not hidden
 ```
 
-## AI-to-AI handoffs
+**From an AI assistant:** see [QUICKSTART.md](QUICKSTART.md). **From JavaScript or any other language:** use `docs/lib` or the plain [data files](docs/api/README.md). No key or server is needed.
 
-A small format that keeps the original request, limits, evidence and unknowns intact when work passes between Claude, ChatGPT, DeepSeek or any other AI. See [the specification](handoff/ai-handoff-v1.txt).
+<!-- results -->
 
-```bash
-python handoff/validate_handoff.py handoff/example-request.json
-python handoff/compare_handoffs.py before.json after.json
-```
+## What it does
 
-It has not yet been shown to beat a simple checklist. The [relay test](handoff/testkit/run.md) is ready but has not been run. See also [how it fits with MCP and A2A](handoff/STANDARDS.md).
+| Part | State | Coverage | Main limit |
+|---|---|---|---|
+| Word forms, with the proof behind each rule | Self-tested | 99 languages | Weak for some, such as Arabic |
+| Translation checks: numbers, dates, money, units, "not", more or less, before or after | Self-tested | Numbers in any language. "Not" in 37 (8 measured), opposites in 8 | Not word choice, tone or overall accuracy |
+| Typing in English letters | Self-tested | 12 South Asian languages | Rare words and names are often wrong |
+| Recognise a language | Self-tested | 446 codes, 72 of them tested | Weak on short text and close relatives |
+| Code syntax | Basic self-tests | 24 programming languages | Does not test whether code works |
+| Words that must match in a sentence | Experimental | 27 languages | Needs an analysed sentence, and misses many mistakes |
+| [App-to-app meaning](contracts/REVIEW.md) and [AI-to-AI handoffs](handoff/ai-handoff-v1.txt) | Experimental | Any system | Not tried with real partners |
+| Language registry and speech sounds | Reference | 8,623 and 2,027 languages | Being listed does not mean it can be checked |
 
-## Two kinds of rules
+It cannot recognise speech or sign, translate animals, or decode undeciphered scripts. Not everything that carries information is a language. Work on [unknown signals](signals/README.md) is early research on made-up data, and is on the [roadmap](ROADMAP.md), not a feature of this release.
 
-| | Learned rules (`docs/data`) | Speaker rulebooks (`languages`) |
-|---|---|---|
-| Coverage | 99 languages now | Demos, plus a Garhwali draft |
-| Made by | Code, from [UniMorph](https://github.com/unimorph) word lists | People, with AI drafts allowed |
-| Checked by | Scored on hidden dictionary words | Three speakers per rule |
+## Check our work
 
-The web page also checks doer, object and verb order, using counts from 54 openly licensed Universal Dependencies collections. See [every source checked](docs/SOURCES.md).
+These numbers are release evidence, not independent validation. The 279 automatic tests show that the code does what we intended. The benchmark shows how often it is right on the data we chose. Neither replaces a fluent speaker or an outside team. **Outside repeats so far: none.** If you repeat a result, whether it matches or not, please open an issue with your numbers.
 
-Learned scores vary widely, from 1% to 100%. Below 70% the checker declines to judge.
-Rebuild them with `python tools/learn_rules.py LISTS docs/data` (needs `pycountry`).
+The [results page](docs/benchmark.html) shows false alarms and missed mistakes. `python benchmark/verify.py` measures them again. Its notes say which open files it needs. [PROJECT_STATE.md](PROJECT_STATE.md) lists every known failure, and what was tried and dropped.
 
-## Publish the web page
+## Help your language
 
-On GitHub, open **Settings > Pages**, choose **Deploy from a branch**, then your main branch and the `/docs` folder.
+You don't need to code. Open an issue and choose **Add a word**, **Suggest a rule**, **Correct something** or **Start a language**. A rule counts as reviewed only when three different speakers approve it. See [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md).
 
-## Try it
+## Publish the page
 
-```bash
-pip install -e ".[server]"
-langrules make hin करना perfective.m.sg
-langrules check tur saat plural saatlar
-langrules validate
-langrules sutra 1.4.2
-langrules new zul "Zulu"     # start any language
-```
-
-## Use it with an AI assistant
-
-| Assistant | How |
-|---|---|
-| Claude Code | `claude mcp add langrules -- langrules serve` |
-| Claude or ChatGPT on the web | Host `langrules serve --http`, then add `https://YOUR-HOST/mcp` as a custom connector. See [docs](HOSTING.md) |
-| Any other MCP app | Run `langrules serve` |
-| Any chatbot at all | `langrules prompt hin "He went home"`, then paste the result |
-
-## Take part
-
-You don't need to code. Open an issue and choose **Add a word**, **Suggest a rule** or **Start a language**. See [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md).
-
-## How rules are chosen
-
-1. A rule for a named word beats a general pattern.
-2. A rule can list others it `overrides`.
-3. If two rules still disagree, the engine reports a conflict and does not guess.
-
-A rule becomes **validated** only after three different reviewers approve it. Any rejection marks it **disputed**. Several accepted forms and dialects are supported.
-
-## Current limits
-
-- Rules act on dictionary words by changing endings or listing forms. Prefixes, tones, templates and sentence structure are not supported yet.
-- Checking a form does not show that a translation is accurate or natural.
+On GitHub, open **Settings > Pages**, choose **Deploy from a branch**, then **main** and the **/docs** folder.
 
 ## Related projects
 
-[Apertium](https://github.com/apertium), [GiellaLT](https://github.com/giellalt), [Grammatical Framework](https://github.com/GrammaticalFramework) and [UniMorph](https://github.com/unimorph) already do important parts of this. Check for existing work in your language first.
+[Apertium](https://github.com/apertium), [GiellaLT](https://github.com/giellalt), [Grammatical Framework](https://github.com/GrammaticalFramework), [UniMorph](https://github.com/unimorph) and [Universal Dependencies](https://universaldependencies.org) already do important parts of this. Check for existing work in your language first.
 
-## Licence
+## Support PANINI
 
-Code: MIT. Registry: see [its credits](docs/api/README.md). Learned rules in `docs/data` and `docs/api/v1/rules`: CC BY-SA 3.0 (one language CC BY 4.0, see `docs/data/licences.json`), derived from UniMorph, largely from Wiktionary; changes: rules and exceptions extracted, some forms omitted. Sutra file: see [its credits](method/README.md). Language data: set by each community in its `pack.json`.
+PANINI is free and open to everyone. If you find it useful, you can make a voluntary contribution through any UPI app:
+
+```text
+devansh.negi-2@okhdfcbank
+```
+
+Check the recipient name your app shows before you pay. Contributions support development, language research and testing. They are entirely optional, and nothing is locked behind payment.
+
+## Licence and citation
+
+Code: MIT. Data keeps the licence of its source, and some of it is share-alike, so read [SOURCES.md](docs/SOURCES.md) before reusing it in a product. To cite the project, use [CITATION.cff](CITATION.cff). All 3,983 sutras are included as a [reference](method/README.md).

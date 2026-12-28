@@ -1,0 +1,29 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "One spoken or signed item",
+ "description": "Holds a description and a link, never the recording itself. A recording may be linked only with the person's consent.",
+ "type": "object", "additionalProperties": false, "required": ["language", "meaning", "form", "recording", "source"],
+ "properties": {
+  "language": {"type": "string", "minLength": 1, "description": "Code from the registry"},
+  "meaning": {"type": "string", "minLength": 1},
+  "form": {"anyOf": [
+    {"type": "object", "additionalProperties": false, "required": ["kind", "pronunciation"], "properties": {
+      "kind": {"const": "spoken"}, "written": {"type": "string"}, "pronunciation": {"type": "string", "minLength": 1, "description": "International Phonetic Alphabet"},
+      "tone": {"type": "array", "items": {"type": "string"}, "description": "One entry per syllable. Use none for a syllable without tone."}, "stress": {"type": "integer", "minimum": 1}}},
+    {"type": "object", "additionalProperties": false, "required": ["kind", "hands"], "properties": {
+      "kind": {"const": "signed"},
+      "hands": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["hand", "handshape", "location", "movement", "orientation"], "properties": {
+        "hand": {"enum": ["dominant", "other", "both"]}, "handshape": {"type": "string", "minLength": 1}, "location": {"type": "string", "minLength": 1}, "movement": {"type": "string", "minLength": 1}, "orientation": {"type": "string", "minLength": 1}}}},
+      "face": {"type": "string", "description": "Facial expression, mouth and head movement that are part of the sign"},
+      "space": {"type": "string", "description": "How positions in front of the signer show people, places or time"},
+      "gloss": {"type": "string", "description": "A label in a written language. It is not a translation."}}}]},
+  "recording": {"anyOf": [{"type": "null"}, {"type": "object", "additionalProperties": false, "required": ["address", "licence", "consent"], "properties": {
+    "address": {"type": "string", "format": "uri"}, "licence": {"type": "string", "minLength": 1},
+    "consent": {"type": "object", "additionalProperties": false, "required": ["given", "uses_allowed", "how_to_withdraw", "adult"], "properties": {
+      "given": {"const": true}, "date": {"type": "string"}, "adult": {"type": "boolean"}, "guardian_agreed": {"type": "boolean"},
+      "uses_allowed": {"type": "array", "minItems": 1, "items": {"enum": ["study", "teaching", "dictionary", "training AI", "commercial use"]}},
+      "how_to_withdraw": {"type": "string", "minLength": 1}}}}}]},
+  "source": {"type": "string", "minLength": 1},
+  "confirmed_by_users_of_the_language": {"type": "integer", "minimum": 0}
+ }
+}

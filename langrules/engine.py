@@ -7,7 +7,9 @@ import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
-ROOT = Path(os.environ.get("LANGRULES_DATA", Path(__file__).resolve().parent.parent / "languages"))
+from .home import HOME
+
+ROOT = Path(os.environ.get("LANGRULES_DATA", HOME / "languages"))
 REVIEWS_NEEDED = 3
 CODE = re.compile(r"^[a-z]{3}(-[a-z0-9]+)*$")
 

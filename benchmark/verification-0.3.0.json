@@ -1,0 +1,1054 @@
+{
+ "half": "final",
+ "word_rules_on_new_splits": {
+  "languages": 98,
+  "runs": [
+   {
+    "split": 1,
+    "answers": 180321,
+    "middle_language": 86.3,
+    "all_answers_right": 83.9,
+    "strong_rules_right": 99.1,
+    "strong_share": 41.1,
+    "control_word_unchanged": 13.6,
+    "control_forms_given_to_wrong_words": 8.3
+   },
+   {
+    "split": 2,
+    "answers": 181049,
+    "middle_language": 87.0,
+    "all_answers_right": 83.7,
+    "strong_rules_right": 99.1,
+    "strong_share": 41.3,
+    "control_word_unchanged": 13.5,
+    "control_forms_given_to_wrong_words": 11.2
+   },
+   {
+    "split": 3,
+    "answers": 180140,
+    "middle_language": 86.2,
+    "all_answers_right": 83.8,
+    "strong_rules_right": 99.4,
+    "strong_share": 40.1,
+    "control_word_unchanged": 13.5,
+    "control_forms_given_to_wrong_words": 10.0
+   }
+  ],
+  "largest_change_between_splits": 29.4
+ },
+ "word_rules_on_another_source": {
+  "pol": {
+   "words": 978,
+   "right": 89.9,
+   "strong_words": 434,
+   "strong_right": 98.6
+  },
+  "rus": {
+   "words": 1408,
+   "right": 91.3,
+   "strong_words": 789,
+   "strong_right": 97.3
+  },
+  "tur": {
+   "words": 389,
+   "right": 74.6,
+   "strong_words": 153,
+   "strong_right": 75.8
+  }
+ },
+ "sentence_grammar": {
+  "deu": {
+   "sentences": 500,
+   "judged": 488,
+   "false_alarms": 14,
+   "false_alarm_rate": 2.9,
+   "planted": 473,
+   "missed": 22,
+   "missed_rate": 4.7,
+   "by_feature": {
+    "adjective and noun: Case": {
+     "pairs": 543,
+     "did_not_match": 6,
+     "rate": 1.1,
+     "checked": true
+    },
+    "adjective and noun: Gender": {
+     "pairs": 534,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "adjective and noun: Number": {
+     "pairs": 543,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "determiner and noun: Case": {
+     "pairs": 1394,
+     "did_not_match": 3,
+     "rate": 0.2,
+     "checked": true
+    },
+    "determiner and noun: Gender": {
+     "pairs": 1214,
+     "did_not_match": 4,
+     "rate": 0.3,
+     "checked": true
+    },
+    "determiner and noun: Number": {
+     "pairs": 1396,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "subject noun and verb: Number": {
+     "pairs": 200,
+     "did_not_match": 1,
+     "rate": 0.5,
+     "checked": true
+    },
+    "subject pronoun and verb: Number": {
+     "pairs": 153,
+     "did_not_match": 1,
+     "rate": 0.7,
+     "checked": true
+    },
+    "subject pronoun and verb: Person": {
+     "pairs": 96,
+     "did_not_match": 1,
+     "rate": 1.0,
+     "checked": false
+    }
+   }
+  },
+  "eng": {
+   "sentences": 500,
+   "judged": 112,
+   "false_alarms": 0,
+   "false_alarm_rate": 0.0,
+   "planted": 278,
+   "missed": 201,
+   "missed_rate": 72.3,
+   "by_feature": {
+    "determiner and noun: Number": {
+     "pairs": 37,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "subject noun and verb: Number": {
+     "pairs": 165,
+     "did_not_match": 2,
+     "rate": 1.2,
+     "checked": false
+    },
+    "subject pronoun and verb: Number": {
+     "pairs": 89,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "subject pronoun and verb: Person": {
+     "pairs": 88,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    }
+   }
+  },
+  "spa": {
+   "sentences": 500,
+   "judged": 478,
+   "false_alarms": 8,
+   "false_alarm_rate": 1.7,
+   "planted": 487,
+   "missed": 107,
+   "missed_rate": 22.0,
+   "by_feature": {
+    "adjective and noun: Gender": {
+     "pairs": 573,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "adjective and noun: Number": {
+     "pairs": 639,
+     "did_not_match": 3,
+     "rate": 0.5,
+     "checked": true
+    },
+    "determiner and noun: Gender": {
+     "pairs": 1454,
+     "did_not_match": 5,
+     "rate": 0.3,
+     "checked": true
+    },
+    "determiner and noun: Number": {
+     "pairs": 1459,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "subject noun and verb: Gender": {
+     "pairs": 60,
+     "did_not_match": 15,
+     "rate": 25.0,
+     "checked": false
+    },
+    "subject noun and verb: Number": {
+     "pairs": 317,
+     "did_not_match": 14,
+     "rate": 4.4,
+     "checked": false
+    },
+    "subject pronoun and verb: Number": {
+     "pairs": 90,
+     "did_not_match": 1,
+     "rate": 1.1,
+     "checked": false
+    }
+   }
+  },
+  "fra": {
+   "sentences": 500,
+   "judged": 497,
+   "false_alarms": 2,
+   "false_alarm_rate": 0.4,
+   "planted": 497,
+   "missed": 89,
+   "missed_rate": 17.9,
+   "by_feature": {
+    "adjective and noun: Gender": {
+     "pairs": 678,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "adjective and noun: Number": {
+     "pairs": 678,
+     "did_not_match": 2,
+     "rate": 0.3,
+     "checked": true
+    },
+    "determiner and noun: Gender": {
+     "pairs": 1738,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "determiner and noun: Number": {
+     "pairs": 1738,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "subject noun and verb: Gender": {
+     "pairs": 144,
+     "did_not_match": 28,
+     "rate": 19.4,
+     "checked": false
+    },
+    "subject noun and verb: Number": {
+     "pairs": 323,
+     "did_not_match": 32,
+     "rate": 9.9,
+     "checked": false
+    },
+    "subject pronoun and verb: Gender": {
+     "pairs": 48,
+     "did_not_match": 8,
+     "rate": 16.7,
+     "checked": false
+    },
+    "subject pronoun and verb: Number": {
+     "pairs": 167,
+     "did_not_match": 3,
+     "rate": 1.8,
+     "checked": false
+    },
+    "subject pronoun and verb: Person": {
+     "pairs": 109,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    }
+   }
+  },
+  "isl": {
+   "sentences": 500,
+   "judged": 345,
+   "false_alarms": 10,
+   "false_alarm_rate": 2.9,
+   "planted": 436,
+   "missed": 319,
+   "missed_rate": 73.2,
+   "by_feature": {
+    "adjective and noun: Case": {
+     "pairs": 408,
+     "did_not_match": 14,
+     "rate": 3.4,
+     "checked": false
+    },
+    "adjective and noun: Gender": {
+     "pairs": 408,
+     "did_not_match": 17,
+     "rate": 4.2,
+     "checked": false
+    },
+    "adjective and noun: Number": {
+     "pairs": 409,
+     "did_not_match": 7,
+     "rate": 1.7,
+     "checked": true
+    },
+    "subject noun and verb: Case": {
+     "pairs": 49,
+     "did_not_match": 7,
+     "rate": 14.3,
+     "checked": false
+    },
+    "subject noun and verb: Gender": {
+     "pairs": 49,
+     "did_not_match": 12,
+     "rate": 24.5,
+     "checked": false
+    },
+    "subject noun and verb: Number": {
+     "pairs": 218,
+     "did_not_match": 7,
+     "rate": 3.2,
+     "checked": false
+    },
+    "subject pronoun and verb: Number": {
+     "pairs": 169,
+     "did_not_match": 2,
+     "rate": 1.2,
+     "checked": true
+    },
+    "subject pronoun and verb: Person": {
+     "pairs": 30,
+     "did_not_match": 1,
+     "rate": 3.3,
+     "checked": false
+    }
+   }
+  },
+  "por": {
+   "sentences": 500,
+   "judged": 488,
+   "false_alarms": 8,
+   "false_alarm_rate": 1.6,
+   "planted": 489,
+   "missed": 77,
+   "missed_rate": 15.7,
+   "by_feature": {
+    "adjective and noun: Gender": {
+     "pairs": 668,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "adjective and noun: Number": {
+     "pairs": 668,
+     "did_not_match": 4,
+     "rate": 0.6,
+     "checked": true
+    },
+    "determiner and noun: Gender": {
+     "pairs": 1488,
+     "did_not_match": 2,
+     "rate": 0.1,
+     "checked": true
+    },
+    "determiner and noun: Number": {
+     "pairs": 1488,
+     "did_not_match": 2,
+     "rate": 0.1,
+     "checked": true
+    },
+    "subject noun and verb: Gender": {
+     "pairs": 67,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": false
+    },
+    "subject noun and verb: Number": {
+     "pairs": 285,
+     "did_not_match": 3,
+     "rate": 1.1,
+     "checked": true
+    },
+    "subject pronoun and verb: Number": {
+     "pairs": 83,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "subject pronoun and verb: Person": {
+     "pairs": 63,
+     "did_not_match": 1,
+     "rate": 1.6,
+     "checked": false
+    }
+   }
+  },
+  "swe": {
+   "sentences": 500,
+   "judged": 376,
+   "false_alarms": 2,
+   "false_alarm_rate": 0.5,
+   "planted": 422,
+   "missed": 167,
+   "missed_rate": 39.6,
+   "by_feature": {
+    "adjective and noun: Case": {
+     "pairs": 602,
+     "did_not_match": 11,
+     "rate": 1.8,
+     "checked": false
+    },
+    "adjective and noun: Gender": {
+     "pairs": 145,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    },
+    "adjective and noun: Number": {
+     "pairs": 297,
+     "did_not_match": 1,
+     "rate": 0.3,
+     "checked": true
+    },
+    "determiner and noun: Gender": {
+     "pairs": 382,
+     "did_not_match": 1,
+     "rate": 0.3,
+     "checked": true
+    },
+    "determiner and noun: Number": {
+     "pairs": 445,
+     "did_not_match": 0,
+     "rate": 0.0,
+     "checked": true
+    }
+   }
+  }
+ },
+ "typing_languages_with_grammar_patterns": {
+  "ben": false,
+  "guj": false,
+  "hin": true,
+  "kan": false,
+  "mal": false,
+  "mar": false,
+  "pan": false,
+  "sin": false,
+  "snd": false,
+  "tam": false,
+  "tel": false,
+  "urd": false
+ },
+ "meaning": {
+  "numbers": {
+   "judged": 2422,
+   "false_alarms": 262,
+   "false_alarm_rate": 10.8,
+   "not_judged": 0,
+   "planted": {
+    "number changed": {
+     "planted": 2140,
+     "missed": 1,
+     "missed_rate": 0.0
+    },
+    "number dropped": {
+     "planted": 2140,
+     "missed": 103,
+     "missed_rate": 4.8
+    }
+   },
+   "by_language": {
+    "ara": {
+     "judged": 116,
+     "false_alarms": 31,
+     "not_judged": 0,
+     "number changed": 85,
+     "number changed missed": 0,
+     "number dropped": 85,
+     "number dropped missed": 0
+    },
+    "ces": {
+     "judged": 116,
+     "false_alarms": 21,
+     "not_judged": 0,
+     "number changed": 95,
+     "number changed missed": 0,
+     "number dropped": 95,
+     "number dropped missed": 0
+    },
+    "deu": {
+     "judged": 119,
+     "false_alarms": 8,
+     "not_judged": 0,
+     "number changed": 111,
+     "number changed missed": 0,
+     "number dropped": 111,
+     "number dropped missed": 2
+    },
+    "spa": {
+     "judged": 118,
+     "false_alarms": 13,
+     "not_judged": 0,
+     "number changed": 101,
+     "number changed missed": 0,
+     "number dropped": 101,
+     "number dropped missed": 1
+    },
+    "fin": {
+     "judged": 117,
+     "false_alarms": 12,
+     "not_judged": 0,
+     "number changed": 105,
+     "number changed missed": 0,
+     "number dropped": 105,
+     "number dropped missed": 1
+    },
+    "fra": {
+     "judged": 121,
+     "false_alarms": 14,
+     "not_judged": 0,
+     "number changed": 107,
+     "number changed missed": 0,
+     "number dropped": 107,
+     "number dropped missed": 3
+    },
+    "glg": {
+     "judged": 117,
+     "false_alarms": 17,
+     "not_judged": 0,
+     "number changed": 96,
+     "number changed missed": 0,
+     "number dropped": 96,
+     "number dropped missed": 1
+    },
+    "hin": {
+     "judged": 116,
+     "false_alarms": 8,
+     "not_judged": 0,
+     "number changed": 108,
+     "number changed missed": 0,
+     "number dropped": 108,
+     "number dropped missed": 0
+    },
+    "ind": {
+     "judged": 117,
+     "false_alarms": 2,
+     "not_judged": 0,
+     "number changed": 115,
+     "number changed missed": 0,
+     "number dropped": 115,
+     "number dropped missed": 1
+    },
+    "isl": {
+     "judged": 116,
+     "false_alarms": 20,
+     "not_judged": 0,
+     "number changed": 96,
+     "number changed missed": 0,
+     "number dropped": 96,
+     "number dropped missed": 0
+    },
+    "ita": {
+     "judged": 119,
+     "false_alarms": 12,
+     "not_judged": 0,
+     "number changed": 105,
+     "number changed missed": 0,
+     "number dropped": 105,
+     "number dropped missed": 3
+    },
+    "jpn": {
+     "judged": 158,
+     "false_alarms": 14,
+     "not_judged": 0,
+     "number changed": 144,
+     "number changed missed": 0,
+     "number dropped": 144,
+     "number dropped missed": 44
+    },
+    "kor": {
+     "judged": 142,
+     "false_alarms": 18,
+     "not_judged": 0,
+     "number changed": 124,
+     "number changed missed": 1,
+     "number dropped": 124,
+     "number dropped missed": 25
+    },
+    "pol": {
+     "judged": 118,
+     "false_alarms": 19,
+     "not_judged": 0,
+     "number changed": 95,
+     "number changed missed": 0,
+     "number dropped": 95,
+     "number dropped missed": 1
+    },
+    "por": {
+     "judged": 117,
+     "false_alarms": 7,
+     "not_judged": 0,
+     "number changed": 106,
+     "number changed missed": 0,
+     "number dropped": 106,
+     "number dropped missed": 0
+    },
+    "rus": {
+     "judged": 117,
+     "false_alarms": 9,
+     "not_judged": 0,
+     "number changed": 106,
+     "number changed missed": 0,
+     "number dropped": 106,
+     "number dropped missed": 1
+    },
+    "swe": {
+     "judged": 116,
+     "false_alarms": 10,
+     "not_judged": 0,
+     "number changed": 106,
+     "number changed missed": 0,
+     "number dropped": 106,
+     "number dropped missed": 0
+    },
+    "tha": {
+     "judged": 127,
+     "false_alarms": 2,
+     "not_judged": 0,
+     "number changed": 125,
+     "number changed missed": 0,
+     "number dropped": 125,
+     "number dropped missed": 14
+    },
+    "tur": {
+     "judged": 118,
+     "false_alarms": 8,
+     "not_judged": 0,
+     "number changed": 110,
+     "number changed missed": 0,
+     "number dropped": 110,
+     "number dropped missed": 2
+    },
+    "cmn": {
+     "judged": 117,
+     "false_alarms": 17,
+     "not_judged": 0,
+     "number changed": 100,
+     "number changed missed": 0,
+     "number dropped": 100,
+     "number dropped missed": 4
+    }
+   }
+  },
+  "dates": {
+   "judged": 0,
+   "false_alarms": 0,
+   "false_alarm_rate": null,
+   "not_judged": 0,
+   "planted": {},
+   "by_language": {}
+  },
+  "money and units": {
+   "judged": 127,
+   "false_alarms": 0,
+   "false_alarm_rate": 0.0,
+   "not_judged": 140,
+   "planted": {
+    "money sign changed": {
+     "planted": 27,
+     "missed": 0,
+     "missed_rate": 0.0
+    }
+   },
+   "by_language": {
+    "ara": {
+     "judged": 4,
+     "false_alarms": 0,
+     "not_judged": 10
+    },
+    "ces": {
+     "judged": 7,
+     "false_alarms": 0,
+     "not_judged": 7
+    },
+    "deu": {
+     "judged": 11,
+     "false_alarms": 0,
+     "not_judged": 3,
+     "money sign changed": 2,
+     "money sign changed missed": 0
+    },
+    "spa": {
+     "judged": 7,
+     "false_alarms": 0,
+     "not_judged": 7,
+     "money sign changed": 1,
+     "money sign changed missed": 0
+    },
+    "fin": {
+     "judged": 3,
+     "false_alarms": 0,
+     "not_judged": 11
+    },
+    "fra": {
+     "judged": 8,
+     "false_alarms": 0,
+     "not_judged": 6,
+     "money sign changed": 1,
+     "money sign changed missed": 0
+    },
+    "glg": {
+     "judged": 7,
+     "false_alarms": 0,
+     "not_judged": 7
+    },
+    "hin": {
+     "judged": 14,
+     "false_alarms": 0,
+     "not_judged": 0,
+     "money sign changed": 7,
+     "money sign changed missed": 0
+    },
+    "ind": {
+     "judged": 13,
+     "false_alarms": 0,
+     "not_judged": 1,
+     "money sign changed": 7,
+     "money sign changed missed": 0
+    },
+    "isl": {
+     "judged": 3,
+     "false_alarms": 0,
+     "not_judged": 11
+    },
+    "ita": {
+     "judged": 7,
+     "false_alarms": 0,
+     "not_judged": 7,
+     "money sign changed": 1,
+     "money sign changed missed": 0
+    },
+    "kor": {
+     "judged": 4,
+     "false_alarms": 0,
+     "not_judged": 11
+    },
+    "pol": {
+     "judged": 6,
+     "false_alarms": 0,
+     "not_judged": 8
+    },
+    "por": {
+     "judged": 12,
+     "false_alarms": 0,
+     "not_judged": 2,
+     "money sign changed": 7,
+     "money sign changed missed": 0
+    },
+    "rus": {
+     "judged": 4,
+     "false_alarms": 0,
+     "not_judged": 10
+    },
+    "swe": {
+     "judged": 10,
+     "false_alarms": 0,
+     "not_judged": 4
+    },
+    "tha": {
+     "judged": 2,
+     "false_alarms": 0,
+     "not_judged": 12
+    },
+    "tur": {
+     "judged": 1,
+     "false_alarms": 0,
+     "not_judged": 13
+    },
+    "cmn": {
+     "judged": 4,
+     "false_alarms": 0,
+     "not_judged": 10,
+     "money sign changed": 1,
+     "money sign changed missed": 0
+    }
+   }
+  },
+  "negation": {
+   "judged": 3072,
+   "false_alarms": 223,
+   "false_alarm_rate": 7.3,
+   "not_judged": 928,
+   "planted": {
+    "negation removed": {
+     "planted": 241,
+     "missed": 32,
+     "missed_rate": 13.3
+    }
+   },
+   "by_language": {
+    "deu": {
+     "judged": 500,
+     "false_alarms": 22,
+     "not_judged": 0,
+     "negation removed": 30,
+     "negation removed missed": 0
+    },
+    "spa": {
+     "judged": 500,
+     "false_alarms": 26,
+     "not_judged": 0,
+     "negation removed": 40,
+     "negation removed missed": 0
+    },
+    "fra": {
+     "judged": 500,
+     "false_alarms": 35,
+     "not_judged": 0,
+     "negation removed": 36,
+     "negation removed missed": 0
+    },
+    "ind": {
+     "judged": 67,
+     "false_alarms": 38,
+     "not_judged": 433,
+     "negation removed": 29,
+     "negation removed missed": 29
+    },
+    "por": {
+     "judged": 500,
+     "false_alarms": 13,
+     "not_judged": 0,
+     "negation removed": 37,
+     "negation removed missed": 0
+    },
+    "swe": {
+     "judged": 500,
+     "false_alarms": 14,
+     "not_judged": 0,
+     "negation removed": 39,
+     "negation removed missed": 0
+    },
+    "tur": {
+     "judged": 5,
+     "false_alarms": 4,
+     "not_judged": 495,
+     "negation removed": 1,
+     "negation removed missed": 1
+    },
+    "cmn": {
+     "judged": 500,
+     "false_alarms": 71,
+     "not_judged": 0,
+     "negation removed": 29,
+     "negation removed missed": 2
+    }
+   }
+  }
+ },
+ "meaning_with_typing_slips": {
+  "numbers": {
+   "judged": 2422,
+   "false_alarms": 266,
+   "false_alarm_rate": 11.0,
+   "not_judged": 0,
+   "planted": {
+    "number changed": {
+     "planted": 2136,
+     "missed": 1,
+     "missed_rate": 0.0
+    },
+    "number dropped": {
+     "planted": 2136,
+     "missed": 103,
+     "missed_rate": 4.8
+    }
+   }
+  },
+  "dates": {
+   "judged": 0,
+   "false_alarms": 0,
+   "false_alarm_rate": null,
+   "not_judged": 0,
+   "planted": {}
+  },
+  "money and units": {
+   "judged": 126,
+   "false_alarms": 0,
+   "false_alarm_rate": 0.0,
+   "not_judged": 141,
+   "planted": {
+    "money sign changed": {
+     "planted": 27,
+     "missed": 0,
+     "missed_rate": 0.0
+    }
+   }
+  },
+  "negation": {
+   "judged": 3069,
+   "false_alarms": 223,
+   "false_alarm_rate": 7.3,
+   "not_judged": 931,
+   "planted": {
+    "negation removed": {
+     "planted": 237,
+     "missed": 30,
+     "missed_rate": 12.7
+    }
+   }
+  }
+ },
+ "made_up_dates": {
+  "tested": 1000,
+  "passed": 709,
+  "asked_whether_day_and_month_are_swapped": 291,
+  "other_false_alarms": 0,
+  "changed_dates": 1000,
+  "changed_dates_missed": 0
+ },
+ "first_contact": {
+  "one symbol each": {
+   "worlds": 100,
+   "should_find_meaning": true,
+   "worlds_with_a_claim": 100,
+   "things": 796,
+   "claimed": 796,
+   "claims_right": 796,
+   "missed_on_new_signals": 0.0,
+   "false_alarms_on_new_signals": 0.0,
+   "said_repeating_shows_how_many": 0
+  },
+  "10% wrong symbols": {
+   "worlds": 100,
+   "should_find_meaning": true,
+   "worlds_with_a_claim": 100,
+   "things": 783,
+   "claimed": 780,
+   "claims_right": 776,
+   "missed_on_new_signals": 9.9,
+   "false_alarms_on_new_signals": 0.7,
+   "said_repeating_shows_how_many": 0
+  },
+  "20% wrong symbols": {
+   "worlds": 100,
+   "should_find_meaning": true,
+   "worlds_with_a_claim": 100,
+   "things": 740,
+   "claimed": 730,
+   "claims_right": 728,
+   "missed_on_new_signals": 20.0,
+   "false_alarms_on_new_signals": 1.1,
+   "said_repeating_shows_how_many": 0
+  },
+  "40% wrong symbols": {
+   "worlds": 100,
+   "should_find_meaning": true,
+   "worlds_with_a_claim": 100,
+   "things": 746,
+   "claimed": 666,
+   "claims_right": 630,
+   "missed_on_new_signals": 43.7,
+   "false_alarms_on_new_signals": 2.3,
+   "said_repeating_shows_how_many": 0
+  },
+  "two-symbol words": {
+   "worlds": 100,
+   "should_find_meaning": true,
+   "worlds_with_a_claim": 100,
+   "things": 732,
+   "claimed": 732,
+   "claims_right": 732,
+   "missed_on_new_signals": 0.0,
+   "false_alarms_on_new_signals": 1.3,
+   "said_repeating_shows_how_many": 0
+  },
+  "two words for each thing": {
+   "worlds": 100,
+   "should_find_meaning": true,
+   "worlds_with_a_claim": 100,
+   "things": 776,
+   "claimed": 776,
+   "claims_right": 776,
+   "missed_on_new_signals": 0.0,
+   "false_alarms_on_new_signals": 0.0,
+   "said_repeating_shows_how_many": 0
+  },
+  "extra empty symbols": {
+   "worlds": 100,
+   "should_find_meaning": true,
+   "worlds_with_a_claim": 100,
+   "things": 751,
+   "claimed": 751,
+   "claims_right": 751,
+   "missed_on_new_signals": 0.0,
+   "false_alarms_on_new_signals": 0.0,
+   "said_repeating_shows_how_many": 0
+  },
+  "repeats to show how many": {
+   "worlds": 100,
+   "should_find_meaning": true,
+   "worlds_with_a_claim": 100,
+   "things": 712,
+   "claimed": 712,
+   "claims_right": 712,
+   "missed_on_new_signals": 0.0,
+   "false_alarms_on_new_signals": 0.0,
+   "said_repeating_shows_how_many": 100
+  },
+  "random symbols": {
+   "worlds": 100,
+   "should_find_meaning": false,
+   "worlds_with_a_claim": 0,
+   "things": 785,
+   "claimed": 0,
+   "claims_right": 0,
+   "missed_on_new_signals": 100.0,
+   "false_alarms_on_new_signals": 0.0,
+   "said_repeating_shows_how_many": 0
+  },
+  "random, some symbols common": {
+   "worlds": 100,
+   "should_find_meaning": false,
+   "worlds_with_a_claim": 0,
+   "things": 740,
+   "claimed": 0,
+   "claims_right": 0,
+   "missed_on_new_signals": 100.0,
+   "false_alarms_on_new_signals": 0.0,
+   "said_repeating_shows_how_many": 0
+  },
+  "a repeating pattern": {
+   "worlds": 100,
+   "should_find_meaning": false,
+   "worlds_with_a_claim": 1,
+   "things": 772,
+   "claimed": 1,
+   "claims_right": 0,
+   "missed_on_new_signals": 99.9,
+   "false_alarms_on_new_signals": 0.1,
+   "said_repeating_shows_how_many": 0
+  },
+  "real signals, wrong scenes": {
+   "worlds": 100,
+   "should_find_meaning": false,
+   "worlds_with_a_claim": 0,
+   "things": 755,
+   "claimed": 0,
+   "claims_right": 0,
+   "missed_on_new_signals": 100.0,
+   "false_alarms_on_new_signals": 0.0,
+   "said_repeating_shows_how_many": 0
+  }
+ }
+}

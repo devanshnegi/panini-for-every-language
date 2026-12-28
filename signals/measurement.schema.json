@@ -1,0 +1,13 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "A measurement of the Earth and what someone made of it",
+ "type": "object", "additionalProperties": false, "required": ["measured", "interpretation", "official_source"],
+ "properties": {
+  "measured": {"type": "object", "additionalProperties": false, "required": ["what", "value", "unit", "time", "place", "instrument"], "properties": {
+    "what": {"type": "string", "minLength": 1}, "value": {"type": "number"}, "unit": {"type": "string", "minLength": 1}, "time": {"type": "string", "format": "date-time"}, "place": {"type": "string", "minLength": 1}, "instrument": {"type": "string", "minLength": 1}, "error": {"type": ["number", "null"], "description": "null means not given"}}},
+  "interpretation": {"type": "object", "additionalProperties": false, "required": ["says", "by", "certainty"], "properties": {
+    "says": {"type": "string", "minLength": 1}, "by": {"type": "string", "minLength": 1}, "certainty": {"enum": ["measured", "likely", "possible", "unknown"]}, "status": {"enum": ["automatic", "reviewed", "unknown"]}}},
+  "possible_action": {"type": "string", "pattern": "^See the official source.*$", "description": "This project gives no safety advice"},
+  "official_source": {"type": "string", "format": "uri"}
+ }
+}

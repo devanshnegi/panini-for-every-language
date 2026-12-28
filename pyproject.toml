@@ -4,23 +4,42 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "langrules"
-version = "0.1.0"
-description = "Open, tested grammar rules for any language, usable by any AI assistant"
+version = "0.4.0"
+description = "Open, tested grammar rules for many languages: word forms, translation checks and transliteration"
 requires-python = ">=3.10"
 license = "MIT"
+readme = "README.md"
+keywords = ["linguistics", "morphology", "transliteration", "translation-quality", "language-identification", "nlp", "mcp", "low-resource-languages"]
 
 [project.optional-dependencies]
 server = ["mcp>=2.4,<3"]
-dev = ["pytest", "mcp>=2.4,<3", "jsonschema[format-nongpl]", "pycountry"]
+code = ["tree-sitter", "tree-sitter-javascript", "tree-sitter-sql", "tree-sitter-java", "tree-sitter-c", "tree-sitter-cpp", "tree-sitter-go", "tree-sitter-rust", "tree-sitter-php", "tree-sitter-ruby", "tree-sitter-typescript", "tree-sitter-css", "tree-sitter-c-sharp", "tree-sitter-bash", "tree-sitter-yaml", "tree-sitter-toml", "tree-sitter-kotlin", "tree-sitter-swift", "tree-sitter-scala", "tree-sitter-lua", "tree-sitter-dart", "tree-sitter-xml"]
+dev = ["pytest", "mcp>=2.4,<3", "jsonschema[format-nongpl]", "pycountry", "tree-sitter", "tree-sitter-javascript", "tree-sitter-sql", "tree-sitter-java", "tree-sitter-c", "tree-sitter-cpp", "tree-sitter-go", "tree-sitter-rust", "tree-sitter-php", "tree-sitter-ruby", "tree-sitter-typescript", "tree-sitter-css", "tree-sitter-c-sharp", "tree-sitter-bash", "tree-sitter-yaml", "tree-sitter-toml", "tree-sitter-kotlin", "tree-sitter-swift", "tree-sitter-scala", "tree-sitter-lua", "tree-sitter-dart", "tree-sitter-xml"]
 
 [project.scripts]
 langrules = "langrules.cli:main"
 
 [tool.setuptools]
-packages = ["langrules", "handoff"]
+packages = ["langrules", "handoff", "contracts", "codelang", "actions", "meaning", "signals", "speech",
+    "langrules._files.docs.data", "langrules._files.docs.api", "langrules._files.languages", "langrules._files.method"]
+
+[tool.setuptools.package-dir]
+"langrules._files.docs.data" = "docs/data"
+"langrules._files.docs.api" = "docs/api"
+"langrules._files.languages" = "languages"
+"langrules._files.method" = "method"
 
 [tool.setuptools.package-data]
+"langrules._files.docs.data" = ["**/*"]
+"langrules._files.docs.api" = ["**/*"]
+"langrules._files.languages" = ["**/*"]
+"langrules._files.method" = ["**/*"]
 handoff = ["*.json", "*.txt"]
+contracts = ["*.json"]
+actions = ["*.json"]
+meaning = ["*.json"]
+signals = ["*.json"]
+speech = ["*.json"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

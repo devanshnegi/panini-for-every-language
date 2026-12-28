@@ -80,7 +80,8 @@
      "meaning",
      "score",
      "rules",
-     "exceptions"
+     "exceptions",
+     "strong_rules"
     ],
     "properties": {
      "meaning": {
@@ -97,12 +98,45 @@
      "rules": {
       "type": "object",
       "additionalProperties": {
-       "type": "array",
-       "items": {
-        "type": "string"
-       },
-       "minItems": 3,
-       "maxItems": 3
+       "anyOf": [
+        {
+         "type": "array",
+         "minItems": 3,
+         "maxItems": 3,
+         "items": {
+          "type": "string"
+         }
+        },
+        {
+         "type": "array",
+         "minItems": 2,
+         "maxItems": 2,
+         "prefixItems": [
+          {
+           "type": "string"
+          },
+          {
+           "type": "array",
+           "items": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "prefixItems": [
+             {
+              "type": "integer"
+             },
+             {
+              "type": "string"
+             },
+             {
+              "type": "string"
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
       }
      },
      "exceptions": {
@@ -114,6 +148,20 @@
        },
        "minItems": 1
       }
+     },
+     "kind": {
+      "enum": [
+       "start",
+       "inside"
+      ],
+      "description": "Absent means ending. See method."
+     },
+     "strong_rules": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Keys of the most reliable rules. See method."
      }
     }
    }

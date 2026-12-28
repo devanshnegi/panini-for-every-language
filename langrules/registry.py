@@ -6,7 +6,9 @@ import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
-API = Path(os.environ.get("LANGRULES_API", Path(__file__).resolve().parent.parent / "docs" / "api" / "v1"))
+from .home import HOME
+
+API = Path(os.environ.get("LANGRULES_API", HOME / "docs" / "api" / "v1"))
 
 
 def plain(text):

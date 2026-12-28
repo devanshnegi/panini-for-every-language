@@ -1,0 +1,62 @@
+{
+ "checked": "2026-12-28",
+ "note": "Links only. No recordings are copied here. Licences marked 'as stated' or 'unknown' must be confirmed at the source before use.",
+ "collections": [
+  {
+   "name": "Mozilla Common Voice",
+   "kind": "speech",
+   "covers": "294 languages in version 26.0",
+   "licence": "CC0, with exceptions for some sets",
+   "address": "https://github.com/common-voice/cv-dataset",
+   "caution": "Read the licence of the language you use. At least one set has different terms."
+  },
+  {
+   "name": "PHOIBLE",
+   "kind": "sound inventories",
+   "covers": "2,177 languages",
+   "licence": "CC BY 4.0",
+   "address": "https://phoible.org",
+   "caution": "Imported here. See docs/data/sounds.json."
+  },
+  {
+   "name": "ASL Citizen",
+   "kind": "sign video",
+   "covers": "American Sign Language",
+   "licence": "Microsoft's own licence; commercial use needs permission",
+   "address": "https://www.microsoft.com/en-us/research/project/asl-citizen/",
+   "caution": "Some copies online state a different licence. Follow the original."
+  },
+  {
+   "name": "WLASL",
+   "kind": "sign video",
+   "covers": "American Sign Language",
+   "licence": "unknown; the videos come from other websites",
+   "address": "https://dxli94.github.io/WLASL/",
+   "caution": "Do not copy until the terms are clear."
+  },
+  {
+   "name": "How2Sign",
+   "kind": "sign video",
+   "covers": "American Sign Language",
+   "licence": "CC BY-NC 4.0, as stated on a dataset hub",
+   "address": "https://how2sign.github.io/",
+   "caution": "Not for commercial use."
+  },
+  {
+   "name": "BOBSL",
+   "kind": "sign video",
+   "covers": "British Sign Language",
+   "licence": "BBC licence, for research",
+   "address": "https://www.robots.ox.ac.uk/~vgg/data/bobsl/",
+   "caution": "Needs an agreement."
+  },
+  {
+   "name": "MS-ASL",
+   "kind": "sign video",
+   "covers": "American Sign Language",
+   "licence": "Research use only",
+   "address": "https://www.microsoft.com/en-us/research/project/ms-asl/",
+   "caution": "Research use only."
+  }
+ ]
+}

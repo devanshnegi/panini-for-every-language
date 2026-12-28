@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><title>Example: recognise and check</title>
+<!-- From the project folder run: python -m http.server    then open http://localhost:8000/examples/web.html -->
+<h1>Example</h1><pre id="out">Loading</pre>
+<script type="module">
+import { open } from '../docs/lib/panini.mjs';
+const p = open('../docs/');
+const guess = await p.recognise('मुझे कल दिल्ली जाना है और वहाँ अपने दोस्त से मिलना है');
+const form = await p.checkForm('tur', 'kitap', 'N;ACC;SG', 'kitabı');
+document.getElementById('out').textContent = `Language: ${guess.languages[0].name} (sure: ${guess.sure})\nkitabı: ${form.verdict}`;
+</script></html>

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Meaning contract for one data field",
+ "description": "Says what a value means. Leave a part out if you do not know it. Write \"not applicable\" if it does not apply.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["field", "definition", "version"],
+ "properties": {
+  "field": {"type": "string", "minLength": 1},
+  "definition": {"type": "string", "minLength": 1},
+  "concept": {"type": "string", "minLength": 1, "description": "A shared name or address for the exact idea. Two contracts mean the same idea only if this is identical."},
+  "counts": {"anyOf": [{"const": "not applicable"}, {"type": "object", "additionalProperties": false, "required": ["what"], "properties": {
+    "what": {"type": "string", "minLength": 1, "description": "The thing one unit stands for, such as person, device, view or order."},
+    "each_once": {"type": "boolean", "description": "true if repeats are removed"},
+    "period": {"type": "string", "minLength": 1, "description": "The time the count covers"}}}]},
+  "unit": {"type": "string", "minLength": 1},
+  "currency": {"type": "string", "pattern": "^([A-Z]{3}|not applicable)$"},
+  "time_zone": {"type": "string", "minLength": 1, "description": "IANA name such as Asia/Kolkata, or UTC"},
+  "date_format": {"type": "string", "minLength": 1, "description": "Such as YYYY-MM-DD or DD/MM/YYYY"},
+  "allowed_values": {"anyOf": [{"const": "not applicable"}, {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}, "description": "Each value and what it means"}]},
+  "empty_means": {"enum": ["unknown", "zero", "none", "not collected", "use default", "never empty"]},
+  "default": {"type": ["string", "number", "boolean"]},
+  "source": {"type": "string", "minLength": 1},
+  "version": {"type": "string", "minLength": 1}
+ }
+}

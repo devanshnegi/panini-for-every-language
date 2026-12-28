@@ -21,11 +21,24 @@ def follow_written_method(rules, word, form_type):
     t, word = rules["form_types"][form_type], unicodedata.normalize("NFC", word)
     if word in t["exceptions"]:
         return t["exceptions"][word]
+    kind = t.get("kind", "ending")
     for size in range(min(6, len(word)), -1, -1):
-        ending = word[len(word) - size:]
-        if ending in t["rules"]:
-            front, cut, add = t["rules"][ending]
-            return [front + word[:len(word) - len(cut)] + add] if word.endswith(cut) else []
+        key = word[:size] if kind == "start" else word[len(word) - size:]
+        if key not in t["rules"]:
+            continue
+        if kind == "inside":
+            front, edits = t["rules"][key]
+            made = word
+            for n, old, new in reversed(edits):  # last edit first, so earlier places do not move
+                at = len(word) - n
+                if at < 0 or word[at:at + len(old)] != old:
+                    return []
+                made = made[:at] + new + made[at + len(old):]
+            return [front + made]
+        far, cut, add = t["rules"][key]
+        if kind == "start":
+            return [add + word[len(cut):] + far] if word.startswith(cut) else []
+        return [far + word[:len(word) - len(cut)] + add] if word.endswith(cut) else []
     return []
 
 

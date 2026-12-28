@@ -1,0 +1,240 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Panini for Every Language: static data",
+  "version": "1.0-draft",
+  "description": "Plain JSON files, read only. No key. null means unknown. Licences differ by file and are named inside. Meaning and translation quality are not tested.",
+  "license": {
+   "name": "See docs/api/README.md",
+   "url": "README.md"
+  }
+ },
+ "servers": [
+  {
+   "url": "v1",
+   "description": "Relative to this file"
+  }
+ ],
+ "paths": {
+  "/codes.json": {
+   "get": {
+    "summary": "Find the files for any known code",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  },
+  "/index.json": {
+   "get": {
+    "summary": "All languages, short list",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  },
+  "/names.json": {
+   "get": {
+    "summary": "Other names for each language",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  },
+  "/summary.json": {
+   "get": {
+    "summary": "Totals and sources",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  },
+  "/grammar/index.json": {
+   "get": {
+    "summary": "Languages with grammar data",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  },
+  "/languages/{id}.json": {
+   "get": {
+    "summary": "Everything known about one language",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "description": "Glottolog code, such as hind1269",
+      "schema": {
+       "type": "string",
+       "pattern": "^[a-z0-9]{8}$"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  },
+  "/grammar/{code}.json": {
+   "get": {
+    "summary": "Scores, word order, rulebook, sources and gaps",
+    "parameters": [
+     {
+      "name": "code",
+      "in": "path",
+      "required": true,
+      "description": "Three-letter language code. 'sjo-xibe' is the one longer code.",
+      "schema": {
+       "type": "string",
+       "pattern": "^[a-z]{3}(-[a-z0-9]+)*$"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  },
+  "/rules/{code}.json": {
+   "get": {
+    "summary": "Learned word rules, with instructions for using them",
+    "parameters": [
+     {
+      "name": "code",
+      "in": "path",
+      "required": true,
+      "description": "Three-letter language code. 'sjo-xibe' is the one longer code.",
+      "schema": {
+       "type": "string",
+       "pattern": "^[a-z]{3}(-[a-z0-9]+)*$"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  },
+  "/../../data/signals.json": {
+   "get": {
+    "summary": "Animal, plant, Earth, space and sacred signals",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  },
+  "/../../data/formal/languages.json": {
+   "get": {
+    "summary": "Programming and other formal languages",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  },
+  "/../../data/sounds.json": {
+   "get": {
+    "summary": "Speech sounds, from PHOIBLE",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "The file",
+      "content": {
+       "application/json": {}
+      }
+     },
+     "404": {
+      "description": "We have no such file"
+     }
+    }
+   }
+  }
+ }
+}

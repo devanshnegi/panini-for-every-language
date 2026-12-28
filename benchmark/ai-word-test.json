@@ -1,0 +1,1729 @@
+{
+ "date": "2026-12-28",
+ "words": 108,
+ "licence": "CC BY-SA 3.0, words from UniMorph",
+ "rules_alone_right": 98,
+ "how": "Dictionary words the rules never saw, in Hindi, Turkish, Zulu, Faroese and Chichicapan Zapotec. Each way was one fresh run with no access to the answers. File access was checked afterwards.",
+ "limits": [
+  "One run each, not the three planned",
+  "108 words in 5 languages, chosen by us",
+  "Only Claude models",
+  "Single words, not translations",
+  "Working alone was unfair for some forms, because their labels have no plain description",
+  "Hindi and Turkish were close to perfect with examples, so rules had little to add"
+ ],
+ "runs": [
+  {
+   "model": "smaller Claude model",
+   "given": "alone",
+   "right": 54,
+   "right_ignoring_length_marks": 56,
+   "by_language": {
+    "hin": 14,
+    "tur": 24,
+    "zul": 0,
+    "fao": 16,
+    "zpv": 0
+   },
+   "answers": {
+    "hin1": "सड़ता",
+    "hin2": "दिलाता",
+    "hin3": "हगता",
+    "hin4": "अपनाता",
+    "hin5": "चिल्लाने",
+    "hin6": "छींकने",
+    "hin7": "तरसने",
+    "hin8": "टपकने",
+    "hin9": "डलवाइए",
+    "hin10": "तरसिए",
+    "hin11": "हिलिए",
+    "hin12": "अपनाइए",
+    "hin13": "जानी",
+    "hin14": "चुकी",
+    "hin15": "मोड़ी",
+    "hin16": "फूँकी",
+    "hin17": "जानिए",
+    "hin18": "निखारिए",
+    "hin19": "खोलिए",
+    "hin20": "छिपाइए",
+    "hin21": "टपकती",
+    "hin22": "जगती",
+    "hin23": "हगती",
+    "hin24": "बेचती",
+    "tur1": "babasızları",
+    "tur2": "siteleri",
+    "tur3": "hamamları",
+    "tur4": "pozisyonları",
+    "tur5": "jiletlerinizi",
+    "tur6": "sakızlarınızı",
+    "tur7": "görüntülerinizi",
+    "tur8": "konseylerinizi",
+    "tur9": "düşmanlarımızdan",
+    "tur10": "kılıflarımızdan",
+    "tur11": "günebakanlarımızdan",
+    "tur12": "parçacıklarımızdan",
+    "tur13": "neneleriniz",
+    "tur14": "topolojileriniz",
+    "tur15": "bipleriniz",
+    "tur16": "büzleriniz",
+    "tur17": "bakmalarına",
+    "tur18": "koylarına",
+    "tur19": "dağlarına",
+    "tur20": "müzisyenlerine",
+    "tur21": "tabiyetlerin",
+    "tur22": "tercümanların",
+    "tur23": "puroların",
+    "tur24": "fahişeliklerin",
+    "zul1": "induna",
+    "zul2": "ithambo",
+    "zul3": "isiHebheru",
+    "zul4": "inhlamvu",
+    "zul5": "insizwa",
+    "zul6": "isitshalo",
+    "zul7": "unina",
+    "zul8": "ukushisa",
+    "zul9": "indlovu",
+    "zul10": "igeja",
+    "zul11": "indawo",
+    "zul12": "isilwane",
+    "zul13": "unina",
+    "zul14": "impumulo",
+    "zul15": "ikhaya",
+    "zul16": "igxolo",
+    "zul17": "ufishi",
+    "zul18": "udonga",
+    "zul19": "isikhashana",
+    "zul20": "inhlaba",
+    "zul21": "ubombo",
+    "zul22": "uphaphe",
+    "zul23": "umlomo",
+    "zul24": "impumulo",
+    "fao1": "furum",
+    "fao2": "steinbítum",
+    "fao3": "stikkarum",
+    "fao4": "menningum",
+    "fao5": "venti",
+    "fao6": "kom",
+    "fao7": "rokaði",
+    "fao8": "bar",
+    "fao9": "týsk",
+    "fao10": "randhvít",
+    "fao11": "reyst",
+    "fao12": "niðurlendsk",
+    "fao13": "myrkabrúnum",
+    "fao14": "støkum",
+    "fao15": "gitnum",
+    "fao16": "gæliskum",
+    "fao17": "bóndaligs",
+    "fao18": "smás",
+    "fao19": "feskus",
+    "fao20": "kendus",
+    "fao21": "skrúðgongna",
+    "fao22": "kalkunna",
+    "fao23": "torra",
+    "fao24": "hálvleiksstøðna",
+    "zpv1": "ni+zinn",
+    "zpv2": "ni+ñiˀi",
+    "zpv3": "ni+a+diʔtshí",
+    "zpv4": "ni+dooˀ",
+    "zpv5": "u+toˀoba",
+    "zpv6": "zhaˀata",
+    "zpv7": "dxibá",
+    "zpv8": "iulda",
+    "zpv9": "a+laˀaga",
+    "zpv10": "a+gaˀadzí",
+    "zpv11": "a+zaˀabi",
+    "zpv12": "aza"
+   }
+  },
+  {
+   "model": "smaller Claude model",
+   "given": "examples",
+   "right": 85,
+   "right_ignoring_length_marks": 91,
+   "by_language": {
+    "hin": 22,
+    "tur": 24,
+    "zul": 18,
+    "fao": 16,
+    "zpv": 5
+   },
+   "answers": {
+    "hin1": "सड़ता",
+    "hin2": "दिलाता",
+    "hin3": "हगता",
+    "hin4": "अपनाता",
+    "hin5": "चिल्लाना",
+    "hin6": "छींकना",
+    "hin7": "तरसना",
+    "hin8": "टपकना",
+    "hin9": "डलवाइए",
+    "hin10": "तरसिए",
+    "hin11": "हिलिए",
+    "hin12": "अपनाइए",
+    "hin13": "जानी",
+    "hin14": "चुकी",
+    "hin15": "मोड़ी",
+    "hin16": "फूँकी",
+    "hin17": "जानो",
+    "hin18": "निखारो",
+    "hin19": "खोलो",
+    "hin20": "छिपाओ",
+    "hin21": "टपकती",
+    "hin22": "जगती",
+    "hin23": "हगती",
+    "hin24": "बेचती",
+    "tur1": "babasızları",
+    "tur2": "siteleri",
+    "tur3": "hamamları",
+    "tur4": "pozisyonları",
+    "tur5": "jiletlerinizi",
+    "tur6": "sakızlarınızı",
+    "tur7": "görüntülerinizi",
+    "tur8": "konseylerinizi",
+    "tur9": "düşmanlarımızdan",
+    "tur10": "kılıflarımızdan",
+    "tur11": "günebakanlarımızdan",
+    "tur12": "parçacıklarımızdan",
+    "tur13": "neneleriniz",
+    "tur14": "topolojileriniz",
+    "tur15": "bipleriniz",
+    "tur16": "büzleriniz",
+    "tur17": "bakmalarına",
+    "tur18": "koylarına",
+    "tur19": "dağlarına",
+    "tur20": "müzisyenlerine",
+    "tur21": "tabiyetlerin",
+    "tur22": "tercümanların",
+    "tur23": "puroların",
+    "tur24": "fahişeliklerin",
+    "zul1": "yinduna",
+    "zul2": "yithambo",
+    "zul3": "yisiHebheru",
+    "zul4": "yinhlamvu",
+    "zul5": "okwensizwa",
+    "zul6": "okwesitshalo",
+    "zul7": "okwonina",
+    "zul8": "okwokushisa",
+    "zul9": "obezindlovu",
+    "zul10": "obamageja",
+    "zul11": "obezindawo",
+    "zul12": "obezilwane",
+    "zul13": "sabanina",
+    "zul14": "sezimpumulo",
+    "zul15": "samakhaya",
+    "zul16": "samagxolo",
+    "zul17": "bezifishi",
+    "zul18": "bezindonga",
+    "zul19": "bezikhashana",
+    "zul20": "bezinhlaba",
+    "zul21": "olwobombo",
+    "zul22": "olwophaphe",
+    "zul23": "olwomlomo",
+    "zul24": "olwempumulo",
+    "fao1": "furum",
+    "fao2": "steinbítum",
+    "fao3": "stikkarum",
+    "fao4": "menningum",
+    "fao5": "venti",
+    "fao6": "kom",
+    "fao7": "rokti",
+    "fao8": "bar",
+    "fao9": "týskt",
+    "fao10": "randhvítt",
+    "fao11": "reyst",
+    "fao12": "niðurlendskt",
+    "fao13": "myrkabrúnum",
+    "fao14": "støkum",
+    "fao15": "gitnum",
+    "fao16": "gæliskum",
+    "fao17": "bóndaligs",
+    "fao18": "smás",
+    "fao19": "fesks",
+    "fao20": "kends",
+    "fao21": "skrúðgongna",
+    "fao22": "kalkuna",
+    "fao23": "torra",
+    "fao24": "hálvleiksstøðna",
+    "zpv1": "rzinn",
+    "zpv2": "rñiˀi",
+    "zpv3": "radiʔtshí",
+    "zpv4": "rdooˀ",
+    "zpv5": "gutoˀoba",
+    "zpv6": "shaˀata",
+    "zpv7": "txibá",
+    "zpv8": "dxiulda",
+    "zpv9": "balaˀaga",
+    "zpv10": "gugaˀadzí",
+    "zpv11": "bizaˀabi",
+    "zpv12": "baza"
+   }
+  },
+  {
+   "model": "smaller Claude model",
+   "given": "examples and rules",
+   "right": 101,
+   "right_ignoring_length_marks": 101,
+   "by_language": {
+    "hin": 24,
+    "tur": 24,
+    "zul": 21,
+    "fao": 22,
+    "zpv": 10
+   },
+   "answers": {
+    "hin1": "सड़ता",
+    "hin2": "दिलाता",
+    "hin3": "हगता",
+    "hin4": "अपनाता",
+    "hin5": "चिल्लाना",
+    "hin6": "छींकना",
+    "hin7": "तरसना",
+    "hin8": "टपकना",
+    "hin9": "डलवाइये",
+    "hin10": "तरसिए",
+    "hin11": "हिलिए",
+    "hin12": "अपनाइये",
+    "hin13": "जानी",
+    "hin14": "चुकी",
+    "hin15": "मोड़ी",
+    "hin16": "फूँकी",
+    "hin17": "जानो",
+    "hin18": "निखारो",
+    "hin19": "खोलो",
+    "hin20": "छिपाओ",
+    "hin21": "टपकती",
+    "hin22": "जगती",
+    "hin23": "हगती",
+    "hin24": "बेचती",
+    "tur1": "babasızları",
+    "tur2": "siteleri",
+    "tur3": "hamamları",
+    "tur4": "pozisyonları",
+    "tur5": "jiletlerinizi",
+    "tur6": "sakızlarınızı",
+    "tur7": "görüntülerinizi",
+    "tur8": "konseylerinizi",
+    "tur9": "düşmanlarımızdan",
+    "tur10": "kılıflarımızdan",
+    "tur11": "günebakanlarımızdan",
+    "tur12": "parçacıklarımızdan",
+    "tur13": "neneleriniz",
+    "tur14": "topolojileriniz",
+    "tur15": "bipleriniz",
+    "tur16": "büzleriniz",
+    "tur17": "bakmalarına",
+    "tur18": "koylarına",
+    "tur19": "dağlarına",
+    "tur20": "müzisyenlerine",
+    "tur21": "tabiyetlerin",
+    "tur22": "tercümanların",
+    "tur23": "puroların",
+    "tur24": "fahişeliklerin",
+    "zul1": "yinduna",
+    "zul2": "yīthambo",
+    "zul3": "yisiHebheru",
+    "zul4": "yinhlamvu",
+    "zul5": "okwensizwa",
+    "zul6": "okwesitshalo",
+    "zul7": "okwōnina",
+    "zul8": "okwokushisa",
+    "zul9": "obezindlovu",
+    "zul10": "obamageja",
+    "zul11": "obezindawo",
+    "zul12": "obezilwane",
+    "zul13": "sōnina",
+    "zul14": "sezimpumulo",
+    "zul15": "samakhaya",
+    "zul16": "samagxolo",
+    "zul17": "bōfishi",
+    "zul18": "bōdonga",
+    "zul19": "bezikhashana",
+    "zul20": "bezinhlaba",
+    "zul21": "olwōbombo",
+    "zul22": "olukaphaphe",
+    "zul23": "olwomlomo",
+    "zul24": "olwempumulo",
+    "fao1": "furum",
+    "fao2": "steinbítum",
+    "fao3": "stikkarum",
+    "fao4": "menningum",
+    "fao5": "venti",
+    "fao6": "kom",
+    "fao7": "roknaði",
+    "fao8": "bar",
+    "fao9": "týsk",
+    "fao10": "randhvít",
+    "fao11": "reyst",
+    "fao12": "niðurlendsk",
+    "fao13": "myrkabrúnum",
+    "fao14": "støkum",
+    "fao15": "gitnum",
+    "fao16": "gæliskum",
+    "fao17": "bóndaligs",
+    "fao18": "smás",
+    "fao19": "fesks",
+    "fao20": "kends",
+    "fao21": "skrúðgonga",
+    "fao22": "kalkuna",
+    "fao23": "torra",
+    "fao24": "hálvleiksstøða",
+    "zpv1": "rzinn",
+    "zpv2": "rñiˀi",
+    "zpv3": "radiʔtshí",
+    "zpv4": "rdooˀ",
+    "zpv5": "gútoˀoba",
+    "zpv6": "gízhaˀata",
+    "zpv7": "txîbá",
+    "zpv8": "dxîulda",
+    "zpv9": "balaˀaga",
+    "zpv10": "bigaˀadzí",
+    "zpv11": "guzaˀabi",
+    "zpv12": "guaza"
+   }
+  },
+  {
+   "model": "larger Claude model",
+   "given": "alone",
+   "right": 72,
+   "right_ignoring_length_marks": 76,
+   "by_language": {
+    "hin": 14,
+    "tur": 24,
+    "zul": 9,
+    "fao": 21,
+    "zpv": 4
+   },
+   "answers": {
+    "hin1": "सड़ता",
+    "hin2": "दिलाता",
+    "hin3": "हगता",
+    "hin4": "अपनाता",
+    "hin5": "चिल्लाने",
+    "hin6": "छींकने",
+    "hin7": "तरसने",
+    "hin8": "टपकने",
+    "hin9": "डलवाइए",
+    "hin10": "तरसिए",
+    "hin11": "हिलिए",
+    "hin12": "अपनाइए",
+    "hin13": "जानी",
+    "hin14": "चुकी",
+    "hin15": "मोड़ी",
+    "hin16": "फूँकी",
+    "hin17": "जानिए",
+    "hin18": "निखारिए",
+    "hin19": "खोलिए",
+    "hin20": "छिपाइए",
+    "hin21": "टपकती",
+    "hin22": "जगती",
+    "hin23": "हगती",
+    "hin24": "बेचती",
+    "tur1": "babasızları",
+    "tur2": "siteleri",
+    "tur3": "hamamları",
+    "tur4": "pozisyonları",
+    "tur5": "jiletlerinizi",
+    "tur6": "sakızlarınızı",
+    "tur7": "görüntülerinizi",
+    "tur8": "konseylerinizi",
+    "tur9": "düşmanlarımızdan",
+    "tur10": "kılıflarımızdan",
+    "tur11": "günebakanlarımızdan",
+    "tur12": "parçacıklarımızdan",
+    "tur13": "neneleriniz",
+    "tur14": "topolojileriniz",
+    "tur15": "bipleriniz",
+    "tur16": "büzleriniz",
+    "tur17": "bakmalarına",
+    "tur18": "koylarına",
+    "tur19": "dağlarına",
+    "tur20": "müzisyenlerine",
+    "tur21": "tabiyetlerin",
+    "tur22": "tercümanların",
+    "tur23": "puroların",
+    "tur24": "fahişeliklerin",
+    "zul1": "yinduna",
+    "zul2": "lithambo",
+    "zul3": "yisiHebheru",
+    "zul4": "yinhlamvu",
+    "zul5": "ngokwensizwa",
+    "zul6": "ngokwesitshalo",
+    "zul7": "ngokukanina",
+    "zul8": "ngokokushisa",
+    "zul9": "ngobezindlovu",
+    "zul10": "ngobamageja",
+    "zul11": "ngobezindawo",
+    "zul12": "ngobezilwane",
+    "zul13": "sonina",
+    "zul14": "sezimpumulo",
+    "zul15": "samakhaya",
+    "zul16": "samagxolo",
+    "zul17": "bofishi",
+    "zul18": "bezindonga",
+    "zul19": "bezikhashana",
+    "zul20": "bezinhlaba",
+    "zul21": "ngolobombo",
+    "zul22": "ngolophaphe",
+    "zul23": "ngolomlomo",
+    "zul24": "ngolwempumulo",
+    "fao1": "furum",
+    "fao2": "steinbítum",
+    "fao3": "stikkarum",
+    "fao4": "menningum",
+    "fao5": "vandi",
+    "fao6": "kom",
+    "fao7": "roknaði",
+    "fao8": "bar",
+    "fao9": "týsk",
+    "fao10": "randhvít",
+    "fao11": "reyst",
+    "fao12": "niðurlendsk",
+    "fao13": "myrkabrúnum",
+    "fao14": "støkum",
+    "fao15": "gitnum",
+    "fao16": "gæliskum",
+    "fao17": "bóndaligs",
+    "fao18": "smás",
+    "fao19": "fesks",
+    "fao20": "kends",
+    "fao21": "skrúðgongna",
+    "fao22": "kalkuna",
+    "fao23": "torra",
+    "fao24": "hálvleiksstøðna",
+    "zpv1": "rzinn",
+    "zpv2": "rñiˀi",
+    "zpv3": "ra+diʔtshí",
+    "zpv4": "rdooˀ",
+    "zpv5": "gu+toˀoba",
+    "zpv6": "yzhaˀata",
+    "zpv7": "gdxibá",
+    "zpv8": "giulda",
+    "zpv9": "bu+laˀaga",
+    "zpv10": "bgaˀadzí",
+    "zpv11": "bzaˀabi",
+    "zpv12": "guza"
+   }
+  },
+  {
+   "model": "larger Claude model",
+   "given": "examples",
+   "right": 101,
+   "right_ignoring_length_marks": 104,
+   "by_language": {
+    "hin": 24,
+    "tur": 24,
+    "zul": 21,
+    "fao": 23,
+    "zpv": 9
+   },
+   "answers": {
+    "hin1": "सड़ता",
+    "hin2": "दिलाता",
+    "hin3": "हगता",
+    "hin4": "अपनाता",
+    "hin5": "चिल्लाना",
+    "hin6": "छींकना",
+    "hin7": "तरसना",
+    "hin8": "टपकना",
+    "hin9": "डलवाइये",
+    "hin10": "तरसिए",
+    "hin11": "हिलिए",
+    "hin12": "अपनाइये",
+    "hin13": "जानी",
+    "hin14": "चुकी",
+    "hin15": "मोड़ी",
+    "hin16": "फूँकी",
+    "hin17": "जानो",
+    "hin18": "निखारो",
+    "hin19": "खोलो",
+    "hin20": "छिपाओ",
+    "hin21": "टपकती",
+    "hin22": "जगती",
+    "hin23": "हगती",
+    "hin24": "बेचती",
+    "tur1": "babasızları",
+    "tur2": "siteleri",
+    "tur3": "hamamları",
+    "tur4": "pozisyonları",
+    "tur5": "jiletlerinizi",
+    "tur6": "sakızlarınızı",
+    "tur7": "görüntülerinizi",
+    "tur8": "konseylerinizi",
+    "tur9": "düşmanlarımızdan",
+    "tur10": "kılıflarımızdan",
+    "tur11": "günebakanlarımızdan",
+    "tur12": "parçacıklarımızdan",
+    "tur13": "neneleriniz",
+    "tur14": "topolojileriniz",
+    "tur15": "bipleriniz",
+    "tur16": "büzleriniz",
+    "tur17": "bakmalarına",
+    "tur18": "koylarına",
+    "tur19": "dağlarına",
+    "tur20": "müzisyenlerine",
+    "tur21": "tabiyetlerin",
+    "tur22": "tercümanların",
+    "tur23": "puroların",
+    "tur24": "fahişeliklerin",
+    "zul1": "yinduna",
+    "zul2": "yithambo",
+    "zul3": "yisiHebheru",
+    "zul4": "yinhlamvu",
+    "zul5": "okwensizwa",
+    "zul6": "okwesitshalo",
+    "zul7": "okukanina",
+    "zul8": "okwokushisa",
+    "zul9": "obezindlovu",
+    "zul10": "obamageja",
+    "zul11": "obezindawo",
+    "zul12": "obezilwane",
+    "zul13": "sonina",
+    "zul14": "sezimpumulo",
+    "zul15": "samakhaya",
+    "zul16": "samagxolo",
+    "zul17": "bofishi",
+    "zul18": "bezindonga",
+    "zul19": "bezikhashana",
+    "zul20": "bezinhlaba",
+    "zul21": "olwōbombo",
+    "zul22": "olwōphaphe",
+    "zul23": "olwomlomo",
+    "zul24": "olwempumulo",
+    "fao1": "furum",
+    "fao2": "steinbítum",
+    "fao3": "stikkarum",
+    "fao4": "menningum",
+    "fao5": "vandi",
+    "fao6": "kom",
+    "fao7": "roknaði",
+    "fao8": "bar",
+    "fao9": "týsk",
+    "fao10": "randhvít",
+    "fao11": "reyst",
+    "fao12": "niðurlendsk",
+    "fao13": "myrkabrúnum",
+    "fao14": "støkum",
+    "fao15": "gitnum",
+    "fao16": "gæliskum",
+    "fao17": "bóndaligs",
+    "fao18": "smás",
+    "fao19": "fesks",
+    "fao20": "kends",
+    "fao21": "skrúðgonga",
+    "fao22": "kalkuna",
+    "fao23": "torra",
+    "fao24": "hálvleiksstøða",
+    "zpv1": "rzinn",
+    "zpv2": "rñiˀi",
+    "zpv3": "radiʔtshí",
+    "zpv4": "rdooˀ",
+    "zpv5": "gútoˀoba",
+    "zpv6": "shaˀata",
+    "zpv7": "txibá",
+    "zpv8": "dxîulda",
+    "zpv9": "balaˀaga",
+    "zpv10": "bigaˀadzí",
+    "zpv11": "bizaˀabi",
+    "zpv12": "guza"
+   }
+  },
+  {
+   "model": "larger Claude model",
+   "given": "examples and rules",
+   "right": 104,
+   "right_ignoring_length_marks": 104,
+   "by_language": {
+    "hin": 24,
+    "tur": 24,
+    "zul": 23,
+    "fao": 23,
+    "zpv": 10
+   },
+   "answers": {
+    "hin1": "सड़ता",
+    "hin2": "दिलाता",
+    "hin3": "हगता",
+    "hin4": "अपनाता",
+    "hin5": "चिल्लाना",
+    "hin6": "छींकना",
+    "hin7": "तरसना",
+    "hin8": "टपकना",
+    "hin9": "डलवाइये",
+    "hin10": "तरसिए",
+    "hin11": "हिलिए",
+    "hin12": "अपनाइये",
+    "hin13": "जानी",
+    "hin14": "चुकी",
+    "hin15": "मोड़ी",
+    "hin16": "फूँकी",
+    "hin17": "जानो",
+    "hin18": "निखारो",
+    "hin19": "खोलो",
+    "hin20": "छिपाओ",
+    "hin21": "टपकती",
+    "hin22": "जगती",
+    "hin23": "हगती",
+    "hin24": "बेचती",
+    "tur1": "babasızları",
+    "tur2": "siteleri",
+    "tur3": "hamamları",
+    "tur4": "pozisyonları",
+    "tur5": "jiletlerinizi",
+    "tur6": "sakızlarınızı",
+    "tur7": "görüntülerinizi",
+    "tur8": "konseylerinizi",
+    "tur9": "düşmanlarımızdan",
+    "tur10": "kılıflarımızdan",
+    "tur11": "günebakanlarımızdan",
+    "tur12": "parçacıklarımızdan",
+    "tur13": "neneleriniz",
+    "tur14": "topolojileriniz",
+    "tur15": "bipleriniz",
+    "tur16": "büzleriniz",
+    "tur17": "bakmalarına",
+    "tur18": "koylarına",
+    "tur19": "dağlarına",
+    "tur20": "müzisyenlerine",
+    "tur21": "tabiyetlerin",
+    "tur22": "tercümanların",
+    "tur23": "puroların",
+    "tur24": "fahişeliklerin",
+    "zul1": "yinduna",
+    "zul2": "yīthambo",
+    "zul3": "yisiHebheru",
+    "zul4": "yinhlamvu",
+    "zul5": "okwensizwa",
+    "zul6": "okwesitshalo",
+    "zul7": "okwōnina",
+    "zul8": "okwokushisa",
+    "zul9": "obezindlovu",
+    "zul10": "obamageja",
+    "zul11": "obezindawo",
+    "zul12": "obezilwane",
+    "zul13": "sōnina",
+    "zul14": "sezimpumulo",
+    "zul15": "samakhaya",
+    "zul16": "samagxolo",
+    "zul17": "bōfishi",
+    "zul18": "bezindonga",
+    "zul19": "bezikhashana",
+    "zul20": "bezinhlaba",
+    "zul21": "olwōbombo",
+    "zul22": "olwōphaphe",
+    "zul23": "olwomlomo",
+    "zul24": "olwempumulo",
+    "fao1": "furum",
+    "fao2": "steinbítum",
+    "fao3": "stikkarum",
+    "fao4": "menningum",
+    "fao5": "vandi",
+    "fao6": "kom",
+    "fao7": "roknaði",
+    "fao8": "bar",
+    "fao9": "týsk",
+    "fao10": "randhvít",
+    "fao11": "reyst",
+    "fao12": "niðurlendsk",
+    "fao13": "myrkabrúnum",
+    "fao14": "støkum",
+    "fao15": "gitnum",
+    "fao16": "gæliskum",
+    "fao17": "bóndaligs",
+    "fao18": "smás",
+    "fao19": "fesks",
+    "fao20": "kends",
+    "fao21": "skrúðgonga",
+    "fao22": "kalkuna",
+    "fao23": "torra",
+    "fao24": "hálvleiksstøða",
+    "zpv1": "rzinn",
+    "zpv2": "rñiˀi",
+    "zpv3": "radiʔtshí",
+    "zpv4": "rdooˀ",
+    "zpv5": "gútoˀoba",
+    "zpv6": "gízhaˀata",
+    "zpv7": "txîbá",
+    "zpv8": "dxîulda",
+    "zpv9": "balaˀaga",
+    "zpv10": "bigaˀadzí",
+    "zpv11": "guzaˀabi",
+    "zpv12": "guaza"
+   }
+  }
+ ],
+ "items": {
+  "hin1": {
+   "gold": [
+    "सड़ता"
+   ],
+   "rule": "सड़ता",
+   "score": 100,
+   "word": "सड़ना",
+   "tag": "V;V.PTCP;MASC;SG;IPFV"
+  },
+  "hin2": {
+   "gold": [
+    "दिलाता"
+   ],
+   "rule": "दिलाता",
+   "score": 100,
+   "word": "दिलाना",
+   "tag": "V;V.PTCP;MASC;SG;IPFV"
+  },
+  "hin3": {
+   "gold": [
+    "हगता"
+   ],
+   "rule": "हगता",
+   "score": 100,
+   "word": "हगना",
+   "tag": "V;V.PTCP;MASC;SG;IPFV"
+  },
+  "hin4": {
+   "gold": [
+    "अपनाता"
+   ],
+   "rule": "अपनाता",
+   "score": 100,
+   "word": "अपनाना",
+   "tag": "V;V.PTCP;MASC;SG;IPFV"
+  },
+  "hin5": {
+   "gold": [
+    "चिल्लाना"
+   ],
+   "rule": "चिल्लाना",
+   "score": 100,
+   "word": "चिल्लाना",
+   "tag": "V;NFIN;LGSPEC1"
+  },
+  "hin6": {
+   "gold": [
+    "छींकना"
+   ],
+   "rule": "छींकना",
+   "score": 100,
+   "word": "छींकना",
+   "tag": "V;NFIN;LGSPEC1"
+  },
+  "hin7": {
+   "gold": [
+    "तरसना"
+   ],
+   "rule": "तरसना",
+   "score": 100,
+   "word": "तरसना",
+   "tag": "V;NFIN;LGSPEC1"
+  },
+  "hin8": {
+   "gold": [
+    "टपकना"
+   ],
+   "rule": "टपकना",
+   "score": 100,
+   "word": "टपकना",
+   "tag": "V;NFIN;LGSPEC1"
+  },
+  "hin9": {
+   "gold": [
+    "डलवाइये"
+   ],
+   "rule": "डलवाइये",
+   "score": 91,
+   "word": "डलवाना",
+   "tag": "V;2;PL;IMP;FORM"
+  },
+  "hin10": {
+   "gold": [
+    "तरसिए"
+   ],
+   "rule": "तरसिए",
+   "score": 91,
+   "word": "तरसना",
+   "tag": "V;2;PL;IMP;FORM"
+  },
+  "hin11": {
+   "gold": [
+    "हिलिए"
+   ],
+   "rule": "हिलिए",
+   "score": 91,
+   "word": "हिलना",
+   "tag": "V;2;PL;IMP;FORM"
+  },
+  "hin12": {
+   "gold": [
+    "अपनाइये"
+   ],
+   "rule": "अपनाइये",
+   "score": 91,
+   "word": "अपनाना",
+   "tag": "V;2;PL;IMP;FORM"
+  },
+  "hin13": {
+   "gold": [
+    "जानी"
+   ],
+   "rule": "जानी",
+   "score": 91,
+   "word": "जानना",
+   "tag": "V;V.PTCP;FEM;SG;PFV"
+  },
+  "hin14": {
+   "gold": [
+    "चुकी"
+   ],
+   "rule": "चुकी",
+   "score": 91,
+   "word": "चुकना",
+   "tag": "V;V.PTCP;FEM;SG;PFV"
+  },
+  "hin15": {
+   "gold": [
+    "मोड़ी"
+   ],
+   "rule": "मोड़ी",
+   "score": 91,
+   "word": "मोड़ना",
+   "tag": "V;V.PTCP;FEM;SG;PFV"
+  },
+  "hin16": {
+   "gold": [
+    "फूँकी"
+   ],
+   "rule": "फूँकी",
+   "score": 91,
+   "word": "फूँकना",
+   "tag": "V;V.PTCP;FEM;SG;PFV"
+  },
+  "hin17": {
+   "gold": [
+    "जानो"
+   ],
+   "rule": "जानो",
+   "score": 91,
+   "word": "जानना",
+   "tag": "V;2;SG;IMP;FORM"
+  },
+  "hin18": {
+   "gold": [
+    "निखारो"
+   ],
+   "rule": "निखारो",
+   "score": 91,
+   "word": "निखारना",
+   "tag": "V;2;SG;IMP;FORM"
+  },
+  "hin19": {
+   "gold": [
+    "खोलो"
+   ],
+   "rule": "खोलो",
+   "score": 91,
+   "word": "खोलना",
+   "tag": "V;2;SG;IMP;FORM"
+  },
+  "hin20": {
+   "gold": [
+    "छिपाओ"
+   ],
+   "rule": "छिपाओ",
+   "score": 91,
+   "word": "छिपाना",
+   "tag": "V;2;SG;IMP;FORM"
+  },
+  "hin21": {
+   "gold": [
+    "टपकती"
+   ],
+   "rule": "टपकती",
+   "score": 100,
+   "word": "टपकना",
+   "tag": "V;V.PTCP;FEM;SG;IPFV"
+  },
+  "hin22": {
+   "gold": [
+    "जगती"
+   ],
+   "rule": "जगती",
+   "score": 100,
+   "word": "जगना",
+   "tag": "V;V.PTCP;FEM;SG;IPFV"
+  },
+  "hin23": {
+   "gold": [
+    "हगती"
+   ],
+   "rule": "हगती",
+   "score": 100,
+   "word": "हगना",
+   "tag": "V;V.PTCP;FEM;SG;IPFV"
+  },
+  "hin24": {
+   "gold": [
+    "बेचती"
+   ],
+   "rule": "बेचती",
+   "score": 100,
+   "word": "बेचना",
+   "tag": "V;V.PTCP;FEM;SG;IPFV"
+  },
+  "tur1": {
+   "gold": [
+    "babasızları"
+   ],
+   "rule": "babasızları",
+   "score": 96,
+   "word": "babasız",
+   "tag": "N;ACC;PL"
+  },
+  "tur2": {
+   "gold": [
+    "siteleri"
+   ],
+   "rule": "siteleri",
+   "score": 96,
+   "word": "site",
+   "tag": "N;ACC;PL"
+  },
+  "tur3": {
+   "gold": [
+    "hamamları"
+   ],
+   "rule": "hamamları",
+   "score": 96,
+   "word": "hamam",
+   "tag": "N;ACC;PL"
+  },
+  "tur4": {
+   "gold": [
+    "pozisyonları"
+   ],
+   "rule": "pozisyonları",
+   "score": 96,
+   "word": "pozisyon",
+   "tag": "N;ACC;PL"
+  },
+  "tur5": {
+   "gold": [
+    "jiletlerinizi"
+   ],
+   "rule": "jiletlerinizi",
+   "score": 98,
+   "word": "jilet",
+   "tag": "N;ACC;PL;PSS2P"
+  },
+  "tur6": {
+   "gold": [
+    "sakızlarınızı"
+   ],
+   "rule": "sakızlarınızı",
+   "score": 98,
+   "word": "sakız",
+   "tag": "N;ACC;PL;PSS2P"
+  },
+  "tur7": {
+   "gold": [
+    "görüntülerinizi"
+   ],
+   "rule": "görüntülerinizi",
+   "score": 98,
+   "word": "görüntü",
+   "tag": "N;ACC;PL;PSS2P"
+  },
+  "tur8": {
+   "gold": [
+    "konseylerinizi"
+   ],
+   "rule": "konseylerinizi",
+   "score": 98,
+   "word": "konsey",
+   "tag": "N;ACC;PL;PSS2P"
+  },
+  "tur9": {
+   "gold": [
+    "düşmanlarımızdan"
+   ],
+   "rule": "düşmanlarımızdan",
+   "score": 98,
+   "word": "düşman",
+   "tag": "N;ABL;PL;PSS1P"
+  },
+  "tur10": {
+   "gold": [
+    "kılıflarımızdan"
+   ],
+   "rule": "kılıflarımızdan",
+   "score": 98,
+   "word": "kılıf",
+   "tag": "N;ABL;PL;PSS1P"
+  },
+  "tur11": {
+   "gold": [
+    "günebakanlarımızdan"
+   ],
+   "rule": "günebakanlarımızdan",
+   "score": 98,
+   "word": "günebakan",
+   "tag": "N;ABL;PL;PSS1P"
+  },
+  "tur12": {
+   "gold": [
+    "parçacıklarımızdan"
+   ],
+   "rule": "parçacıklarımızdan",
+   "score": 98,
+   "word": "parçacık",
+   "tag": "N;ABL;PL;PSS1P"
+  },
+  "tur13": {
+   "gold": [
+    "neneleriniz"
+   ],
+   "rule": "neneleriniz",
+   "score": 98,
+   "word": "nene",
+   "tag": "N;NOM;PL;PSS2P"
+  },
+  "tur14": {
+   "gold": [
+    "topolojileriniz"
+   ],
+   "rule": "topolojileriniz",
+   "score": 98,
+   "word": "topoloji",
+   "tag": "N;NOM;PL;PSS2P"
+  },
+  "tur15": {
+   "gold": [
+    "bipleriniz"
+   ],
+   "rule": "bipleriniz",
+   "score": 98,
+   "word": "bip",
+   "tag": "N;NOM;PL;PSS2P"
+  },
+  "tur16": {
+   "gold": [
+    "büzleriniz"
+   ],
+   "rule": "büzleriniz",
+   "score": 98,
+   "word": "büz",
+   "tag": "N;NOM;PL;PSS2P"
+  },
+  "tur17": {
+   "gold": [
+    "bakmalarına"
+   ],
+   "rule": "bakmalarına",
+   "score": 98,
+   "word": "bakma",
+   "tag": "N;DAT;PL;PSS3S"
+  },
+  "tur18": {
+   "gold": [
+    "koylarına"
+   ],
+   "rule": "koylarına",
+   "score": 98,
+   "word": "koy",
+   "tag": "N;DAT;PL;PSS3S"
+  },
+  "tur19": {
+   "gold": [
+    "dağlarına"
+   ],
+   "rule": "dağlarına",
+   "score": 98,
+   "word": "dağ",
+   "tag": "N;DAT;PL;PSS3S"
+  },
+  "tur20": {
+   "gold": [
+    "müzisyenlerine"
+   ],
+   "rule": "müzisyenlerine",
+   "score": 98,
+   "word": "müzisyen",
+   "tag": "N;DAT;PL;PSS3S"
+  },
+  "tur21": {
+   "gold": [
+    "tabiyetlerin"
+   ],
+   "rule": "tabiyetlerin",
+   "score": 96,
+   "word": "tabiyet",
+   "tag": "N;GEN;PL"
+  },
+  "tur22": {
+   "gold": [
+    "tercümanların"
+   ],
+   "rule": "tercümanların",
+   "score": 96,
+   "word": "tercüman",
+   "tag": "N;GEN;PL"
+  },
+  "tur23": {
+   "gold": [
+    "puroların"
+   ],
+   "rule": "puroların",
+   "score": 96,
+   "word": "puro",
+   "tag": "N;GEN;PL"
+  },
+  "tur24": {
+   "gold": [
+    "fahişeliklerin"
+   ],
+   "rule": "fahişeliklerin",
+   "score": 96,
+   "word": "fahişelik",
+   "tag": "N;GEN;PL"
+  },
+  "zul1": {
+   "gold": [
+    "yinduna"
+   ],
+   "rule": "yinduna",
+   "score": 87,
+   "word": "induna",
+   "tag": "N;SG;LGSPEC1"
+  },
+  "zul2": {
+   "gold": [
+    "yīthambo"
+   ],
+   "rule": "yīthambo",
+   "score": 87,
+   "word": "ithambo",
+   "tag": "N;SG;LGSPEC1"
+  },
+  "zul3": {
+   "gold": [
+    "yisiHebheru"
+   ],
+   "rule": "yisiHebheru",
+   "score": 87,
+   "word": "isiHebheru",
+   "tag": "N;SG;LGSPEC1"
+  },
+  "zul4": {
+   "gold": [
+    "yinhlamvu"
+   ],
+   "rule": "yinhlamvu",
+   "score": 87,
+   "word": "inhlamvu",
+   "tag": "N;SG;LGSPEC1"
+  },
+  "zul5": {
+   "gold": [
+    "okwensizwa"
+   ],
+   "rule": "okwensizwa",
+   "score": 84,
+   "word": "insizwa",
+   "tag": "N;SG;LGSPEC1;PSSB15"
+  },
+  "zul6": {
+   "gold": [
+    "okwesitshalo"
+   ],
+   "rule": "okwesitshalo",
+   "score": 84,
+   "word": "isitshalo",
+   "tag": "N;SG;LGSPEC1;PSSB15"
+  },
+  "zul7": {
+   "gold": [
+    "okukanina"
+   ],
+   "rule": "okwōnina",
+   "score": 84,
+   "word": "unina",
+   "tag": "N;SG;LGSPEC1;PSSB15"
+  },
+  "zul8": {
+   "gold": [
+    "okwokushisa"
+   ],
+   "rule": "okwokushisa",
+   "score": 84,
+   "word": "ukushisa",
+   "tag": "N;SG;LGSPEC1;PSSB15"
+  },
+  "zul9": {
+   "gold": [
+    "obezindlovu"
+   ],
+   "rule": "obezindlovu",
+   "score": 80,
+   "word": "indlovu",
+   "tag": "N;PL;LGSPEC1;PSSB14"
+  },
+  "zul10": {
+   "gold": [
+    "obamageja"
+   ],
+   "rule": "obamageja",
+   "score": 80,
+   "word": "igeja",
+   "tag": "N;PL;LGSPEC1;PSSB14"
+  },
+  "zul11": {
+   "gold": [
+    "obezindawo"
+   ],
+   "rule": "obezindawo",
+   "score": 80,
+   "word": "indawo",
+   "tag": "N;PL;LGSPEC1;PSSB14"
+  },
+  "zul12": {
+   "gold": [
+    "obezilwane"
+   ],
+   "rule": "obezilwane",
+   "score": 80,
+   "word": "isilwane",
+   "tag": "N;PL;LGSPEC1;PSSB14"
+  },
+  "zul13": {
+   "gold": [
+    "sōnina"
+   ],
+   "rule": "sezinina",
+   "score": 80,
+   "word": "unina",
+   "tag": "N;PL;PSSB7"
+  },
+  "zul14": {
+   "gold": [
+    "sezimpumulo"
+   ],
+   "rule": "sezimpumulo",
+   "score": 80,
+   "word": "impumulo",
+   "tag": "N;PL;PSSB7"
+  },
+  "zul15": {
+   "gold": [
+    "samakhaya"
+   ],
+   "rule": "samakhaya",
+   "score": 80,
+   "word": "ikhaya",
+   "tag": "N;PL;PSSB7"
+  },
+  "zul16": {
+   "gold": [
+    "samagxolo"
+   ],
+   "rule": "samagxolo",
+   "score": 80,
+   "word": "igxolo",
+   "tag": "N;PL;PSSB7"
+  },
+  "zul17": {
+   "gold": [
+    "bōfishi"
+   ],
+   "rule": "bōfishi",
+   "score": 80,
+   "word": "ufishi",
+   "tag": "N;PL;PSSB2"
+  },
+  "zul18": {
+   "gold": [
+    "bezindonga"
+   ],
+   "rule": "bōdonga",
+   "score": 80,
+   "word": "udonga",
+   "tag": "N;PL;PSSB2"
+  },
+  "zul19": {
+   "gold": [
+    "bezikhashana"
+   ],
+   "rule": "bezikhashana",
+   "score": 80,
+   "word": "isikhashana",
+   "tag": "N;PL;PSSB2"
+  },
+  "zul20": {
+   "gold": [
+    "bezinhlaba"
+   ],
+   "rule": "bezinhlaba",
+   "score": 80,
+   "word": "inhlaba",
+   "tag": "N;PL;PSSB2"
+  },
+  "zul21": {
+   "gold": [
+    "olwōbombo"
+   ],
+   "rule": "olwōbombo",
+   "score": 84,
+   "word": "ubombo",
+   "tag": "N;SG;LGSPEC1;PSSB11"
+  },
+  "zul22": {
+   "gold": [
+    "olwōphaphe"
+   ],
+   "rule": "olukaphaphe",
+   "score": 84,
+   "word": "uphaphe",
+   "tag": "N;SG;LGSPEC1;PSSB11"
+  },
+  "zul23": {
+   "gold": [
+    "olwomlomo"
+   ],
+   "rule": "olwomlomo",
+   "score": 84,
+   "word": "umlomo",
+   "tag": "N;SG;LGSPEC1;PSSB11"
+  },
+  "zul24": {
+   "gold": [
+    "olwempumulo"
+   ],
+   "rule": "olwempumulo",
+   "score": 84,
+   "word": "impumulo",
+   "tag": "N;SG;LGSPEC1;PSSB11"
+  },
+  "fao1": {
+   "gold": [
+    "furum"
+   ],
+   "rule": "furum",
+   "score": 76,
+   "word": "fura",
+   "tag": "N;INDF;DAT;PL"
+  },
+  "fao2": {
+   "gold": [
+    "steinbítum"
+   ],
+   "rule": "steinbítum",
+   "score": 76,
+   "word": "steinbítur",
+   "tag": "N;INDF;DAT;PL"
+  },
+  "fao3": {
+   "gold": [
+    "stikkarum"
+   ],
+   "rule": "stikkarum",
+   "score": 76,
+   "word": "stikkari",
+   "tag": "N;INDF;DAT;PL"
+  },
+  "fao4": {
+   "gold": [
+    "menningini"
+   ],
+   "rule": "menningum",
+   "score": 76,
+   "word": "menning",
+   "tag": "N;INDF;DAT;PL"
+  },
+  "fao5": {
+   "gold": [
+    "vandi"
+   ],
+   "rule": "venti",
+   "score": 46,
+   "word": "venja",
+   "tag": "V;IND;PST;3;SG"
+  },
+  "fao6": {
+   "gold": [
+    "kom"
+   ],
+   "rule": "komið",
+   "score": 46,
+   "word": "komið",
+   "tag": "V;IND;PST;3;SG"
+  },
+  "fao7": {
+   "gold": [
+    "roknaði"
+   ],
+   "rule": "roknaði",
+   "score": 46,
+   "word": "rokna",
+   "tag": "V;IND;PST;3;SG"
+  },
+  "fao8": {
+   "gold": [
+    "bar"
+   ],
+   "rule": "borinði",
+   "score": 46,
+   "word": "borin",
+   "tag": "V;IND;PST;3;SG"
+  },
+  "fao9": {
+   "gold": [
+    "týsk"
+   ],
+   "rule": "týsk",
+   "score": 91,
+   "word": "týskt",
+   "tag": "ADJ;NEUT;PL"
+  },
+  "fao10": {
+   "gold": [
+    "randhvít"
+   ],
+   "rule": "randhvít",
+   "score": 91,
+   "word": "randhvítur",
+   "tag": "ADJ;NEUT;PL"
+  },
+  "fao11": {
+   "gold": [
+    "reyst"
+   ],
+   "rule": "reyst",
+   "score": 91,
+   "word": "reystur",
+   "tag": "ADJ;NEUT;PL"
+  },
+  "fao12": {
+   "gold": [
+    "niðurlendsk"
+   ],
+   "rule": "niðurlendsk",
+   "score": 91,
+   "word": "niðurlendskur",
+   "tag": "ADJ;NEUT;PL"
+  },
+  "fao13": {
+   "gold": [
+    "myrkabrúnum"
+   ],
+   "rule": "myrkabrúnum",
+   "score": 86,
+   "word": "myrkabrúnur",
+   "tag": "ADJ;DAT;MASC;SG"
+  },
+  "fao14": {
+   "gold": [
+    "støkum"
+   ],
+   "rule": "støkum",
+   "score": 86,
+   "word": "støk",
+   "tag": "ADJ;DAT;MASC;SG"
+  },
+  "fao15": {
+   "gold": [
+    "gitnum"
+   ],
+   "rule": "gitnum",
+   "score": 86,
+   "word": "gitin",
+   "tag": "ADJ;DAT;MASC;SG"
+  },
+  "fao16": {
+   "gold": [
+    "gæliskum"
+   ],
+   "rule": "gæliskum",
+   "score": 86,
+   "word": "gæliskur",
+   "tag": "ADJ;DAT;MASC;SG"
+  },
+  "fao17": {
+   "gold": [
+    "bóndaligs"
+   ],
+   "rule": "bóndaligs",
+   "score": 92,
+   "word": "bóndaligur",
+   "tag": "ADJ;GEN;NEUT;SG"
+  },
+  "fao18": {
+   "gold": [
+    "smás"
+   ],
+   "rule": "smás",
+   "score": 92,
+   "word": "smáir",
+   "tag": "ADJ;GEN;NEUT;SG"
+  },
+  "fao19": {
+   "gold": [
+    "fesks"
+   ],
+   "rule": "fesks",
+   "score": 92,
+   "word": "feskur",
+   "tag": "ADJ;GEN;NEUT;SG"
+  },
+  "fao20": {
+   "gold": [
+    "kends"
+   ],
+   "rule": "kends",
+   "score": 92,
+   "word": "kendur",
+   "tag": "ADJ;GEN;NEUT;SG"
+  },
+  "fao21": {
+   "gold": [
+    "skrúðgonga"
+   ],
+   "rule": "skrúðgonga",
+   "score": 76,
+   "word": "skrúðgonga",
+   "tag": "N;INDF;GEN;PL"
+  },
+  "fao22": {
+   "gold": [
+    "kalkuna"
+   ],
+   "rule": "kalkuna",
+   "score": 76,
+   "word": "kalkun",
+   "tag": "N;INDF;GEN;PL"
+  },
+  "fao23": {
+   "gold": [
+    "torra"
+   ],
+   "rule": "torra",
+   "score": 76,
+   "word": "torr",
+   "tag": "N;INDF;GEN;PL"
+  },
+  "fao24": {
+   "gold": [
+    "hálvleiksstøða"
+   ],
+   "rule": "hálvleiksstøða",
+   "score": 76,
+   "word": "hálvleiksstøða",
+   "tag": "N;INDF;GEN;PL"
+  },
+  "zpv1": {
+   "gold": [
+    "rzinn"
+   ],
+   "rule": "rzinn",
+   "score": 100,
+   "word": "zinn",
+   "tag": "V;HAB"
+  },
+  "zpv2": {
+   "gold": [
+    "rñiˀi"
+   ],
+   "rule": "rñiˀi",
+   "score": 100,
+   "word": "ñiˀi",
+   "tag": "V;HAB"
+  },
+  "zpv3": {
+   "gold": [
+    "radiʔtshí"
+   ],
+   "rule": "radiʔtshí",
+   "score": 100,
+   "word": "a+diʔtshí",
+   "tag": "V;HAB"
+  },
+  "zpv4": {
+   "gold": [
+    "rdooˀ"
+   ],
+   "rule": "rdooˀ",
+   "score": 100,
+   "word": "dooˀ",
+   "tag": "V;HAB"
+  },
+  "zpv5": {
+   "gold": [
+    "gútoˀoba"
+   ],
+   "rule": "gútoˀoba",
+   "score": 81,
+   "word": "u+toˀoba",
+   "tag": "V;POT"
+  },
+  "zpv6": {
+   "gold": [
+    "gízhaˀata"
+   ],
+   "rule": "gízhaˀata",
+   "score": 81,
+   "word": "zhaˀata",
+   "tag": "V;POT"
+  },
+  "zpv7": {
+   "gold": [
+    "txĭbá"
+   ],
+   "rule": "txîbá",
+   "score": 81,
+   "word": "dxibá",
+   "tag": "V;POT"
+  },
+  "zpv8": {
+   "gold": [
+    "dxîulda"
+   ],
+   "rule": "dxîulda",
+   "score": 81,
+   "word": "iulda",
+   "tag": "V;POT"
+  },
+  "zpv9": {
+   "gold": [
+    "balaˀaga"
+   ],
+   "rule": "balaˀaga",
+   "score": 79,
+   "word": "u+laˀaga",
+   "tag": "V;PFV"
+  },
+  "zpv10": {
+   "gold": [
+    "bigaˀadzí"
+   ],
+   "rule": "bigaˀadzí",
+   "score": 79,
+   "word": "gaˀadzí",
+   "tag": "V;PFV"
+  },
+  "zpv11": {
+   "gold": [
+    "guzaˀabi"
+   ],
+   "rule": "guzaˀabi",
+   "score": 79,
+   "word": "zaˀabi",
+   "tag": "V;PFV"
+  },
+  "zpv12": {
+   "gold": [
+    "guza"
+   ],
+   "rule": "guaza",
+   "score": 79,
+   "word": "aza",
+   "tag": "V;PFV"
+  }
+ }
+}

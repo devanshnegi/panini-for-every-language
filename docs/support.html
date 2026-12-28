@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Support PANINI</title>
+<meta name="description" content="PANINI is free and open. Support its independent development with a voluntary UPI contribution.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1412);--ink:light-dark(#10201c,#e9f2ee);--dim:light-dark(#4d615a,#a3b8b0);--zone:light-dark(#e9f4ef,#14211d);--line:light-dark(#bdd3ca,#2f463e);--go:#0b5f4a;--link:light-dark(#0b5f4a,#7fd6b8);--field:light-dark(#fff,#0c1412);
+--bad:light-dark(#a3260f,#ffab98);--badbg:light-dark(#ffe3dc,#4a1d13);--ok:light-dark(#0b5f4a,#8fe0c4);--okbg:light-dark(#cdeee0,#134233);--opbg:light-dark(#e4e8e6,#26332f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.b{padding:32px max(4vw,16px)}.in{max-width:1120px;margin:auto}h1,h2{font-family:"Noto Serif",Georgia,serif;font-weight:600;line-height:1.15;margin:0}h1{font-size:38px}h2{font-size:25px;margin-bottom:8px}h3{font-size:16px;margin:20px 0 8px}
+p{margin:0 0 12px;max-width:68ch}.dim{color:var(--dim);font-size:14px}header{background:var(--go);color:#fff}header p{margin:10px 0 0}.zone{background:var(--zone)}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}textarea,input,select{width:100%;font:inherit;color:inherit;background:var(--field);border:1px solid var(--line);border-radius:6px;padding:10px 12px;min-height:44px}textarea{min-height:96px;resize:vertical;display:block}
+button{font:600 15px "Noto Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--link);background:transparent;color:var(--link);cursor:pointer}button.go{background:var(--go);border-color:var(--go);color:#fff}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));align-items:end}.row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.word{font-size:clamp(32px,7vw,56px);line-height:1.3;margin:18px 0 6px;overflow-wrap:anywhere;max-width:none}del{color:var(--bad);background:var(--badbg);border-radius:4px;padding:0 4px}ins{color:var(--ok);background:var(--okbg);text-decoration:none;border-radius:4px;padding:0 4px}
+.big{font-size:22px;margin:4px 0 10px;overflow-wrap:anywhere}.it{display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,1.6fr);gap:4px 16px;padding:12px 0;border-top:1px solid var(--line)}.it b{overflow-wrap:anywhere}
+.tag{display:inline-block;justify-self:start;align-self:start;border-radius:4px;padding:2px 8px;font-weight:600;font-size:14px;background:var(--opbg)}.ok{background:var(--okbg);color:var(--ok)}.bad{background:var(--badbg);color:var(--bad)}
+.list{columns:3 260px;column-gap:32px;padding:0;margin:12px 0 0;list-style:none}.list li{display:flex;justify-content:space-between;gap:12px;padding:3px 0;break-inside:avoid;font-size:15px}
+summary{cursor:pointer;font-weight:600;min-height:44px;padding:10px 0;color:var(--link)}a{color:var(--link)}[hidden]{display:none!important}
+@media(max-width:600px){h1{font-size:31px}.it{grid-template-columns:minmax(0,1fr)}}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:14px}nav a{color:#fff;min-height:32px;display:inline-flex;align-items:center}nav a[aria-current]{font-weight:600;text-decoration:none}
+.res{list-style:none;margin:16px 0 0;padding:0}.res li{border-top:1px solid var(--line)}.res button{width:100%;min-height:52px;border:0;border-radius:0;color:inherit;font-weight:400;text-align:start;padding:8px 4px;display:flex;justify-content:space-between;gap:16px;align-items:center}.res button span:last-child{color:var(--dim);font-size:14px;text-align:end}
+dl{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr);gap:0 20px;margin:12px 0}dt,dd{margin:0;padding:9px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}dt{font-weight:600}
+@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr)}dd{border:0;padding-top:0}}
+.out{font-size:26px;line-height:1.7;min-height:52px;margin:6px 0;max-width:none;overflow-wrap:anywhere}.out button{font:inherit;color:inherit;border:0;border-bottom:2px solid transparent;border-radius:0;padding:0 2px;min-height:44px;background:none}.out button.q{border-bottom:2px dashed var(--bad)}.out button[aria-pressed=true]{background:var(--opbg)}
+.upi{font-size:clamp(20px,5vw,28px);font-weight:600;overflow-wrap:anywhere;user-select:all;margin:4px 0 14px}li{margin-bottom:6px}
+</style></head><body>
+<header class="b"><div class="in"><h1>Support PANINI</h1><p>PANINI is free and open to everyone. If you find it useful, you can support its independent development with a voluntary contribution through UPI.</p>
+<nav aria-label="Pages"><a href="index.html">Type in English letters</a><a href="check.html">Check a translation</a><a href="explore.html">Find a language</a><a href="map.html">Map of signals</a><a href="benchmark.html">Test results</a><a href="support.html" aria-current=page>Support</a></nav></div></header>
+<main><section class="b zone"><div class="in"><h2>UPI ID</h2><p class="upi" id="upi">devansh.negi-2@okhdfcbank</p>
+<button class="go" id="copy">Copy UPI ID</button><p class="dim" id="msg" role="status" style="margin-top:12px">Use any UPI app.</p></div></section>
+<section class="b"><div class="in"><h2>To contribute</h2><ol><li>Open a UPI payment app, such as Google Pay, PhonePe, Paytm or BHIM.</li><li>Choose to pay a UPI ID, and enter the one above.</li><li>Check the recipient name your app shows before you pay.</li><li>Give any amount you wish.</li></ol>
+<h2 style="margin-top:28px">What it helps support</h2><ul><li>Open-source development and maintenance.</li><li>Language research and documentation.</li><li>Data collection, testing and validation.</li><li>Building PANINI as a resource for people, researchers and AI systems worldwide.</li></ul>
+<p><strong>Every contribution, big or small, makes a difference.</strong></p><p>Contributions are entirely optional. PANINI stays free to use, and no feature, data or access is locked behind payment.</p><p>Thank you for supporting PANINI and the vision of making language knowledge accessible to everyone.</p></div></section></main>
+<script>
+const id=document.getElementById('upi'),msg=document.getElementById('msg');
+document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(id.textContent);msg.textContent='Copied.'}catch{getSelection().selectAllChildren(id);msg.textContent='Could not copy by itself. The ID is selected, so copy it by hand.'}};
+</script></body></html>

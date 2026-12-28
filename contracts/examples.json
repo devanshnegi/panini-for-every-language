@@ -1,0 +1,915 @@
+{
+ "note": "Invented systems. The two OpenRTB examples describe fields in our own words and link to the specification (CC BY 3.0).",
+ "pairs": [
+  {
+   "id": "dollars-rupees",
+   "about": "Dollars and rupees",
+   "expected": "convertible",
+   "part": "currency",
+   "first": {
+    "field": "price",
+    "definition": "Price of one item, tax included",
+    "counts": "not applicable",
+    "unit": "each",
+    "currency": "USD",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:item-price"
+   },
+   "second": {
+    "field": "price",
+    "definition": "Price of one item, tax included",
+    "counts": "not applicable",
+    "unit": "each",
+    "currency": "INR",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:item-price"
+   },
+   "sample_value": 500,
+   "ordinary_schema": {
+    "first": {
+     "type": "number"
+    },
+    "second": {
+     "type": "number"
+    }
+   }
+  },
+  {
+   "id": "km-miles",
+   "about": "Kilometres and miles",
+   "expected": "convertible",
+   "part": "unit",
+   "first": {
+    "field": "distance",
+    "definition": "Road distance to the store",
+    "counts": "not applicable",
+    "unit": "km",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:road-distance"
+   },
+   "second": {
+    "field": "distance",
+    "definition": "Road distance to the store",
+    "counts": "not applicable",
+    "unit": "mi",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:road-distance"
+   },
+   "sample_value": 12,
+   "ordinary_schema": {
+    "first": {
+     "type": "number"
+    },
+    "second": {
+     "type": "number"
+    }
+   }
+  },
+  {
+   "id": "two-dates",
+   "about": "03/04/2027 read as two dates",
+   "expected": "convertible",
+   "part": "date_format",
+   "first": {
+    "field": "start_date",
+    "definition": "First day of the campaign",
+    "counts": "not applicable",
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "DD/MM/YYYY",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:start-day"
+   },
+   "second": {
+    "field": "start_date",
+    "definition": "First day of the campaign",
+    "counts": "not applicable",
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "MM/DD/YYYY",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:start-day"
+   },
+   "sample_value": "03/04/2027",
+   "ordinary_schema": {
+    "first": {
+     "type": "string",
+     "pattern": "^[0-9]{2}/[0-9]{2}/[0-9]{4}$"
+    },
+    "second": {
+     "type": "string",
+     "pattern": "^[0-9]{2}/[0-9]{2}/[0-9]{4}$"
+    }
+   }
+  },
+  {
+   "id": "time-zones",
+   "about": "India time and UTC",
+   "expected": "convertible",
+   "part": "time_zone",
+   "first": {
+    "field": "sent_at",
+    "definition": "When the message was sent",
+    "counts": "not applicable",
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "Asia/Kolkata",
+    "date_format": "YYYY-MM-DDTHH:mm",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:sent-time"
+   },
+   "second": {
+    "field": "sent_at",
+    "definition": "When the message was sent",
+    "counts": "not applicable",
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "UTC",
+    "date_format": "YYYY-MM-DDTHH:mm",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:sent-time"
+   },
+   "sample_value": "2027-04-03T09:00",
+   "ordinary_schema": {
+    "first": {
+     "type": "string"
+    },
+    "second": {
+     "type": "string"
+    }
+   }
+  },
+  {
+   "id": "customer",
+   "about": "'Customer' as buyer or account",
+   "expected": "different",
+   "part": "counts",
+   "first": {
+    "field": "customers",
+    "definition": "People who bought something",
+    "counts": {
+     "what": "buyer",
+     "each_once": true,
+     "period": "month"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:buyer"
+   },
+   "second": {
+    "field": "customers",
+    "definition": "Registered accounts",
+    "counts": {
+     "what": "account",
+     "each_once": true,
+     "period": "month"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:account"
+   },
+   "sample_value": 1200,
+   "ordinary_schema": {
+    "first": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "second": {
+     "type": "integer",
+     "minimum": 0
+    }
+   }
+  },
+  {
+   "id": "reach-impressions",
+   "about": "People reached and views",
+   "expected": "different",
+   "part": "counts",
+   "first": {
+    "field": "audience",
+    "definition": "People who saw the ad at least once",
+    "counts": {
+     "what": "person",
+     "each_once": true,
+     "period": "campaign"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:reach"
+   },
+   "second": {
+    "field": "audience",
+    "definition": "Times the ad was shown",
+    "counts": {
+     "what": "view",
+     "each_once": false,
+     "period": "campaign"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:impressions"
+   },
+   "sample_value": 50000,
+   "ordinary_schema": {
+    "first": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "second": {
+     "type": "integer",
+     "minimum": 0
+    }
+   }
+  },
+  {
+   "id": "reach-periods",
+   "about": "Weekly reach and campaign reach",
+   "expected": "different",
+   "part": "counts",
+   "first": {
+    "field": "audience",
+    "definition": "People reached",
+    "counts": {
+     "what": "person",
+     "each_once": true,
+     "period": "week"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:reach"
+   },
+   "second": {
+    "field": "audience",
+    "definition": "People reached",
+    "counts": {
+     "what": "person",
+     "each_once": true,
+     "period": "campaign"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:reach"
+   },
+   "sample_value": 50000,
+   "ordinary_schema": {
+    "first": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "second": {
+     "type": "integer",
+     "minimum": 0
+    }
+   }
+  },
+  {
+   "id": "same-code",
+   "about": "The same code with two meanings",
+   "expected": "different",
+   "part": "allowed_values",
+   "first": {
+    "field": "status",
+    "definition": "State of the order",
+    "counts": "not applicable",
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": {
+     "C": "confirmed",
+     "P": "pending"
+    },
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:order-state"
+   },
+   "second": {
+    "field": "status",
+    "definition": "State of the order",
+    "counts": "not applicable",
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": {
+     "C": "cancelled",
+     "P": "pending"
+    },
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:order-state"
+   },
+   "sample_value": "C",
+   "ordinary_schema": {
+    "first": {
+     "enum": [
+      "C",
+      "P"
+     ]
+    },
+    "second": {
+     "enum": [
+      "C",
+      "P"
+     ]
+    }
+   }
+  },
+  {
+   "id": "empty-zero",
+   "about": "Empty as zero or as unknown",
+   "expected": "different",
+   "part": "empty_means",
+   "first": {
+    "field": "clicks",
+    "definition": "Clicks on the ad",
+    "counts": {
+     "what": "click",
+     "each_once": false,
+     "period": "day"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "zero",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:clicks"
+   },
+   "second": {
+    "field": "clicks",
+    "definition": "Clicks on the ad",
+    "counts": {
+     "what": "click",
+     "each_once": false,
+     "period": "day"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "not collected",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:clicks"
+   },
+   "sample_value": null,
+   "ordinary_schema": {
+    "first": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "second": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    }
+   }
+  },
+  {
+   "id": "percent-fraction",
+   "about": "5 percent and 0.05",
+   "expected": "convertible",
+   "part": "unit",
+   "first": {
+    "field": "rate",
+    "definition": "Share of views with a click",
+    "counts": "not applicable",
+    "unit": "percent",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:click-rate"
+   },
+   "second": {
+    "field": "rate",
+    "definition": "Share of views with a click",
+    "counts": "not applicable",
+    "unit": "fraction",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:click-rate"
+   },
+   "sample_value": 0.5,
+   "ordinary_schema": {
+    "first": {
+     "type": "number"
+    },
+    "second": {
+     "type": "number"
+    }
+   }
+  },
+  {
+   "id": "not-stated",
+   "about": "Currency left out",
+   "expected": "unknown",
+   "part": "currency",
+   "first": {
+    "field": "price",
+    "definition": "Price of one item, tax included",
+    "counts": "not applicable",
+    "unit": "each",
+    "currency": "INR",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:item-price"
+   },
+   "second": {
+    "field": "price",
+    "definition": "Price of one item, tax included",
+    "counts": "not applicable",
+    "unit": "each",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:item-price"
+   },
+   "sample_value": 500,
+   "ordinary_schema": {
+    "first": {
+     "type": "number"
+    },
+    "second": {
+     "type": "number"
+    }
+   }
+  },
+  {
+   "id": "ordinary-type",
+   "about": "Text and number",
+   "expected": "same",
+   "part": "unit",
+   "first": {
+    "field": "price",
+    "definition": "Price of one item, tax included",
+    "counts": "not applicable",
+    "unit": "each",
+    "currency": "INR",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:item-price"
+   },
+   "second": {
+    "field": "price",
+    "definition": "Price of one item, tax included",
+    "counts": "not applicable",
+    "unit": "each",
+    "currency": "INR",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:item-price"
+   },
+   "sample_value": "500",
+   "ordinary_schema": {
+    "first": {
+     "type": "string"
+    },
+    "second": {
+     "type": "number"
+    }
+   }
+  },
+  {
+   "id": "ordinary-list",
+   "about": "A value the other side does not have",
+   "expected": "different",
+   "part": "allowed_values",
+   "first": {
+    "field": "status",
+    "definition": "State of the order",
+    "counts": "not applicable",
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": {
+     "open": "open",
+     "closed": "closed",
+     "held": "on hold"
+    },
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:order-state"
+   },
+   "second": {
+    "field": "status",
+    "definition": "State of the order",
+    "counts": "not applicable",
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": {
+     "open": "open",
+     "closed": "closed"
+    },
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:order-state"
+   },
+   "sample_value": "held",
+   "ordinary_schema": {
+    "first": {
+     "enum": [
+      "open",
+      "closed",
+      "held"
+     ]
+    },
+    "second": {
+     "enum": [
+      "open",
+      "closed"
+     ]
+    }
+   }
+  },
+  {
+   "id": "match-price",
+   "about": "Same price field",
+   "expected": "same",
+   "part": "currency",
+   "first": {
+    "field": "price",
+    "definition": "Price of one item, tax included",
+    "counts": "not applicable",
+    "unit": "each",
+    "currency": "INR",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:item-price"
+   },
+   "second": {
+    "field": "price",
+    "definition": "Price of one item, tax included",
+    "counts": "not applicable",
+    "unit": "each",
+    "currency": "INR",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "another invented system",
+    "version": "7",
+    "concept": "example:item-price"
+   },
+   "sample_value": 500,
+   "ordinary_schema": {
+    "first": {
+     "type": "number"
+    },
+    "second": {
+     "type": "number"
+    }
+   }
+  },
+  {
+   "id": "match-unit-names",
+   "about": "km and kilometres",
+   "expected": "same",
+   "part": "unit",
+   "first": {
+    "field": "distance",
+    "definition": "Road distance to the store",
+    "counts": "not applicable",
+    "unit": "km",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:road-distance"
+   },
+   "second": {
+    "field": "distance",
+    "definition": "Road distance to the store",
+    "counts": "not applicable",
+    "unit": "Kilometres",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:road-distance"
+   },
+   "sample_value": 12,
+   "ordinary_schema": {
+    "first": {
+     "type": "number"
+    },
+    "second": {
+     "type": "number"
+    }
+   }
+  },
+  {
+   "id": "match-worded",
+   "about": "Same shared idea, different words",
+   "expected": "same",
+   "part": "definition",
+   "first": {
+    "field": "audience",
+    "definition": "People who saw the ad at least once",
+    "counts": {
+     "what": "person",
+     "each_once": true,
+     "period": "campaign"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:reach"
+   },
+   "second": {
+    "field": "audience",
+    "definition": "Unique viewers of the campaign",
+    "counts": {
+     "what": "Person",
+     "each_once": true,
+     "period": "campaign"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:reach"
+   },
+   "sample_value": 50000,
+   "ordinary_schema": {
+    "first": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "second": {
+     "type": "integer",
+     "minimum": 0
+    }
+   }
+  },
+  {
+   "id": "match-date",
+   "about": "Same date format",
+   "expected": "same",
+   "part": "date_format",
+   "first": {
+    "field": "start_date",
+    "definition": "First day of the campaign",
+    "counts": "not applicable",
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "YYYY-MM-DD",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:start-day"
+   },
+   "second": {
+    "field": "start_date",
+    "definition": "First day of the campaign",
+    "counts": "not applicable",
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "YYYY-MM-DD",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented example",
+    "version": "1",
+    "concept": "example:start-day"
+   },
+   "sample_value": "2027-04-03",
+   "ordinary_schema": {
+    "first": {
+     "type": "string"
+    },
+    "second": {
+     "type": "string"
+    }
+   }
+  },
+  {
+   "id": "openrtb-floor",
+   "about": "A seller sends a price floor in rupees but leaves out the currency field. OpenRTB 2.6 then reads it as US dollars.",
+   "expected": "convertible",
+   "part": "currency",
+   "first": {
+    "field": "imp.bidfloor",
+    "definition": "Lowest bid accepted, for a thousand impressions",
+    "counts": "not applicable",
+    "unit": "per thousand",
+    "currency": "INR",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "use default",
+    "source": "invented seller system",
+    "version": "2.6",
+    "concept": "openrtb2:Imp.bidfloor",
+    "default": 0
+   },
+   "second": {
+    "field": "imp.bidfloor",
+    "definition": "Minimum bid for the impression, as a CPM",
+    "counts": "not applicable",
+    "unit": "per thousand",
+    "currency": "USD",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "use default",
+    "source": "https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md",
+    "version": "2.6",
+    "concept": "openrtb2:Imp.bidfloor",
+    "default": 0
+   },
+   "sample_value": 80,
+   "ordinary_schema": {
+    "first": {
+     "type": "number"
+    },
+    "second": {
+     "type": "number"
+    }
+   }
+  },
+  {
+   "id": "openrtb-screen",
+   "about": "One play on a public screen, seen by several people. OpenRTB 2.6 has a quantity multiplier for this.",
+   "expected": "different",
+   "part": "counts",
+   "first": {
+    "field": "delivered",
+    "definition": "Ad plays on a public screen",
+    "counts": {
+     "what": "play",
+     "each_once": false,
+     "period": "day"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "invented screen system",
+    "version": "1",
+    "concept": "example:screen-play"
+   },
+   "second": {
+    "field": "delivered",
+    "definition": "Impressions, counting each viewer",
+    "counts": {
+     "what": "view",
+     "each_once": false,
+     "period": "day"
+    },
+    "unit": "not applicable",
+    "currency": "not applicable",
+    "time_zone": "not applicable",
+    "date_format": "not applicable",
+    "allowed_values": "not applicable",
+    "empty_means": "unknown",
+    "source": "https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md",
+    "version": "2.6",
+    "concept": "openrtb2:impressions-with-qty"
+   },
+   "sample_value": 300,
+   "ordinary_schema": {
+    "first": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "second": {
+     "type": "integer",
+     "minimum": 0
+    }
+   }
+  }
+ ]
+}

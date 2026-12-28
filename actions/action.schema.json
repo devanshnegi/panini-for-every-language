@@ -1,0 +1,20 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Structured request made from an instruction",
+ "description": "Describes what someone asked for. It is never permission to do it, and nothing in this project carries it out.",
+ "type": "object", "additionalProperties": false, "required": ["text", "language", "requests", "status"],
+ "properties": {
+  "text": {"type": "string", "minLength": 1}, "language": {"type": "string", "minLength": 1},
+  "status": {"const": "described, not carried out"},
+  "not_understood": {"type": "array", "items": {"type": "string"}},
+  "requests": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["action", "forbidden", "conditions", "limits", "missing"], "properties": {
+    "who": {"type": "string", "description": "Who should act, if named"},
+    "action": {"type": "string", "minLength": 1},
+    "target": {"type": "string"},
+    "direction": {"type": "string"},
+    "forbidden": {"type": "boolean", "description": "true for 'do not'"},
+    "conditions": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["kind", "words"], "properties": {"kind": {"enum": ["if", "unless", "until", "when", "after", "before", "while", "only if", "as soon as"]}, "words": {"type": "string", "minLength": 1}}}},
+    "limits": {"type": "array", "items": {"type": "string"}, "description": "Such as 'at most 500 rupees' or 'only twice'"},
+    "missing": {"type": "array", "items": {"type": "string"}, "description": "Details to ask about before acting"}}}}
+ }
+}

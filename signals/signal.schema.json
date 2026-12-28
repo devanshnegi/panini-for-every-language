@@ -1,0 +1,23 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "A communication system or signal that is not an ordinary human language",
+ "type": "object", "additionalProperties": false,
+ "required": ["id", "group", "name", "sender", "receiver", "channel", "signal", "context", "evidence", "what_is_reported", "unknown_or_disputed", "sources"],
+ "properties": {
+  "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+  "group": {"enum": ["animal", "plant", "planet", "space", "sacred"]},
+  "name": {"type": "string", "minLength": 1},
+  "sender": {"type": "string", "minLength": 1}, "receiver": {"type": "string", "minLength": 1}, "channel": {"type": "string", "minLength": 1},
+  "signal": {"type": "string", "minLength": 1}, "context": {"type": "string", "minLength": 1}, "response": {"type": "string", "minLength": 1},
+  "evidence": {"type": "object", "additionalProperties": false, "required": ["level", "why"], "properties": {
+    "level": {"enum": [1, 2, 3, 4, 5, "unknown", "not applicable"], "description": "1 a signal exists; 2 a repeated pattern; 3 meaning supported by tests; 4 parts combine into new meaning; 5 full language"},
+    "why": {"type": "string", "minLength": 1}}},
+  "what_is_reported": {"type": "string", "minLength": 1},
+  "sample": {"type": ["string", "null"], "description": "null means we did not confirm it"},
+  "replication": {"type": "string", "minLength": 1},
+  "unknown_or_disputed": {"type": "string", "minLength": 1},
+  "tradition": {"type": "object", "additionalProperties": false, "required": ["who_teaches_this", "kind", "period", "differences"], "properties": {"who_teaches_this": {"type": "string", "minLength": 1}, "kind": {"enum": ["prayer", "mantra", "chant", "scripture", "ritual", "gesture", "symbol", "silence", "dream", "reported revelation"]}, "original_words": {"type": "string"}, "period": {"type": "string", "minLength": 1}, "differences": {"type": "string", "minLength": 1}, "community_permission": {"enum": ["public teaching", "agreed", "unknown"]}}},
+  "sources": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["title", "address", "read"], "properties": {"title": {"type": "string", "minLength": 1}, "address": {"type": "string", "format": "uri"}, "read": {"enum": ["search summary", "abstract or page", "full text"], "description": "How closely we looked"}}}}
+ },
+ "allOf": [{"if": {"properties": {"group": {"const": "sacred"}}}, "then": {"required": ["tradition"]}}]
+}

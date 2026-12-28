@@ -23,9 +23,12 @@ WORDS = dict(x.split("=") for x in (
     "NOM=nominative|ACC=accusative|GEN=genitive|DAT=dative|ABL=ablative|LOC=locative|INS=instrumental|VOC=vocative|ERG=ergative|ESS=essive|"
     "ALL=allative|MASC=masculine|FEM=feminine|NEUT=neuter|DEF=definite|INDF=indefinite|NDEF=indefinite|NEG=negative|POS=positive|INFM=informal|"
     "FORM=formal|CMPR=comparative|SPRL=superlative|PSS1S=my|PSS2S=your (one)|PSS3S=his/her/its|PSS1P=our|PSS2P=your (many)|PSS3P=their").split("|"))
-METHOD = ("Normalise the word to Unicode NFC. If it is in exceptions, use the listed forms. Otherwise take the longest ending of the word, up to 6 "
-          "characters (Unicode code points), that is a key in rules; the empty key is the general rule. The value is [front, cut, add]: if the word ends in cut, remove "
-          "cut, put front before the word and add after it. If it does not end in cut, there is no prediction.")
+METHOD = ("Normalise the word to Unicode NFC. If it is in exceptions, use the listed forms. Otherwise look at kind, which is 'ending' if absent. Count letters as Unicode code points. "
+          "ending: take the longest ending of the word, up to 6 letters, that is a key in rules; the empty key is the general rule. The value is [front, cut, add]: if the word ends in cut, remove "
+          "cut, put front before the word and add after it. If it does not end in cut, there is no prediction. "
+          "start: the mirror image. Take the longest beginning that is a key. The value is [back, cut, add]: if the word begins with cut, remove cut, put add before the word and back after it. "
+          "inside: choose the key by the ending. The value is [front, edits]. Each edit [n, old, new] is placed n letters before the end of the original word: replace old with new there. "
+          "If old is not there, there is no prediction. Then put front before the word. strong_rules lists the keys that at least 98 percent of 20 or more known words agree with; trust those most.")
 ORDER = {"doer": "doer_before_verb", "object": "object_before_verb", "adposition": "adposition_before_noun", "adjective": "adjective_before_noun"}
 
 
@@ -57,7 +60,7 @@ def word_rules(code, licence):
     return {"api_version": VERSION, "code": code, "name": pack["name"], "licence": licence,
             "source": f"https://github.com/unimorph/{code}", "changes": "Rules and exceptions were extracted; some listed forms are left out.",
             "method": METHOD, "checks_for_your_code": checks,
-            "form_types": {t: {"meaning": meaning(t), "score": x["score"], "rules": x["rules"], "exceptions": x["words"]} for t, x in pack["tags"].items()}}
+            "form_types": {t: {"meaning": meaning(t), "score": x["score"], **({"kind": x["how"]} if "how" in x else {}), "strong_rules": x["strong"], "rules": x["rules"], "exceptions": x["words"]} for t, x in pack["tags"].items()}}
 
 
 def profile(code, name, registry, reason, licences, order):

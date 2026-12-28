@@ -1,0 +1,29 @@
+{
+ "note": "Links only. Check each licence at its source.",
+ "collections": [
+  {
+   "name": "BEANS",
+   "about": "Test sets for animal sound software: 12 datasets",
+   "licence": "varies by dataset",
+   "address": "https://github.com/earthspecies/beans"
+  },
+  {
+   "name": "NatureLM-audio",
+   "about": "A model for animal sound, by Earth Species Project",
+   "licence": "CC BY-NC-SA for the weights, so not for commercial use",
+   "address": "https://huggingface.co/EarthSpeciesProject/NatureLM-audio"
+  },
+  {
+   "name": "Sperm whale codas",
+   "about": "8,719 codas",
+   "licence": "not confirmed for the data, so not copied here",
+   "address": "https://github.com/pratyushasharma/sw-combinatoriality"
+  },
+  {
+   "name": "Project CETI",
+   "about": "Research on sperm whale communication",
+   "licence": "varies",
+   "address": "https://github.com/Project-CETI"
+  }
+ ]
+}

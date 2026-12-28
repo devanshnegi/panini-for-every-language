@@ -1,0 +1,529 @@
+{
+ "checked": "2026-12-28",
+ "note": "These are not entries in the human language registry. Sharing a list does not make them the same kind of thing. 'read' in each source says how closely it was read.",
+ "entries": [
+  {
+   "id": "honeybee-dance",
+   "group": "animal",
+   "name": "Honeybee waggle dance",
+   "sender": "A returning worker bee",
+   "receiver": "Other worker bees",
+   "channel": "Movement, touch and vibration",
+   "signal": "A repeated straight run with waggling",
+   "context": "In the hive, after finding food",
+   "response": "Followers fly out, though not always to the place shown",
+   "evidence": {
+    "level": 3,
+    "why": "Followers can use the dance to find places."
+   },
+   "what_is_reported": "The dance carries direction and distance. Research used a small robot bee and tracked followers.",
+   "sample": null,
+   "unknown_or_disputed": "Some followers ignore the direction and use what they already know. How much the dance matters compared with smell and memory is still studied.",
+   "sources": [
+    {
+     "title": "Landgraf and others, robot bee study",
+     "address": "https://arxiv.org/abs/1803.07126",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "japanese-tit-calls",
+   "group": "animal",
+   "name": "Japanese tit calls",
+   "sender": "Japanese tit",
+   "receiver": "Other tits",
+   "channel": "Sound",
+   "signal": "ABC notes, D notes, and ABC followed by D",
+   "context": "Warning of a predator and gathering",
+   "response": "Scan and approach",
+   "evidence": {
+    "level": 4,
+    "why": "Playback tests found a different response to the combination, and a weaker one when the order was reversed."
+   },
+   "what_is_reported": "ABC goes with scanning for danger, D with approaching, and ABC-D with both.",
+   "sample": null,
+   "unknown_or_disputed": "Whether this is like grammar is debated. It is a very small system, not a full language.",
+   "sources": [
+    {
+     "title": "Suzuki, Wheatcroft and Griesser 2016, Nature Communications",
+     "address": "https://doi.org/10.1038/ncomms10986",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "sperm-whale-codas",
+   "group": "animal",
+   "name": "Sperm whale codas",
+   "sender": "Sperm whales of the Eastern Caribbean",
+   "receiver": "Other sperm whales",
+   "channel": "Sound: patterns of clicks",
+   "signal": "Groups of clicks that vary in rhythm, tempo and added clicks",
+   "context": "Social contact",
+   "evidence": {
+    "level": 2,
+    "why": "Structure was found. Meaning was not tested."
+   },
+   "what_is_reported": "The parts combine in many ways, more than was known before.",
+   "sample": "8,719 codas from one clan",
+   "unknown_or_disputed": "What any coda means is unknown.",
+   "sources": [
+    {
+     "title": "Sharma and others 2024, Nature Communications",
+     "address": "https://doi.org/10.1038/s41467-024-47221-8",
+     "read": "search summary"
+    },
+    {
+     "title": "Open code and data",
+     "address": "https://github.com/pratyushasharma/sw-combinatoriality",
+     "read": "abstract or page"
+    }
+   ]
+  },
+  {
+   "id": "bonobo-calls",
+   "group": "animal",
+   "name": "Bonobo call combinations",
+   "sender": "Wild bonobos",
+   "receiver": "Other bonobos",
+   "channel": "Sound",
+   "signal": "Single calls and pairs of calls",
+   "context": "Many everyday situations",
+   "evidence": {
+    "level": 2,
+    "why": "One study reported level 4. A later paper disputes its statistics, so we keep the lower level until that is settled."
+   },
+   "what_is_reported": "Four combined structures were reported. In three, one call was said to change the meaning of the other.",
+   "sample": "700 recordings, with more than 300 features of the situation noted",
+   "replication": "Disputed: a reanalysis found no statistically significant evidence for combined meaning",
+   "unknown_or_disputed": "Whether combined calls have combined meanings at all.",
+   "sources": [
+    {
+     "title": "Berthet, Surbeck and Townsend 2025, Science",
+     "address": "https://doi.org/10.1126/science.adv1170",
+     "read": "search summary"
+    },
+    {
+     "title": "Structure without semantics, a critique, PeerJ",
+     "address": "https://doi.org/10.7717/peerj.21651",
+     "read": "search summary"
+    },
+    {
+     "title": "Schlenker and others 2025, Animal Cognition, on such claims in general",
+     "address": "https://doi.org/10.1007/s10071-025-02010-8",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "vervet-alarm",
+   "group": "animal",
+   "name": "Vervet monkey alarm calls",
+   "sender": "Vervet monkeys",
+   "receiver": "Other vervets",
+   "channel": "Sound",
+   "signal": "Calls given to leopards, eagles and snakes",
+   "context": "Danger",
+   "response": "Look up, look down or run to trees",
+   "evidence": {
+    "level": 3,
+    "why": "Playback tests reported different escape responses."
+   },
+   "what_is_reported": "Different calls went with different predators, and listeners responded differently.",
+   "sample": null,
+   "unknown_or_disputed": "Later work found that the calls overlap and are also used elsewhere. The simple idea that each call names a predator has been challenged.",
+   "sources": [
+    {
+     "title": "Seyfarth, Cheney and Marler 1980, Science",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7433999/",
+     "read": "search summary"
+    },
+    {
+     "title": "Price and others 2015",
+     "address": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4541072/",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "dolphin-whistles",
+   "group": "animal",
+   "name": "Bottlenose dolphin signature whistles",
+   "sender": "Bottlenose dolphins",
+   "receiver": "Other dolphins",
+   "channel": "Sound",
+   "signal": "A whistle shape particular to one animal",
+   "context": "Keeping contact",
+   "response": "Calls back",
+   "evidence": {
+    "level": 3,
+    "why": "Playback tests found that dolphins answered copies of their own whistle."
+   },
+   "what_is_reported": "The whistle may work somewhat like a name.",
+   "sample": "About 10 to 12 per condition in the 2013 study",
+   "unknown_or_disputed": "Whether dolphins use whistles to talk about an absent animal is not established here.",
+   "sources": [
+    {
+     "title": "King and Janik 2013, PNAS",
+     "address": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3740840/",
+     "read": "search summary"
+    },
+    {
+     "title": "Janik and others 2006, PNAS",
+     "address": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1472465/",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "dog-barks",
+   "group": "animal",
+   "name": "Dog barks",
+   "sender": "Dogs of the Mudi breed",
+   "receiver": "People and other dogs",
+   "channel": "Sound",
+   "signal": "Barks that vary in pitch and timing",
+   "context": "Six recorded situations, such as a stranger or play",
+   "evidence": {
+    "level": 2,
+    "why": "A computer sorted barks better than chance. That shows patterns, not meaning."
+   },
+   "what_is_reported": "Software named the situation in 43% of cases and the dog in 52%.",
+   "sample": "More than 6,000 barks from 14 dogs",
+   "unknown_or_disputed": "One breed was studied. 43% is far from reliable. It does not show what a dog intends.",
+   "sources": [
+    {
+     "title": "Molnár and others 2008, Animal Cognition",
+     "address": "https://doi.org/10.1007/s10071-007-0129-9",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "plant-sounds",
+   "group": "plant",
+   "name": "Sounds from stressed plants",
+   "sender": "Tomato and tobacco plants",
+   "receiver": "unknown",
+   "channel": "Airborne ultrasound, mostly too high for people to hear",
+   "signal": "Clicks",
+   "context": "Dry or cut plants",
+   "evidence": {
+    "level": 1,
+    "why": "Sounds were recorded. No receiver was shown to use them."
+   },
+   "what_is_reported": "Stressed plants gave off more sounds, and software could partly tell the conditions apart.",
+   "sample": null,
+   "unknown_or_disputed": "No study cited here shows that plants make the sounds in order to communicate. The cause may be bubbles in the stem.",
+   "sources": [
+    {
+     "title": "Khait and others 2023, Cell",
+     "address": "https://doi.org/10.1016/j.cell.2023.03.009",
+     "read": "search summary"
+    },
+    {
+     "title": "Data on Dryad",
+     "address": "https://doi.org/10.5061/dryad.jwstqjqf7",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "plant-wound-signal",
+   "group": "plant",
+   "name": "Wound signal inside a plant",
+   "sender": "A wounded leaf",
+   "receiver": "Other leaves of the same plant",
+   "channel": "Chemical: glutamate and calcium",
+   "signal": "A wave of calcium",
+   "context": "After a leaf is damaged",
+   "response": "Defences switch on in other leaves",
+   "evidence": {
+    "level": 3,
+    "why": "The signal and the leaf's response were measured in experiments."
+   },
+   "what_is_reported": "Glutamate starts a calcium wave that reaches distant leaves, which then prepare defences.",
+   "sample": null,
+   "unknown_or_disputed": "This is signalling inside one body, like a reflex. It is not a message between individuals.",
+   "sources": [
+    {
+     "title": "Toyota and others 2018, Science",
+     "address": "https://doi.org/10.1126/science.aat7744",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "forest-networks",
+   "group": "plant",
+   "name": "Forest fungal networks",
+   "sender": "Trees",
+   "receiver": "Other trees",
+   "channel": "Fungi linking roots",
+   "signal": "Possible movement of resources or signals",
+   "context": "Forests",
+   "evidence": {
+    "level": "unknown",
+    "why": "The strongest popular claims lack field evidence."
+   },
+   "what_is_reported": "Fungi do connect with roots. Popular accounts say that trees warn or feed their young through them.",
+   "sample": "26 field studies reviewed",
+   "unknown_or_disputed": "A 2023 review found no peer-reviewed field study supporting the claim that adult trees send warning signals to seedlings.",
+   "sources": [
+    {
+     "title": "Karst, Jones and Hoeksema 2023, Nature Ecology and Evolution",
+     "address": "https://doi.org/10.1038/s41559-023-01986-1",
+     "read": "search summary"
+    },
+    {
+     "title": "Author correction to that paper",
+     "address": "https://doi.org/10.1038/s41559-023-02035-7",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "earthquake-waves",
+   "group": "planet",
+   "name": "Earthquake waves",
+   "sender": "none: a physical process",
+   "receiver": "People and instruments",
+   "channel": "Ground movement",
+   "signal": "Shaking recorded over time",
+   "context": "Movement in the Earth's crust",
+   "evidence": {
+    "level": "not applicable",
+    "why": "Earth is not known to intend anything. We read these measurements; they are not messages."
+   },
+   "what_is_reported": "Networks measure place, depth, time and size.",
+   "sample": null,
+   "unknown_or_disputed": "Early figures are often revised. This project never predicts earthquakes.",
+   "sources": [
+    {
+     "title": "USGS earthquake feed",
+     "address": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "weather-signs",
+   "group": "planet",
+   "name": "Weather measurements",
+   "sender": "none: a physical process",
+   "receiver": "People and instruments",
+   "channel": "Air pressure, temperature, wind and water",
+   "signal": "Readings over time",
+   "context": "The atmosphere",
+   "evidence": {
+    "level": "not applicable",
+    "why": "Earth is not known to intend anything. We read these measurements; they are not messages."
+   },
+   "what_is_reported": "Readings feed forecasts made by official services.",
+   "sample": null,
+   "unknown_or_disputed": "Forecasts carry uncertainty. For warnings, use your national weather service.",
+   "sources": [
+    {
+     "title": "World Meteorological Organization",
+     "address": "https://wmo.int/",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "no-confirmed-message",
+   "group": "space",
+   "name": "Messages from beyond Earth",
+   "sender": "unknown",
+   "receiver": "People",
+   "channel": "Radio and light searches",
+   "signal": "None confirmed",
+   "context": "The search for extraterrestrial intelligence",
+   "evidence": {
+    "level": "unknown",
+    "why": "There is no confirmed signal to examine."
+   },
+   "what_is_reported": "No message from extraterrestrial intelligence has been confirmed as of 28 December 2026, as far as we could find.",
+   "sample": null,
+   "unknown_or_disputed": "Whether there is anyone to send one.",
+   "sources": [
+    {
+     "title": "SETI Institute",
+     "address": "https://www.seti.org/",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "arecibo-message",
+   "group": "space",
+   "name": "Arecibo message",
+   "sender": "People, in 1974",
+   "receiver": "Star cluster M13",
+   "channel": "Radio",
+   "signal": "1,679 bits, arranged as 23 by 73",
+   "context": "A demonstration of the rebuilt telescope",
+   "evidence": {
+    "level": "not applicable",
+    "why": "A human message. Nobody else is known to have received it."
+   },
+   "what_is_reported": "It shows numbers, chemistry, a human figure and the telescope. It was sent once and took about three minutes.",
+   "sample": null,
+   "unknown_or_disputed": "Whether any receiver could decode it.",
+   "sources": [
+    {
+     "title": "Cornell University",
+     "address": "https://news.cornell.edu/node/282623",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "voyager-record",
+   "group": "space",
+   "name": "Voyager Golden Record",
+   "sender": "People, in 1977",
+   "receiver": "Anyone who finds it",
+   "channel": "Engraved disc",
+   "signal": "Sounds, music, pictures and greetings",
+   "context": "Carried by two spacecraft",
+   "evidence": {
+    "level": "not applicable",
+    "why": "A human message."
+   },
+   "what_is_reported": "It has greetings in 55 languages, with drawn instructions for playing it.",
+   "sample": null,
+   "unknown_or_disputed": "Sources count the pictures differently: 115 or 116.",
+   "sources": [
+    {
+     "title": "NASA",
+     "address": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "lincos",
+   "group": "space",
+   "name": "Lincos",
+   "sender": "Hans Freudenthal, in 1960",
+   "receiver": "An imagined reader who shares no language with us",
+   "channel": "Designed for radio",
+   "signal": "A language built up from numbers and logic",
+   "context": "A thought experiment and design",
+   "evidence": {
+    "level": "not applicable",
+    "why": "A designed language. It has never been tested on a non-human reader."
+   },
+   "what_is_reported": "It starts with counting, then adds logic, time and behaviour. Later messages, in 1999 and 2003, drew on the idea.",
+   "sample": null,
+   "unknown_or_disputed": "Whether mathematics would be shared ground.",
+   "sources": [
+    {
+     "title": "Freudenthal, Lincos: Design of a Language for Cosmic Intercourse, 1960",
+     "address": "https://en.wikipedia.org/wiki/Lincos_language",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "vedic-chanting",
+   "group": "sacred",
+   "name": "Vedic chanting",
+   "sender": "The reciter",
+   "receiver": "Understood differently across schools",
+   "channel": "Voice, with exact pitch accents",
+   "signal": "Memorised texts, recited with fixed accents and patterns",
+   "context": "Ritual and study",
+   "evidence": {
+    "level": "not applicable",
+    "why": "A matter of belief. This project neither confirms nor denies who hears or answers."
+   },
+   "what_is_reported": "UNESCO describes methods of recitation that protect the exact sound of the text.",
+   "sample": null,
+   "unknown_or_disputed": "Dating varies. Many branches are no longer recited.",
+   "tradition": {
+    "who_teaches_this": "Vedic traditions of India",
+    "kind": "chant",
+    "period": "Said to go back more than 3,000 years",
+    "differences": "Schools differ in accent, recitation and interpretation.",
+    "community_permission": "public teaching"
+   },
+   "sources": [
+    {
+     "title": "UNESCO Intangible Cultural Heritage",
+     "address": "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "quaker-silence",
+   "group": "sacred",
+   "name": "Quaker silent worship",
+   "sender": "The gathered meeting",
+   "receiver": "The tradition speaks of listening together; members understand this in different ways",
+   "channel": "Silence, and sometimes speech",
+   "signal": "Shared silence, in which anyone may speak if moved to",
+   "context": "Meeting for worship",
+   "evidence": {
+    "level": "not applicable",
+    "why": "A matter of belief. This project neither confirms nor denies who hears or answers."
+   },
+   "what_is_reported": "Friends teach that worship can happen in silence, without a leader.",
+   "sample": null,
+   "unknown_or_disputed": "Members describe the experience in different ways.",
+   "tradition": {
+    "who_teaches_this": "The Religious Society of Friends in Britain",
+    "kind": "silence",
+    "period": "From the 17th century to today",
+    "differences": "Some Quaker groups elsewhere have programmed services with a pastor.",
+    "community_permission": "public teaching"
+   },
+   "sources": [
+    {
+     "title": "Quakers in Britain",
+     "address": "https://www.quaker.org.uk/blog/what-to-expect-at-mfw",
+     "read": "search summary"
+    },
+    {
+     "title": "Quaker faith and practice, chapter 2",
+     "address": "https://qfp.quaker.org.uk/chapter/2/",
+     "read": "search summary"
+    }
+   ]
+  },
+  {
+   "id": "quran-recitation",
+   "group": "sacred",
+   "name": "Recitation of the Qur'an",
+   "sender": "The reciter",
+   "receiver": "Muslims teach that the words are God's revelation",
+   "channel": "Voice, following rules called tajwid",
+   "signal": "The Arabic text, recited by rule",
+   "context": "Prayer, study and daily life",
+   "evidence": {
+    "level": "not applicable",
+    "why": "A matter of belief. This project neither confirms nor denies who hears or answers."
+   },
+   "what_is_reported": "Tajwid sets out how each sound is made. Many Muslims hold that a translation explains the Qur'an but is not the Qur'an itself.",
+   "sample": null,
+   "unknown_or_disputed": "Only a secondary source was read for this entry. A Muslim scholar should review it.",
+   "tradition": {
+    "who_teaches_this": "Muslim communities",
+    "kind": "scripture",
+    "period": "From the 7th century to today",
+    "differences": "There are several accepted ways of reciting, and different schools of interpretation.",
+    "community_permission": "public teaching"
+   },
+   "sources": [
+    {
+     "title": "The Pluralism Project, Harvard University",
+     "address": "https://pluralism.org/qur%E2%80%99anic-recitation",
+     "read": "search summary"
+    }
+   ]
+  }
+ ]
+}

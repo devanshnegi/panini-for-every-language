@@ -1,0 +1,30 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Meaning of a sentence",
+ "description": "What a sentence says, apart from its wording. List every reading that is possible. Leave a part out if the sentence does not say it.",
+ "type": "object", "additionalProperties": false, "required": ["text", "language", "readings"],
+ "properties": {
+  "text": {"type": "string", "minLength": 1},
+  "language": {"type": "string", "minLength": 1},
+  "readings": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["kind", "events"], "properties": {
+    "kind": {"enum": ["statement", "question", "instruction", "unknown"]},
+    "literal": {"enum": ["literal", "idiom", "metaphor", "unknown"]},
+    "politeness": {"type": "string", "minLength": 1},
+    "note": {"type": "string", "minLength": 1},
+    "events": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/event"}}}}},
+  "terms": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["word", "interpretations"], "description": "For religious, philosophical or legal words that should not be flattened into one translation.", "properties": {
+    "word": {"type": "string", "minLength": 1}, "tradition": {"type": "string"}, "period": {"type": "string"},
+    "interpretations": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["meaning", "source"], "properties": {"meaning": {"type": "string", "minLength": 1}, "held_by": {"type": "string"}, "source": {"type": "string", "minLength": 1}}}}}}}
+ },
+ "$defs": {"event": {"type": "object", "additionalProperties": false, "required": ["id", "action", "negated"], "properties": {
+   "id": {"type": "string", "minLength": 1},
+   "action": {"type": "string", "minLength": 1},
+   "negated": {"type": "boolean"},
+   "certainty": {"enum": ["certain", "likely", "possible", "unknown"]},
+   "parts": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["role", "words"], "properties": {
+     "role": {"enum": ["doer", "experiencer or subject", "object", "receiver", "tool", "companion", "place", "from", "to", "time", "cause", "purpose", "other"]},
+     "words": {"type": "string", "minLength": 1}, "marker": {"type": "string", "description": "The word or ending that shows the role"},
+     "quantity": {"type": "string", "minLength": 1}}}},
+   "links": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["kind", "event"], "properties": {"kind": {"enum": ["condition", "time", "cause", "purpose", "unknown"]}, "event": {"type": "string"}, "marker": {"type": "string"}}}}
+ }}}
+}

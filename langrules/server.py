@@ -8,7 +8,7 @@ from mcp.types import ToolAnnotations
 from . import engine, learned, registry
 
 READ = ToolAnnotations(read_only_hint=True, open_world_hint=False)
-app = MCPServer("Panini for Every Language", version="0.1.0", instructions=(
+app = MCPServer("Panini for Every Language", version="0.4.0", instructions=(
     "Open grammar rules for individual languages. Before translating into a language, call list_languages, then "
     "translation_brief. Check inflected words with check_form. If there is no pack, try learned_languages and learned_form. If neither covers the language, say so and do not claim that "
     "anything was verified."))
@@ -98,6 +98,90 @@ def check_handoff(handoff_json: str, earlier_json: str = "") -> dict:
     problems = [validate(x) for x in texts]
     out = {"well_formed": not any(problems), "problems": problems[-1], "earlier_problems": problems[0] if len(texts) == 2 else []}
     return {**out, "comparison": compare(*texts)} if len(texts) == 2 and out["well_formed"] else out
+
+
+@app.tool(annotations=READ)
+def recognise_text(text: str) -> dict:
+    """Guess the script and language of a text. Read 'sure' and 'why': when sure is false, treat the languages as
+    possibilities only. Romanised and mixed text is not supported. Scores per language are in 'tested'."""
+    from . import recognise
+    r = recognise.recognise(text)
+    scores = recognise.index()["scores"]
+    return {**r, "tested": {x["code"]: scores.get(x["code"], {}).get("whole", "not tested") for x in r["languages"]}}
+
+
+@app.tool(annotations=READ)
+def check_translation(source: str, translation: str, source_language: str = "", target_language: str = "") -> dict:
+    """Check that numbers, dates, money, units, negation and Latin-script names survived a translation (three-letter codes). It does not
+    judge whether the translation is right or natural. 'review' means a person should look."""
+    from . import checks
+    return checks.check(source, translation, source_language, target_language)
+
+
+@app.tool(annotations=READ)
+def type_in_english_letters(language: str, text: str) -> dict:
+    """Turn text typed in English letters into its own script, such as 'namaste' into Devanagari. Twelve South Asian
+    languages, three-letter codes. Words with sure=false need a look; 'others' lists further spellings."""
+    from . import translit
+    return _try(lambda: translit.text(language, text))
+
+
+@app.tool(annotations=READ)
+def rule_evidence(language: str, word: str, form_type: str) -> dict:
+    """Show the learned rule behind a word form: how many known words agreed, words that break it, source and licence.
+    Learned rules are tested automatically. No speaker has reviewed them."""
+    from . import learned
+    return _try(lambda: learned.evidence(language, word, form_type))
+
+
+@app.tool(annotations=READ)
+def check_agreement(language: str, conllu: str) -> dict:
+    """Check that words which should match do, such as an adjective and its noun. Needs a sentence already analysed in
+    CoNLL-U format. A wrong analysis gives a wrong answer."""
+    from . import agreement
+    return agreement.check(language, conllu)
+
+
+@app.tool(annotations=READ)
+def compare_meanings(first_contract_json: str, second_contract_json: str) -> dict:
+    """Compare what two systems mean by a data field: same, convertible, different or unknown. Never converts a value.
+    A contract needs field, definition and version; see contracts/contract.schema.json for the rest."""
+    from contracts.compare_contracts import SCHEMA, compare
+    from .schema import problems
+    try:
+        pair = [json.loads(x) for x in (first_contract_json, second_contract_json)]
+    except ValueError as e:
+        return {"error": f"Not valid JSON: {e}"}
+    bad = [problems(x, SCHEMA) for x in pair]
+    return {"error": "Fix the contracts first.", "problems": bad} if any(bad) else compare(*pair)
+
+
+@app.tool(annotations=READ)
+def check_syntax(code: str, language: str) -> dict:
+    """Show the structure of code and explain syntax errors, in 24 languages such as Python, JavaScript, Java, C, SQL and HTML. Never runs the code.
+    Correct syntax does not mean the code works or is safe."""
+    from codelang.syntax import analyse
+    return analyse(code, language)
+
+
+@app.tool(annotations=READ)
+def check_request(request_json: str) -> dict:
+    """Check that a structured request you made from someone's instruction kept its negation, conditions and numbers.
+    Format: actions/action.schema.json. A request that passes is still not permission to act."""
+    from actions.read_instruction import check
+    try:
+        return check(json.loads(request_json))
+    except ValueError as e:
+        return {"error": f"Not valid JSON: {e}"}
+
+
+@app.tool(annotations=READ)
+def signal_lookup(query: str) -> dict:
+    """Search the separate registry of animal, plant, Earth, space and sacred signals, with evidence levels and disputes.
+    Never present these as translations of what an animal or a deity said."""
+    q = engine.norm(query).casefold()
+    entries = json.loads((learned.DATA / "signals.json").read_text(encoding="utf-8"))["entries"]
+    return {"entries": [e for e in entries if q and q in json.dumps(e, ensure_ascii=False).casefold()][:5]}
 
 
 @app.tool(annotations=READ)

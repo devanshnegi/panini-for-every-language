@@ -1,0 +1,23 @@
+name: Correction or removal
+description: Report a mistake, a dispute, or something that should not be public
+labels: [correction]
+body:
+  - type: input
+    id: f0
+    attributes:
+      label: "Which page, language or entry?"
+    validations:
+      required: true
+  - type: textarea
+    id: f1
+    attributes:
+      label: "What should change, and why?"
+      description: "This is public. Do not include private details."
+    validations:
+      required: true
+  - type: textarea
+    id: f2
+    attributes:
+      label: "Source, or your connection to the language or community"
+    validations:
+      required: false
