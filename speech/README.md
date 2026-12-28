@@ -4,7 +4,7 @@
 - `item.schema.json`: one format for spoken items and one for signed items, with consent built in.
 - `collections.json`: open and restricted collections, with licences. Links only.
 
-**This project does not recognise speech or signs.** Nothing here has been tested for that.
+**With the optional `speech` extra, `faster-whisper` turns audio into text, and the existing checks compare it with a script. Whisper does the listening, not PANINI. Speech is not tested yet.** Install with `pip install ".[speech]"`, then run `langrules listen recording.wav script.txt --language hi`. The first run downloads a Whisper model from Hugging Face. The project still does not recognise signs; nothing here has been tested for that.
 
 **Sign languages are full languages.** They are not gestures for spoken words, and differ from country to country. A gloss, such as `BOOK`, is only a label. Deaf signers of the language should lead and approve any sign work.
 

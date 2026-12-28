@@ -1,5 +1,12 @@
 # Changes
 
+## 0.5.0
+
+- Optional speech add-on: faster-whisper turns audio into text, then the existing translation checks compare it with a script. Whisper does the listening, not PANINI. Speech is not tested yet.
+- New: `python -m langrules.batch` checks a whole spreadsheet of translations.
+- New: `benchmark/speech_score.py` measures speech errors on your own recordings. No scores are published yet.
+- New: a page for developers. The language list can be filtered by kind, family and risk, and finds two-letter codes.
+
 ## 0.4.0 (28 December 2026)
 
 All figures are the project's own measurements. Nobody outside it has repeated them yet.

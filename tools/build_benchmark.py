@@ -42,7 +42,7 @@ def build():
     page = (HERE / "docs/map.html").read_text(encoding="utf-8")
     head = page[:page.index("<main>")].replace("Map of signals</h1>", "Test results</h1>").replace("<title>Map of signals", "<title>Test results").replace(' aria-current=page>Map', '>Map').replace('<a href="benchmark.html">', '<a href="benchmark.html" aria-current=page>')
     a, b = head.index("<h1>"), head.index("<nav")
-    head = head[:a] + "<h1>Test results</h1><p>What was tested, what failed, and what has not been tried.</p>" + head[b:]
+    head = head[:a] + "<h1>Test results</h1><p>What was tested, what failed, and what has not been tried.</p><p><strong>These are the project's own measurements. Nobody outside the project has repeated them yet.</strong></p>" + head[b:]
     a = head.index('<meta name="description"')
     head = head[:a] + '<meta name="description" content="Test results, including failures and tests not yet run.">' + head[head.index(">", a) + 1:]
     head = head.replace("</style>", ".scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:12px 0}caption{text-align:start;font-weight:600;padding:6px 0}th,td{text-align:start;padding:8px 16px 8px 0;border-top:1px solid var(--line);vertical-align:top}summary+.scroll caption{display:none}\n</style>")

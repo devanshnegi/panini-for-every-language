@@ -8,7 +8,7 @@ from mcp.types import ToolAnnotations
 from . import engine, learned, registry
 
 READ = ToolAnnotations(read_only_hint=True, open_world_hint=False)
-app = MCPServer("Panini for Every Language", version="0.4.0", instructions=(
+app = MCPServer("Panini for Every Language", version="0.5.0", instructions=(
     "Open grammar rules for individual languages. Before translating into a language, call list_languages, then "
     "translation_brief. Check inflected words with check_form. If there is no pack, try learned_languages and learned_form. If neither covers the language, say so and do not claim that "
     "anything was verified."))

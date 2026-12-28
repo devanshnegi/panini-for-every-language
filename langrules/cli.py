@@ -66,6 +66,7 @@ def main(argv=None):
     c = s.add_parser("type", help="turn English letters into the real script"); [c.add_argument(x) for x in ("language", "text")]
     c = s.add_parser("translation", help="check what survived a translation"); [c.add_argument(x) for x in ("source", "translated")]
     c.add_argument("--from", dest="source_language", default=""); c.add_argument("--to", dest="target_language", default="")
+    c = s.add_parser("listen", help="compare a script with an audio transcript"); c.add_argument("audio"); c.add_argument("script"); c.add_argument("--language", default=None); c.add_argument("--model", default="small")
     c = s.add_parser("evidence", help="show the proof behind a learned rule"); [c.add_argument(x) for x in ("language", "word", "form_type")]
     c = s.add_parser("sutra", help="look up or search the Ashtadhyayi"); c.add_argument("query")
     c = s.add_parser("prompt", help="text to paste into any AI chat"); [c.add_argument(x) for x in ("language", "text")]
@@ -100,6 +101,14 @@ def main(argv=None):
         elif a.cmd == "translation":
             from . import checks
             show(checks.check(a.source, a.translated, a.source_language, a.target_language))
+        elif a.cmd == "listen":
+            from . import listen
+            try:
+                result = listen.listen(a.audio, Path(a.script).read_text(encoding="utf-8"), a.language, a.model)
+            except RuntimeError as e:
+                print(e, file=sys.stderr)
+                return 1
+            show(result)
         elif a.cmd == "evidence":
             from . import learned
             show(learned.evidence(a.language, a.word, a.form_type))

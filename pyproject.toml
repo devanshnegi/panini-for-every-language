@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "langrules"
-version = "0.4.0"
+version = "0.5.0"
 description = "Open, tested grammar rules for many languages: word forms, translation checks and transliteration"
 requires-python = ">=3.10"
 license = "MIT"
@@ -13,6 +13,7 @@ keywords = ["linguistics", "morphology", "transliteration", "translation-quality
 
 [project.optional-dependencies]
 server = ["mcp>=2.4,<3"]
+speech = ["faster-whisper"]
 code = ["tree-sitter", "tree-sitter-javascript", "tree-sitter-sql", "tree-sitter-java", "tree-sitter-c", "tree-sitter-cpp", "tree-sitter-go", "tree-sitter-rust", "tree-sitter-php", "tree-sitter-ruby", "tree-sitter-typescript", "tree-sitter-css", "tree-sitter-c-sharp", "tree-sitter-bash", "tree-sitter-yaml", "tree-sitter-toml", "tree-sitter-kotlin", "tree-sitter-swift", "tree-sitter-scala", "tree-sitter-lua", "tree-sitter-dart", "tree-sitter-xml"]
 dev = ["pytest", "mcp>=2.4,<3", "jsonschema[format-nongpl]", "pycountry", "tree-sitter", "tree-sitter-javascript", "tree-sitter-sql", "tree-sitter-java", "tree-sitter-c", "tree-sitter-cpp", "tree-sitter-go", "tree-sitter-rust", "tree-sitter-php", "tree-sitter-ruby", "tree-sitter-typescript", "tree-sitter-css", "tree-sitter-c-sharp", "tree-sitter-bash", "tree-sitter-yaml", "tree-sitter-toml", "tree-sitter-kotlin", "tree-sitter-swift", "tree-sitter-scala", "tree-sitter-lua", "tree-sitter-dart", "tree-sitter-xml"]
 

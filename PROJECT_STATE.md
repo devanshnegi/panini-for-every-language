@@ -1,6 +1,8 @@
 # Project state
 
-**Done:** a first working version of Jobs 1 to 19. Version 0.4.0. Connector: 20 read-only tools.
+**Done:** a first working version of Jobs 1 to 19. Version 0.5.0. Connector: 20 read-only tools.
+
+**Evidence level:** every test and score here is the project's own. No outside team has repeated one, and no fluent speaker has reviewed a learned rule.
 
 **Job 1 decisions**
 - Glottolog is the one source for identity. Its code is the stable ID; ISO codes are secondary.

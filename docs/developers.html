@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Developers · PANINI</title>
+<style>
+:root {
+  --green: #0b5f4a;
+  --on: #ffffff;
+  --bg: #ffffff;
+  --fg: #17201c;
+  --muted: #4a5a53;
+  --card: #f2f7f5;
+  --border: #c9dcd5;
+  --code-bg: #eef5f2;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --green: #4cc2a0;
+    --on: #06231b;
+    --bg: #0e1512;
+    --fg: #e6f0ec;
+    --muted: #a8bdb5;
+    --card: #16211d;
+    --border: #2c423a;
+    --code-bg: #101a16;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.55;
+  font-size: 16px;
+}
+.wrap { max-width: 900px; margin: 0 auto; padding: 1rem; }
+.skip {
+  position: absolute; left: -9999px; top: 0;
+  background: var(--green); color: var(--on); padding: .5rem .75rem; z-index: 10;
+}
+.skip:focus { left: .5rem; top: .5rem; }
+header.site { border-bottom: 1px solid var(--border); }
+header.site .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: baseline; padding-top: .75rem; padding-bottom: .75rem; }
+.brand { font-weight: 700; color: var(--green); text-decoration: none; font-size: 1.1rem; }
+nav a { color: var(--fg); text-decoration: none; margin-right: .9rem; }
+nav a:hover, nav a:focus { text-decoration: underline; }
+a { color: var(--green); }
+h1 { font-size: 1.6rem; line-height: 1.2; margin: 1.4rem 0 .5rem; }
+h2 { font-size: 1.2rem; margin: 1.8rem 0 .5rem; }
+h3 { font-size: 1.05rem; margin: 1.2rem 0 .4rem; }
+p { margin: .5rem 0; }
+.lead { color: var(--muted); font-size: 1.05rem; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: .9rem;
+  margin: .75rem 0;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: .75rem;
+  overflow-x: auto;
+  font-size: .9rem;
+  line-height: 1.45;
+  margin: .5rem 0;
+}
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+p code, li code, td code { background: var(--code-bg); padding: .05rem .3rem; border-radius: 4px; font-size: .9em; }
+pre code { background: none; padding: 0; }
+.block { position: relative; margin: .75rem 0; }
+.block pre { margin: 0; padding-right: 4.5rem; }
+.copy {
+  position: absolute; top: .5rem; right: .5rem;
+  background: var(--green); color: var(--on); border: 0; border-radius: 6px;
+  padding: .3rem .55rem; font-size: .8rem; cursor: pointer;
+}
+.copy:hover { filter: brightness(1.1); }
+.copy:focus-visible, button:focus-visible, textarea:focus-visible, a:focus-visible {
+  outline: 2px solid var(--green); outline-offset: 2px;
+}
+button.primary {
+  background: var(--green); color: var(--on); border: 0; border-radius: 6px;
+  padding: .55rem .9rem; font-size: 1rem; cursor: pointer;
+}
+button:disabled { opacity: .55; cursor: not-allowed; }
+textarea {
+  width: 100%; min-height: 4.5rem; padding: .55rem;
+  border: 1px solid var(--border); border-radius: 6px;
+  background: var(--bg); color: var(--fg); font: inherit;
+  resize: vertical;
+}
+label { display: block; font-weight: 600; margin-bottom: .25rem; }
+.status { color: var(--muted); min-height: 1.4em; margin: .5rem 0 0; }
+.result ul { margin: .4rem 0; padding-left: 1.2rem; }
+table { border-collapse: collapse; width: 100%; margin: .5rem 0; font-size: .92rem; }
+th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { font-weight: 700; }
+.table-scroll { overflow-x: auto; }
+footer { border-top: 1px solid var(--border); margin-top: 2rem; padding: 1rem 0 2rem; color: var(--muted); font-size: .9rem; }
+@media (max-width: 420px) {
+  .wrap { padding: .75rem; }
+  h1 { font-size: 1.35rem; }
+  pre { font-size: .82rem; }
+  th, td { padding: .4rem .35rem; }
+  .block pre { padding-right: 4rem; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">PANINI</a>
+    <nav aria-label="Pages">
+      <a href="index.html">Home</a>
+      <a href="check.html">Check a translation</a>
+      <a href="explore.html">Explore</a>
+      <a href="benchmark.html">Test results</a>
+      <a href="developers.html" aria-current="page">Developers</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>For developers</h1>
+  <p class="lead">PANINI gives you open language rules and checks as plain files and a small JavaScript library. No key, no cost, no sign-up.</p>
+
+  <h2>What it is</h2>
+  <p>Word forms, translation checks, typing help and language recognition, published as data you can fetch and code you can call. The data is static JSON at one address. A small JavaScript library wraps the same files for the browser.</p>
+  <p><strong>null means unknown, never “no”.</strong> If a field is null, the project has no answer there. It does not mean the answer is no. The layout may still change before version 1.</p>
+
+  <h2>Data address</h2>
+  <div class="block">
+    <pre><code id="data-url">https://devanshnegi.github.io/panini-for-every-language/api/v1/</code></pre>
+    <button class="copy" type="button" data-copy="data-url">Copy</button>
+  </div>
+  <p>Fetch any file below from this address.</p>
+
+  <h2>Quick start</h2>
+
+  <h3>JavaScript</h3>
+  <div class="block">
+    <pre><code id="js-quick">import { open } from "./lib/panini.mjs";
+
+const p = open("./");
+
+const lang = await p.language("hin");
+// lang: name, native_names, countries, endangerment
+
+const found = await p.recognise("यह किताब बहुत अच्छी है और मुझे पसंद है");
+// found: { languages: [{ code, name }], sure, why }
+
+const types = await p.formTypes("hin");
+// types: [{ id, meaning, score }]
+
+const made = await p.makeForm("hin", "लिखना", "V;V.PTCP;MASC;PL;IPFV");
+// made: { forms, score, why, licence }
+
+const checked = await p.checkForm("hin", "लिखना", "V;V.PTCP;MASC;PL;IPFV", "लिखता");
+// checked: { forms, verdict }. Here the verdict is differs_so_review
+// verdict is agrees, differs_so_review or cannot_judge</code></pre>
+    <button class="copy" type="button" data-copy="js-quick">Copy</button>
+  </div>
+
+  <h3>Python</h3>
+  <div class="block">
+    <pre><code id="py-quick">pip install git+https://github.com/devanshnegi/panini-for-every-language</code></pre>
+    <button class="copy" type="button" data-copy="py-quick">Copy</button>
+  </div>
+
+  <div class="block">
+    <pre><code id="py-check">from langrules.checks import check
+
+result = check("It costs 20 dollars.", "It costs 30 dollars.", "eng", "eng")
+print(result["needs_review"])  # True</code></pre>
+    <button class="copy" type="button" data-copy="py-check">Copy</button>
+  </div>
+  <p>To check a whole spreadsheet with the columns <code>source</code> and <code>translated</code>:</p>
+  <div class="block">
+    <pre><code id="py-batch">python -m langrules.batch in.csv out.csv --from eng --to hin</code></pre>
+    <button class="copy" type="button" data-copy="py-batch">Copy</button>
+  </div>
+
+  <h3>curl</h3>
+  <div class="block">
+    <pre><code id="curl-quick">curl https://devanshnegi.github.io/panini-for-every-language/api/v1/summary.json</code></pre>
+    <button class="copy" type="button" data-copy="curl-quick">Copy</button>
+  </div>
+
+  <h2>Try it</h2>
+  <p>Type a sentence in its own script (Hindi in English letters is not supported here) and call <code>p.recognise()</code> in your browser.</p>
+  <div class="card">
+    <label for="try-text">Text to recognise</label>
+    <textarea id="try-text" placeholder="यह किताब बहुत अच्छी है और मुझे पसंद है"></textarea>
+    <p><button class="primary" id="try-run" type="button">Recognise</button></p>
+    <p class="status" id="try-status" role="status" aria-live="polite">Loading the library…</p>
+    <div class="result" id="try-out"></div>
+  </div>
+
+  <h2>Files</h2>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th>File</th><th>What it holds</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>summary.json</code></td><td>Short overview of the data.</td></tr>
+        <tr><td><code>index.json</code></td><td>All 8,623 languages.</td></tr>
+        <tr><td><code>names.json</code></td><td>Language names.</td></tr>
+        <tr><td><code>codes.json</code></td><td>Language codes. Accepts “hi” or “hin”.</td></tr>
+        <tr><td><code>languages/hind1269.json</code></td><td>One language record.</td></tr>
+        <tr><td><code>grammar/hin.json</code></td><td>Grammar for one language.</td></tr>
+        <tr><td><code>rules/hin.json</code></td><td>Learned rules for one language.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Licences</h2>
+  <p>Learned rules are CC BY-SA 3.0, except one CC BY 4.0 language. Each file names its own licence. Read the file before you reuse it.</p>
+
+  <h2>Limits</h2>
+  <ul>
+    <li>Learned word rules cover 37 languages.</li>
+    <li>It does not translate. The checks compare what survived a translation.</li>
+    <li>No fluent speakers have reviewed the results.</li>
+  </ul>
+
+  <h2>Other pages</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="check.html">Check a translation</a></li>
+    <li><a href="explore.html">Explore languages</a></li>
+    <li><a href="benchmark.html">Test results</a></li>
+  </ul>
+</main>
+<footer class="wrap">
+  <p>PANINI is an open-source project.</p>
+</footer>
+<script type="module">
+const statusEl = document.getElementById("try-status");
+const outEl = document.getElementById("try-out");
+const runBtn = document.getElementById("try-run");
+const inputEl = document.getElementById("try-text");
+
+let p = null;
+
+function clear(node) {
+  while (node.firstChild) node.removeChild(node.firstChild);
+}
+
+async function start() {
+  try {
+    const mod = await import("./lib/panini.mjs");
+    p = mod.open("./");
+    statusEl.textContent = "Ready. Type some text and press Recognise.";
+  } catch (e) {
+    runBtn.disabled = true;
+    statusEl.textContent = "Could not load the language library. Open this page from the published site or a local copy of the docs folder.";
+  }
+}
+
+async function recognise() {
+  if (!p) {
+    statusEl.textContent = "The library is not loaded, so nothing can run.";
+    return;
+  }
+  const text = inputEl.value.trim();
+  if (!text) {
+    statusEl.textContent = "Type some text first.";
+    return;
+  }
+  clear(outEl);
+  statusEl.textContent = "Checking…";
+  try {
+    const r = await p.recognise(text);
+    const all = Array.isArray(r.languages) ? r.languages : [];
+    const langs = r.sure ? all.slice(0, 1) : all;
+    if (langs.length === 0) {
+      const p1 = document.createElement("p");
+      p1.textContent = "No language found.";
+      outEl.appendChild(p1);
+    } else {
+      const ul = document.createElement("ul");
+      for (const item of langs) {
+        const li = document.createElement("li");
+        li.textContent = (item.name || "?") + " (" + (item.code || "?") + ")";
+        ul.appendChild(li);
+      }
+      outEl.appendChild(ul);
+    }
+    const sure = document.createElement("p");
+    sure.textContent = r.sure ? "Sure." : "Not sure.";
+    outEl.appendChild(sure);
+    if (r.why) {
+      const why = document.createElement("p");
+      why.textContent = String(r.why);
+      outEl.appendChild(why);
+    }
+    statusEl.textContent = "Done.";
+  } catch (e) {
+    statusEl.textContent = "The check could not finish: " + (e && e.message ? e.message : String(e));
+  }
+}
+
+runBtn.addEventListener("click", recognise);
+
+document.querySelectorAll("[data-copy]").forEach(function (btn) {
+  btn.addEventListener("click", async function () {
+    const target = document.getElementById(btn.getAttribute("data-copy"));
+    if (!target) return;
+    const label = btn.textContent;
+    try {
+      await navigator.clipboard.writeText(target.textContent);
+      btn.textContent = "Copied";
+    } catch (e) {
+      btn.textContent = "Copy failed";
+    }
+    setTimeout(function () { btn.textContent = label; }, 1500);
+  });
+});
+
+start();
+</script>
+</body>
+</html>

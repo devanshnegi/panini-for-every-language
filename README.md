@@ -55,7 +55,7 @@ learned.evidence("tur", "kitap", "N;ACC;PL")["words_that_break_it"]         # th
 | [App-to-app meaning](contracts/REVIEW.md) and [AI-to-AI handoffs](handoff/ai-handoff-v1.txt) | Experimental | Any system | Not tried with real partners |
 | Language registry and speech sounds | Reference | 8,623 and 2,027 languages | Being listed does not mean it can be checked |
 
-It cannot recognise speech or sign, translate animals, or decode undeciphered scripts. Not everything that carries information is a language. Work on [unknown signals](signals/README.md) is early research on made-up data, and is on the [roadmap](ROADMAP.md), not a feature of this release.
+Without the optional speech add-on, it cannot recognise speech or sign. With the add-on, Whisper does the listening, not PANINI, and speech is not tested yet. It cannot translate animals or decode undeciphered scripts. Not everything that carries information is a language. Work on [unknown signals](signals/README.md) is early research on made-up data, and is on the [roadmap](ROADMAP.md), not a feature of this release.
 
 ## Check our work
 
