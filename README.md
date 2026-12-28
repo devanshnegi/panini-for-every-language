@@ -100,7 +100,7 @@ A rule becomes **validated** only after three different reviewers approve it. An
 
 PANINI is free and open to everyone. If you find this project useful and would like to support its independent development, you can make a voluntary contribution through UPI.
 
-**UPI ID: `devansh.negi@`oksbi**
+**UPI ID: `devansh.negi-2@okhdfcbank`
 
 To contribute:
 
