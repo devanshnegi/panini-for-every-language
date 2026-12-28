@@ -1,0 +1,128 @@
+[
+  {
+    "id": "gbm-v-001",
+    "task": "past.intr.3sg.m",
+    "explanation": "Roots ending in a consonant take -yo or -e. The -yo form is masculine; the -e form does not show gender.",
+    "pattern": "[क-ह]़?$",
+    "add": [
+      "्यो",
+      "े"
+    ],
+    "examples": [
+      {
+        "lemma": "चल",
+        "form": "चल्यो",
+        "printed_as": "chalyo",
+        "page": "295"
+      },
+      {
+        "lemma": "लग",
+        "form": "लग्यो",
+        "printed_as": "lagyo",
+        "page": "295"
+      },
+      {
+        "lemma": "बच",
+        "form": "बच्यो",
+        "printed_as": "bachyo",
+        "page": "296"
+      },
+      {
+        "lemma": "मर",
+        "form": "मर्यो",
+        "printed_as": "maryo",
+        "page": "296"
+      },
+      {
+        "lemma": "मिल",
+        "form": "मिले",
+        "printed_as": "mile",
+        "page": "294"
+      }
+    ],
+    "method": [
+      "1.1.44"
+    ],
+    "source": {
+      "type": "publication",
+      "note": "Grierson, Linguistic Survey of India, vol. IX part IV (1916), Garhwali 'Standard Dialect', pp. 294-296. Read from a machine-scanned copy; converted to Devanagari by AI, so spelling needs checking.",
+      "year": 1916
+    },
+    "reviews": []
+  },
+  {
+    "id": "gbm-v-002",
+    "task": "past.intr.3sg.m",
+    "explanation": "Roots ending in a vowel take -yo or -ye.",
+    "pattern": "[ाोआ]$",
+    "add": [
+      "यो",
+      "ये"
+    ],
+    "examples": [
+      {
+        "lemma": "आ",
+        "form": "आये",
+        "printed_as": "aye",
+        "page": "294"
+      },
+      {
+        "lemma": "हो",
+        "form": "होयो",
+        "printed_as": "hoyo",
+        "page": "295"
+      }
+    ],
+    "method": [
+      "1.1.44"
+    ],
+    "source": {
+      "type": "publication",
+      "note": "Grierson, Linguistic Survey of India, vol. IX part IV (1916), Garhwali 'Standard Dialect', pp. 289, 294-295. Read from a machine-scanned copy; converted to Devanagari by AI, so spelling needs checking.",
+      "year": 1916
+    },
+    "reviews": []
+  },
+  {
+    "id": "gbm-v-003",
+    "task": "past.intr.3sg.m",
+    "explanation": "'Go' is irregular: gayo or gyo, and gaye.",
+    "lemmas": [
+      "जा"
+    ],
+    "forms": [
+      "गयो",
+      "ग्यो",
+      "गये"
+    ],
+    "examples": [
+      {
+        "lemma": "जा",
+        "form": "गयो",
+        "printed_as": "gayo",
+        "page": "290, 295"
+      },
+      {
+        "lemma": "जा",
+        "form": "ग्यो",
+        "printed_as": "gyo",
+        "page": "290"
+      },
+      {
+        "lemma": "जा",
+        "form": "गये",
+        "printed_as": "gaye",
+        "page": "294"
+      }
+    ],
+    "method": [
+      "1.1.44"
+    ],
+    "source": {
+      "type": "publication",
+      "note": "Grierson, Linguistic Survey of India, vol. IX part IV (1916), Garhwali 'Standard Dialect', pp. 290, 294-295. Read from a machine-scanned copy; converted to Devanagari by AI, so spelling needs checking.",
+      "year": 1916
+    },
+    "reviews": []
+  }
+]

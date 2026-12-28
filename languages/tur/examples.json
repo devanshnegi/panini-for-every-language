@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Kitaplar masada.",
+    "english": "The books are on the table.",
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "text": "Evler büyük.",
+    "english": "The houses are large.",
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  }
+]

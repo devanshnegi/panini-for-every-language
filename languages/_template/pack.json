@@ -1,0 +1,10 @@
+{
+  "name": "LANGUAGE NAME",
+  "script": "FOUR-LETTER SCRIPT CODE",
+  "maturity": "seeking-speakers",
+  "licence": "undecided",
+  "stewards": [
+    "Who speaks for this language here"
+  ],
+  "note": ""
+}

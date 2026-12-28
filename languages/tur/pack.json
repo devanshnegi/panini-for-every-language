@@ -1,0 +1,8 @@
+{
+  "name": "Turkish",
+  "script": "Latn",
+  "maturity": "demo",
+  "licence": "CC-BY-4.0",
+  "stewards": [],
+  "note": "Shows the same engine working on an unrelated language. AI-drafted and not reviewed by speakers. Noun plurals only."
+}

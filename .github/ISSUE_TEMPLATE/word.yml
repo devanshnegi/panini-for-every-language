@@ -1,0 +1,41 @@
+name: Add a word
+description: Share or correct a word or sentence
+labels: [word]
+body:
+  - type: input
+    id: f0
+    attributes:
+      label: "Language and dialect"
+    validations:
+      required: 1
+  - type: textarea
+    id: f1
+    attributes:
+      label: "Word or sentence"
+    validations:
+      required: 1
+  - type: input
+    id: f2
+    attributes:
+      label: "Meaning"
+    validations:
+      required: 1
+  - type: textarea
+    id: f3
+    attributes:
+      label: "Other accepted forms, or a wrong form to avoid"
+    validations:
+      required: 0
+  - type: input
+    id: f4
+    attributes:
+      label: "Are you a fluent speaker?"
+    validations:
+      required: 1
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Permission
+      options:
+        - label: I can share this publicly, and it contains no private details.
+          required: true

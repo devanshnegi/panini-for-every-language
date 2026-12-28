@@ -1,0 +1,62 @@
+[
+  {
+    "lemma": "çocuk",
+    "task": "plural",
+    "forms": [
+      "çocuklar"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "deniz",
+    "task": "plural",
+    "forms": [
+      "denizler"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "gün",
+    "task": "plural",
+    "forms": [
+      "günler"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "harf",
+    "task": "plural",
+    "forms": [
+      "harfler"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "araba",
+    "task": "plural",
+    "forms": [
+      "arabalar"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  }
+]

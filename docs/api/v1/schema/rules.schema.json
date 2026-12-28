@@ -1,0 +1,122 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Learned word rules",
+ "description": "Rules learned by a program from word lists. See method for how to apply them.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "api_version",
+  "code",
+  "name",
+  "licence",
+  "source",
+  "changes",
+  "method",
+  "checks_for_your_code",
+  "form_types"
+ ],
+ "properties": {
+  "api_version": {
+   "type": "string"
+  },
+  "code": {
+   "type": "string",
+   "pattern": "^[a-z]{3}(-[a-z0-9]+)*$"
+  },
+  "name": {
+   "type": "string"
+  },
+  "licence": {
+   "type": "string"
+  },
+  "source": {
+   "type": "string"
+  },
+  "changes": {
+   "type": "string"
+  },
+  "method": {
+   "type": "string"
+  },
+  "checks_for_your_code": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "word",
+     "form_type",
+     "forms",
+     "origin"
+    ],
+    "properties": {
+     "word": {
+      "type": "string"
+     },
+     "form_type": {
+      "type": "string"
+     },
+     "forms": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "origin": {
+      "enum": [
+       "predicted by rule",
+       "listed exception"
+      ]
+     }
+    }
+   }
+  },
+  "form_types": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "meaning",
+     "score",
+     "rules",
+     "exceptions"
+    ],
+    "properties": {
+     "meaning": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+     },
+     "rules": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       },
+       "minItems": 3,
+       "maxItems": 3
+      }
+     },
+     "exceptions": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       },
+       "minItems": 1
+      }
+     }
+    }
+   }
+  }
+ }
+}

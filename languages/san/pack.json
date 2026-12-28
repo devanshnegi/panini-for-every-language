@@ -1,0 +1,8 @@
+{
+  "name": "Sanskrit",
+  "script": "Deva",
+  "maturity": "reference",
+  "licence": "See method/README.md",
+  "stewards": [],
+  "note": "The full Ashtadhyayi (3,983 sutras) is available to read and search as the shared method. It is not yet turned into runnable rules, so Sanskrit forms cannot be checked here."
+}

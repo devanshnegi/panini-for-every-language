@@ -1,0 +1,29 @@
+[
+  {
+    "text": "उसने पानी पिया।",
+    "english": "He or she drank water.",
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "text": "वह घर गया।",
+    "english": "He went home.",
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "text": "उसने काम किया।",
+    "english": "He or she did the work.",
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  }
+]

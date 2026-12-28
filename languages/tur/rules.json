@@ -1,0 +1,98 @@
+[
+  {
+    "id": "tur-n-001",
+    "task": "plural",
+    "explanation": "If the last vowel is a, ı, o or u, add -lar.",
+    "pattern": "[aıou][^aıoueiöü]*$",
+    "add": [
+      "lar"
+    ],
+    "counterexamples": [
+      {
+        "lemma": "saat",
+        "wrong": "saatlar"
+      }
+    ],
+    "examples": [
+      {
+        "lemma": "kitap",
+        "form": "kitaplar"
+      },
+      {
+        "lemma": "okul",
+        "form": "okullar"
+      },
+      {
+        "lemma": "kız",
+        "form": "kızlar"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "tur-n-002",
+    "task": "plural",
+    "explanation": "If the last vowel is e, i, ö or ü, add -ler.",
+    "pattern": "[eiöü][^aıoueiöü]*$",
+    "add": [
+      "ler"
+    ],
+    "examples": [
+      {
+        "lemma": "ev",
+        "form": "evler"
+      },
+      {
+        "lemma": "göz",
+        "form": "gözler"
+      },
+      {
+        "lemma": "şehir",
+        "form": "şehirler"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "tur-n-003",
+    "task": "plural",
+    "explanation": "Some borrowed words take -ler despite their last vowel.",
+    "lemmas": [
+      "saat",
+      "kalp",
+      "rol",
+      "harf",
+      "gol"
+    ],
+    "add": [
+      "ler"
+    ],
+    "examples": [
+      {
+        "lemma": "saat",
+        "form": "saatler"
+      },
+      {
+        "lemma": "kalp",
+        "form": "kalpler"
+      },
+      {
+        "lemma": "rol",
+        "form": "roller"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  }
+]

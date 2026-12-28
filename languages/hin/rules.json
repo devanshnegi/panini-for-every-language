@@ -1,0 +1,261 @@
+[
+  {
+    "id": "hin-v-001",
+    "task": "perfective.m.sg",
+    "explanation": "Verb stems ending in a consonant take ा.",
+    "pattern": "[क-ह]़?ना$",
+    "strip": "ना",
+    "add": [
+      "ा"
+    ],
+    "counterexamples": [
+      {
+        "lemma": "करना",
+        "wrong": "करा"
+      }
+    ],
+    "examples": [
+      {
+        "lemma": "चलना",
+        "form": "चला"
+      },
+      {
+        "lemma": "देखना",
+        "form": "देखा"
+      },
+      {
+        "lemma": "पढ़ना",
+        "form": "पढ़ा"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "hin-v-002",
+    "task": "perfective.m.sg",
+    "explanation": "Stems ending in ा, आ or ो take या.",
+    "pattern": "[ाआो]ना$",
+    "strip": "ना",
+    "add": [
+      "या"
+    ],
+    "counterexamples": [
+      {
+        "lemma": "जाना",
+        "wrong": "जाया"
+      },
+      {
+        "lemma": "होना",
+        "wrong": "होया"
+      }
+    ],
+    "examples": [
+      {
+        "lemma": "खाना",
+        "form": "खाया"
+      },
+      {
+        "lemma": "आना",
+        "form": "आया"
+      },
+      {
+        "lemma": "सोना",
+        "form": "सोया"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "hin-v-003",
+    "task": "perfective.m.sg",
+    "explanation": "Stems ending in ी shorten it and take या.",
+    "pattern": "ीना$",
+    "strip": "ीना",
+    "add": [
+      "िया"
+    ],
+    "examples": [
+      {
+        "lemma": "पीना",
+        "form": "पिया"
+      },
+      {
+        "lemma": "जीना",
+        "form": "जिया"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "hin-v-004",
+    "task": "perfective.m.sg",
+    "explanation": "Stems ending in ू shorten it and take आ.",
+    "pattern": "ूना$",
+    "strip": "ूना",
+    "add": [
+      "ुआ"
+    ],
+    "examples": [
+      {
+        "lemma": "छूना",
+        "form": "छुआ"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "hin-v-005",
+    "task": "perfective.m.sg",
+    "explanation": "देना changes its vowel.",
+    "lemmas": [
+      "देना"
+    ],
+    "forms": [
+      "दिया"
+    ],
+    "examples": [
+      {
+        "lemma": "देना",
+        "form": "दिया"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "hin-v-006",
+    "task": "perfective.m.sg",
+    "explanation": "लेना changes its vowel.",
+    "lemmas": [
+      "लेना"
+    ],
+    "forms": [
+      "लिया"
+    ],
+    "examples": [
+      {
+        "lemma": "लेना",
+        "form": "लिया"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "hin-v-007",
+    "task": "perfective.m.sg",
+    "explanation": "करना is irregular.",
+    "lemmas": [
+      "करना"
+    ],
+    "forms": [
+      "किया"
+    ],
+    "examples": [
+      {
+        "lemma": "करना",
+        "form": "किया"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "hin-v-008",
+    "task": "perfective.m.sg",
+    "explanation": "जाना is irregular.",
+    "lemmas": [
+      "जाना"
+    ],
+    "forms": [
+      "गया"
+    ],
+    "examples": [
+      {
+        "lemma": "जाना",
+        "form": "गया"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "hin-v-009",
+    "task": "perfective.m.sg",
+    "explanation": "होना is irregular.",
+    "lemmas": [
+      "होना"
+    ],
+    "forms": [
+      "हुआ"
+    ],
+    "examples": [
+      {
+        "lemma": "होना",
+        "form": "हुआ"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "id": "hin-v-010",
+    "task": "habitual.m.sg",
+    "explanation": "Replace ना with ता.",
+    "pattern": "ना$",
+    "strip": "ना",
+    "add": [
+      "ता"
+    ],
+    "examples": [
+      {
+        "lemma": "करना",
+        "form": "करता"
+      },
+      {
+        "lemma": "जाना",
+        "form": "जाता"
+      },
+      {
+        "lemma": "पीना",
+        "form": "पीता"
+      }
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  }
+]

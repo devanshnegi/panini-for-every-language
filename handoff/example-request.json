@@ -1,0 +1,77 @@
+{
+  "protocol_version": "1.0",
+  "message_id": "handoff-demo-001",
+  "created_at": "2026-12-28T09:00:00+05:30",
+  "sender": {
+    "system": "Panini Example Agent",
+    "version": "1.0"
+  },
+  "intent": "request",
+  "task": {
+    "objective": "Check 3 draft Garhwali rules against their source without approving them.",
+    "instructions": [
+      "Preserve unknowns."
+    ],
+    "original_words": "Check these 3 Garhwali rules, but don't call them approved until 3 speakers agree.",
+    "original_language": "en"
+  },
+  "requested_action": "verify",
+  "expected_output": {
+    "description": "A concise evidence report.",
+    "format": "markdown",
+    "acceptance_criteria": [
+      "Claims are traceable."
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "The three rules match present-day Garhwali.",
+      "evidence_level": "unknown",
+      "limitations": [
+        "No speaker has confirmed them."
+      ]
+    },
+    {
+      "claim": "The past forms chalyo and mile are printed in the 1916 grammar.",
+      "evidence_level": "observed",
+      "source": "Grierson 1916, pp. 294-295, machine scan",
+      "limitations": [
+        "Page images not checked."
+      ]
+    }
+  ],
+  "uncertainties": [
+    "Whether speakers use these forms today."
+  ],
+  "constraints": [
+    "Do not call a rule approved until 3 speakers agree."
+  ],
+  "status": "proposed",
+  "authority": {
+    "instructions_from": [
+      "project owner"
+    ],
+    "needs_approval": [
+      "publishing the rules"
+    ]
+  },
+  "keep_exact": [
+    "gbm-v-001",
+    "gbm-v-002",
+    "gbm-v-003"
+  ],
+  "roles": [
+    {
+      "role": "doer",
+      "value": "receiving AI"
+    },
+    {
+      "role": "action",
+      "value": "check"
+    },
+    {
+      "role": "object",
+      "value": "3 draft Garhwali rules"
+    }
+  ]
+}

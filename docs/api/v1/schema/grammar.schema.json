@@ -1,0 +1,260 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Language grammar profile",
+ "description": "What this project has for one language. null means not available.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "api_version",
+  "code",
+  "name",
+  "registry",
+  "registry_note",
+  "learned_word_rules",
+  "word_order",
+  "rulebook",
+  "gaps"
+ ],
+ "properties": {
+  "api_version": {
+   "type": "string"
+  },
+  "code": {
+   "type": "string",
+   "pattern": "^[a-z]{3}(-[a-z0-9]+)*$"
+  },
+  "name": {
+   "type": "string"
+  },
+  "registry": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "registry_note": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "learned_word_rules": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "file",
+      "licence",
+      "percent_right_on_hidden_words",
+      "percent_right_if_you_change_nothing",
+      "hidden_forms_tested",
+      "judge_only_form_types_scoring_at_least",
+      "form_types"
+     ],
+     "properties": {
+      "file": {
+       "type": "string"
+      },
+      "licence": {
+       "type": "string"
+      },
+      "percent_right_on_hidden_words": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 100
+      },
+      "percent_right_if_you_change_nothing": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 100
+      },
+      "hidden_forms_tested": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "judge_only_form_types_scoring_at_least": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 100
+      },
+      "form_types": {
+       "type": "object",
+       "additionalProperties": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+       }
+      }
+     }
+    }
+   ]
+  },
+  "word_order": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "source",
+      "licence",
+      "note"
+     ],
+     "properties": {
+      "source": {
+       "type": "string"
+      },
+      "licence": {
+       "type": "string"
+      },
+      "note": {
+       "type": "string"
+      },
+      "doer_before_verb": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "percent",
+        "examples_counted"
+       ],
+       "properties": {
+        "percent": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "examples_counted": {
+         "type": "integer",
+         "minimum": 1
+        }
+       }
+      },
+      "object_before_verb": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "percent",
+        "examples_counted"
+       ],
+       "properties": {
+        "percent": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "examples_counted": {
+         "type": "integer",
+         "minimum": 1
+        }
+       }
+      },
+      "adposition_before_noun": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "percent",
+        "examples_counted"
+       ],
+       "properties": {
+        "percent": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "examples_counted": {
+         "type": "integer",
+         "minimum": 1
+        }
+       }
+      },
+      "adjective_before_noun": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "percent",
+        "examples_counted"
+       ],
+       "properties": {
+        "percent": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 100
+        },
+        "examples_counted": {
+         "type": "integer",
+         "minimum": 1
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "rulebook": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "maturity",
+      "licence",
+      "note",
+      "rules"
+     ],
+     "properties": {
+      "maturity": {
+       "type": "string"
+      },
+      "licence": {
+       "type": "string"
+      },
+      "note": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "rules": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "id",
+         "task",
+         "explanation",
+         "examples",
+         "source",
+         "status"
+        ],
+        "properties": {
+         "status": {
+          "enum": [
+           "draft",
+           "validated",
+           "disputed"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "gaps": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

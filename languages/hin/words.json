@@ -1,0 +1,98 @@
+[
+  {
+    "lemma": "लिखना",
+    "task": "perfective.m.sg",
+    "forms": [
+      "लिखा"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "बोलना",
+    "task": "perfective.m.sg",
+    "forms": [
+      "बोला"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "रोना",
+    "task": "perfective.m.sg",
+    "forms": [
+      "रोया"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "बनना",
+    "task": "perfective.m.sg",
+    "forms": [
+      "बना"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "सीना",
+    "task": "perfective.m.sg",
+    "forms": [
+      "सिया"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "लाना",
+    "task": "perfective.m.sg",
+    "forms": [
+      "लाया"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "देना",
+    "task": "habitual.m.sg",
+    "forms": [
+      "देता"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  },
+  {
+    "lemma": "होना",
+    "task": "habitual.m.sg",
+    "forms": [
+      "होता"
+    ],
+    "source": {
+      "type": "ai-draft",
+      "note": "Common textbook pattern, written for the demo. Not yet confirmed by speakers."
+    },
+    "reviews": []
+  }
+]

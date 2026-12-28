@@ -1,0 +1,39 @@
+[
+  {
+    "id": "xxx-v-001",
+    "task": "TASK, such as past.3sg",
+    "explanation": "Say the rule in one plain sentence.",
+    "pattern": "ENDING$",
+    "strip": "ENDING",
+    "add": [
+      "NEW ENDING"
+    ],
+    "counterexamples": [
+      {
+        "lemma": "WORD",
+        "wrong": "A FORM SPEAKERS REJECT"
+      }
+    ],
+    "overrides": [],
+    "dialects": [],
+    "examples": [
+      {
+        "lemma": "DICTIONARY WORD",
+        "form": "RESULT"
+      }
+    ],
+    "source": {
+      "type": "speaker | publication | ai-draft",
+      "note": "Who or where"
+    },
+    "reviews": [
+      {
+        "reviewer": "GitHub name or chosen alias",
+        "decision": "approve | reject",
+        "dialect": "",
+        "date": "YYYY-MM-DD"
+      }
+    ],
+    "method": []
+  }
+]

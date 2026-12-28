@@ -1,0 +1,41 @@
+name: Suggest a rule
+description: Describe one pattern
+labels: [rule]
+body:
+  - type: input
+    id: f0
+    attributes:
+      label: "Language and dialect"
+    validations:
+      required: 1
+  - type: textarea
+    id: f1
+    attributes:
+      label: "The rule in one sentence"
+    validations:
+      required: 1
+  - type: textarea
+    id: f2
+    attributes:
+      label: "At least three examples"
+    validations:
+      required: 1
+  - type: textarea
+    id: f3
+    attributes:
+      label: "Exceptions"
+    validations:
+      required: 0
+  - type: input
+    id: f4
+    attributes:
+      label: "Source: speaker, publication or AI draft"
+    validations:
+      required: 1
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Permission
+      options:
+        - label: I can share this publicly, and it contains no private details.
+          required: true

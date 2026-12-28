@@ -1,0 +1,239 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Language record",
+ "description": "One Glottolog language entry. null means unknown, never no.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "name",
+  "native_names",
+  "iso639_3",
+  "iso639_1",
+  "kind",
+  "family",
+  "isolate",
+  "macroarea",
+  "countries",
+  "location",
+  "endangerment",
+  "scripts",
+  "other_names",
+  "dialects",
+  "best_published_description",
+  "source",
+  "grammar",
+  "gaps",
+  "api_version"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]{4}[0-9]{4}$"
+  },
+  "name": {
+   "type": "string"
+  },
+  "native_names": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1
+    }
+   ]
+  },
+  "iso639_3": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "iso639_1": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "kind": {
+   "enum": [
+    "spoken",
+    "sign",
+    "pidgin",
+    "mixed",
+    "constructed",
+    "register",
+    "unclassifiable",
+    "unattested",
+    "retired",
+    "unknown"
+   ]
+  },
+  "family": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "id",
+      "name"
+     ],
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "name": {
+       "type": "string"
+      }
+     }
+    }
+   ]
+  },
+  "isolate": {
+   "type": "boolean"
+  },
+  "macroarea": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "countries": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "location": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "latitude",
+      "longitude"
+     ],
+     "properties": {
+      "latitude": {
+       "type": "number",
+       "minimum": -90,
+       "maximum": 90
+      },
+      "longitude": {
+       "type": "number",
+       "minimum": -180,
+       "maximum": 180
+      }
+     }
+    }
+   ]
+  },
+  "endangerment": {
+   "enum": [
+    null,
+    "not endangered",
+    "threatened",
+    "shifting",
+    "moribund",
+    "nearly extinct",
+    "extinct"
+   ]
+  },
+  "scripts": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "code",
+       "right_to_left"
+      ],
+      "properties": {
+       "code": {
+        "type": "string"
+       },
+       "right_to_left": {
+        "type": [
+         "boolean",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   ]
+  },
+  "other_names": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "dialects": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "name",
+     "iso639_3"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "iso639_3": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "best_published_description": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "source": {
+   "type": "string"
+  },
+  "grammar": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "gaps": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "api_version": {
+   "type": "string"
+  }
+ }
+}

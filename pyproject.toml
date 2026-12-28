@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langrules"
+version = "0.1.0"
+description = "Open, tested grammar rules for any language, usable by any AI assistant"
+requires-python = ">=3.10"
+license = "MIT"
+
+[project.optional-dependencies]
+server = ["mcp>=2.4,<3"]
+dev = ["pytest", "mcp>=2.4,<3", "jsonschema[format-nongpl]", "pycountry"]
+
+[project.scripts]
+langrules = "langrules.cli:main"
+
+[tool.setuptools]
+packages = ["langrules", "handoff"]
+
+[tool.setuptools.package-data]
+handoff = ["*.json", "*.txt"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,35 @@
+name: Start a language
+description: Propose a new language pack
+labels: [language]
+body:
+  - type: input
+    id: f0
+    attributes:
+      label: "Language, dialect and ISO 639-3 code"
+    validations:
+      required: 1
+  - type: textarea
+    id: f1
+    attributes:
+      label: "Fluent speakers who have agreed to help"
+    validations:
+      required: 1
+  - type: textarea
+    id: f2
+    attributes:
+      label: "Existing tools or dictionaries"
+    validations:
+      required: 0
+  - type: input
+    id: f3
+    attributes:
+      label: "First small task, such as one verb tense"
+    validations:
+      required: 1
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Permission
+      options:
+        - label: I can share this publicly, and it contains no private details.
+          required: true
