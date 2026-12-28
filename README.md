@@ -40,11 +40,11 @@ It has not yet been shown to beat a simple checklist. The [relay test](handoff/t
 
 ## Two kinds of rules
 
-| | Learned rules (`docs/data`) | Speaker rulebooks (`languages`) |
-|---|---|---|
-| Coverage | 99 languages now | Demos, plus a Garhwali draft |
-| Made by | Code, from [UniMorph](https://github.com/unimorph) word lists | People, with AI drafts allowed |
-| Checked by | Scored on hidden dictionary words | Three speakers per rule |
+|            | Learned rules (`docs/data`)                                   | Speaker rulebooks (`languages`) |
+| ---------- | ------------------------------------------------------------- | ------------------------------- |
+| Coverage   | 99 languages now                                              | Demos, plus a Garhwali draft    |
+| Made by    | Code, from [UniMorph](https://github.com/unimorph) word lists | People, with AI drafts allowed  |
+| Checked by | Scored on hidden dictionary words                             | Three speakers per rule         |
 
 The web page also checks doer, object and verb order, using counts from 54 openly licensed Universal Dependencies collections. See [every source checked](docs/SOURCES.md).
 
@@ -68,12 +68,12 @@ langrules new zul "Zulu"     # start any language
 
 ## Use it with an AI assistant
 
-| Assistant | How |
-|---|---|
-| Claude Code | `claude mcp add langrules -- langrules serve` |
+| Assistant                    | How                                                                                                           |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Claude Code                  | `claude mcp add langrules -- langrules serve`                                                                 |
 | Claude or ChatGPT on the web | Host `langrules serve --http`, then add `https://YOUR-HOST/mcp` as a custom connector. See [docs](HOSTING.md) |
-| Any other MCP app | Run `langrules serve` |
-| Any chatbot at all | `langrules prompt hin "He went home"`, then paste the result |
+| Any other MCP app            | Run `langrules serve`                                                                                         |
+| Any chatbot at all           | `langrules prompt hin "He went home"`, then paste the result                                                  |
 
 ## Take part
 
@@ -95,6 +95,33 @@ A rule becomes **validated** only after three different reviewers approve it. An
 ## Related projects
 
 [Apertium](https://github.com/apertium), [GiellaLT](https://github.com/giellalt), [Grammatical Framework](https://github.com/GrammaticalFramework) and [UniMorph](https://github.com/unimorph) already do important parts of this. Check for existing work in your language first.
+
+## Support PANINI
+
+PANINI is free and open to everyone. If you find this project useful and would like to support its independent development, you can make a voluntary contribution through UPI.
+
+**UPI ID: `devansh.negi@`oksbi**
+
+To contribute:
+
+1. Open any UPI payment app, such as Google Pay, PhonePe, Paytm or BHIM.
+2. Choose **Pay to UPI ID**.
+3. Enter `devansh.negi-2@okhdfcbank`
+4. Verify the recipient name displayed by your payment app before paying.
+5. Contribute any amount you wish.
+
+Your voluntary contributions help support:
+
+- Open-source development and maintenance.
+- Language research and documentation.
+- Data collection, testing and validation.
+- Building PANINI as a resource for people, researchers and AI systems worldwide.
+
+**Every contribution, big or small, makes a difference.**
+
+Contributions are entirely optional. PANINI remains free to use, and no feature, data or access is locked behind payment.
+
+Thank you for supporting PANINI and the vision of making language knowledge accessible to everyone.
 
 ## Licence
 
